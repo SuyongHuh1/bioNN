@@ -1,0 +1,24 @@
+run.cpp: In function ‘int main(int, char**)’:
+run.cpp:60:10: error: ‘pc’ was not declared in this scope; did you mean ‘pct’?
+   60 |  int val=pc(255^target^fast(n,w));obs<<" "<<val;if(val>bestval){best=w;bestval=val;}}
+      |          ^~
+      |          pct
+In file included from /usr/include/c++/14/cassert:44,
+                 from /usr/include/x86_64-linux-gnu/c++/14/bits/stdc++.h:106,
+                 from ../bioE3/net.h:1,
+                 from ../bioE3/common.h:1,
+                 from ../bioE3/learner.h:1,
+                 from ../bioE3/main.cpp:1,
+                 from engine.h:2,
+                 from run.cpp:1:
+run.cpp:61:19: error: ‘pc’ was not declared in this scope; did you mean ‘pct’?
+   61 |  obs<<endl;assert(pc(255^target^verify(z,best))==bestval);
+      |                   ^~
+run.cpp:90:32: error: ‘pc’ was not declared in this scope; did you mean ‘pr’?
+   90 |  int after=fast(n,w)&15;delta+=pc(before^after);lost+=pc((before^after)&~(before^target));}
+      |                                ^~
+      |                                pr
+../bioE3/main.cpp: In function ‘int original_main(int, char**)’:
+../bioE3/main.cpp:32:4: warning: control reaches end of non-void function [-Wreturn-type]
+   32 |  }}}
+      |    ^

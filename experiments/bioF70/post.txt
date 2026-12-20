@@ -1,0 +1,17 @@
+G0 A changed pooled remaining %, lost A correct %, B without writes, median B writes, initial constant predictions 72.2 17.24 14 131.5 98
+G1 A changed pooled remaining %, lost A correct %, B without writes, median B writes, initial constant predictions 72.45 16.95 16 91.5 98
+G2 A changed pooled remaining %, lost A correct %, B without writes, median B writes, initial constant predictions 73.57 16.15 14 93.0 98
+G3 A changed pooled remaining %, lost A correct %, B without writes, median B writes, initial constant predictions 72.34 15.75 25 98.0 98
+G3s A changed pooled remaining %, lost A correct %, B without writes, median B writes, initial constant predictions 74.66 16.0 19 79.5 98
+G4 A changed pooled remaining %, lost A correct %, B without writes, median B writes, initial constant predictions 75.89 23.0 16 82.5 98
+G5 A changed pooled remaining %, lost A correct %, B without writes, median B writes, initial constant predictions 74.04 24.43 12 143.5 86
+G4G3 A changed pooled remaining %, lost A correct %, B without writes, median B writes, initial constant predictions 74.13 18.12 22 72.0 98
+G5G3 A changed pooled remaining %, lost A correct %, B without writes, median B writes, initial constant predictions 73.3 21.81 22 106.0 86
+G4-G5 drift 0 -4.0771484375 -11.822182031599642 3.6678851565996426
+G4-G5 drift 5 2.197265625 -5.934655055773135 10.329186305773135
+G0 initial all zero, all one, only one output count vector, nonzero mix with constant prediction, total 48 1 36 12 64
+G4 initial all zero, all one, only one output count vector, nonzero mix with constant prediction, total 49 0 34 15 64
+G5 initial all zero, all one, only one output count vector, nonzero mix with constant prediction, total 42 1 31 12 64
+G0 A constant before, A constant after A, A constant after B, B constant after B, AB+B constant after B, total 108 91 93 83 76 128
+G4 A constant before, A constant after A, A constant after B, B constant after B, AB+B constant after B, total 108 79 92 77 74 128
+G5 A constant before, A constant after A, A constant after B, B constant after B, AB+B constant after B, total 102 81 86 66 60 128
