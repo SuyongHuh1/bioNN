@@ -1,0 +1,36 @@
+           h9     h13    cone  raster  counts   score     bit       G       R      D       J
+phase                                                                                       
+A      95.410  92.285  92.188  77.441  76.953  70.312  56.348  22.559  21.094  1.367  54.980
+F      97.363  95.605  95.508  83.496  82.910  75.293  57.031  16.504  26.465  2.148  54.883
+I      87.305  79.883  79.492  63.477  62.891  60.645  53.125  36.523  10.352  4.492  48.633
+                    G          R         D          J
+phase type                                           
+A     0     19.335938  21.679688  2.343750  56.640625
+      5     25.781250  20.507812  0.390625  53.320312
+F     0     11.132812  29.101562  2.734375  57.031250
+      5     21.875000  23.828125  1.562500  52.734375
+I     0     36.523438   9.570312  5.468750  48.437500
+      5     36.523438  11.132812  3.515625  48.828125
+I G-R 26.171875 17.301909651575123 35.04184034842488
+I constant 70.3125 57.47284545516722 83.15215454483278
+I 64 {'silence': 31, 'variable': 19, 'same_side': 14} constant by stage {'nh9': 0, 'nh13': 0, 'ncone': 0, 'nraster': 31, 'ncounts': 31, 'nscore': 31, 'nbit': 45}
+A G-R 1.46484375 -8.958321855390675 11.888009355390675
+A 128 {'variable': 56, 'same_side': 43, 'silence': 29} constant by stage {'nh9': 0, 'nh13': 0, 'ncone': 0, 'nraster': 29, 'ncounts': 29, 'nscore': 29, 'nbit': 72}
+F G-R -9.9609375 -19.284004342666236 -0.6378706573337656
+F 128 {'variable': 58, 'same_side': 48, 'silence': 19, 'saturation': 2, 'fixed_score': 1} constant by stage {'nh9': 0, 'nh13': 0, 'ncone': 0, 'nraster': 22, 'ncounts': 22, 'nscore': 22, 'nbit': 70}
+                  h9    h13   cone  raster  counts  score    bit
+phase kind                                                      
+A     context   9.18  14.26  14.45   35.16   35.16  40.04  78.71
+      cue       0.00   2.54   2.93   39.65   40.04  45.90  83.01
+      task      0.00   4.30   5.08   34.96   35.35  41.41  82.23
+F     context   5.27   8.20   8.40   23.05   23.05  28.71  76.95
+      cue       0.00   1.76   2.15   31.05   31.64  37.50  81.64
+      task      0.00   2.54   3.32   25.00   26.37  33.79  82.42
+I     context  25.39  37.50  38.28   65.62   65.62  67.97  88.28
+      cue       0.00   8.59   9.77   69.14   70.31  71.88  89.84
+      task      0.00  10.94  12.50   67.19   67.19  70.31  89.84
+eligible 37 active 37 active & final same 5 active & always 1 strong 0
+perfect 13 active 13 active & final same 1 active & always 0 strong 0
+Empty DataFrame
+Columns: [seed, type, rev, A, AB, B0, B, Bplus, writes, net, active, linked, outdiff, always, final, eligible, strong]
+Index: []

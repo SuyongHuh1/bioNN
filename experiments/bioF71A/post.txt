@@ -1,0 +1,20 @@
+            J  threshold  either   score  counts  raster
+phase                                                   
+A      54.980     61.328  63.672  70.312  76.953  77.441
+F      54.883     64.062  66.016  75.293  82.910  83.496
+I      48.633     53.906  58.203  60.645  62.891  63.477
+perfect possible counts
+       J  threshold  either  score  counts  raster
+phase                                             
+A      0          0       0      6      41      42
+F      1          1       1     14      56      58
+I      0          0       0      2       8      13
+eligible, final same
+ seed  type  rev  A  AB  B0  B  Bplus  writes  net  active  linked  outdiff  always  final  eligible  strong
+25002     0    0  3   3   1  2      1     276  106     106     106       57       0      1         1       0
+25004     0    0  4   4   2  4      1      23   19      19      19       28       0      1         1       0
+25009     5    0  3   3   2  2      0     205  103      84      80       37       0      1         1       0
+25019     0    0  3   3   3  3      0       4    4       4       4        3       1      1         1       0
+25028     0    1  3   3   3  2      0      94   36      36      34       17       0      1         1       0
+all A perfect, final simultaneous hits 1
+overall AB B 49.0234375 60.7421875

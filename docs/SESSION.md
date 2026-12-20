@@ -1,6 +1,6 @@
 # bioNN 연구 인수인계 · E3에서 F6-0으로
 
-> **최신 상태** [F7-0까지 완료](../experiments/bioF70/README.md) · [F6](F6.md) · [다음 세션 요청](PROMPT.md). 아래는 E3 당시 기록이다. 후속 실험은 사전 계획과 결과를 GitHub에 계속 보존한다.
+> **최신 상태** [F7-1A까지 완료](../experiments/bioF71A/README.md) · [F6](F6.md) · [다음 세션 요청](PROMPT.md). 아래는 E3 당시 기록이다. 후속 실험은 사전 계획과 결과를 GitHub에 계속 보존한다.
 
 
 [복사할 프롬프트](PROMPT.md) · [연구 원칙](HANDOFF.md) · [실험 기준 커밋](https://github.com/SuyongHuh1/bioNN/tree/ff1981c8940ae4c0613d44d2b5e828507ac55284) · [다음 설계](NEXT.md)
