@@ -1,0 +1,8 @@
+('0', 'L0') {'eligible': 173, 'kept': 10, 'strong': 6, 'perfect': 68, 'perfectKept': 1, 'perfectStrong': 0}
+('0', 'L1') {'eligible': 173, 'kept': 28, 'strong': 12, 'perfect': 68, 'perfectKept': 3, 'perfectStrong': 2}
+('0', 'M0') {'eligible': 173, 'kept': 21, 'strong': 4, 'perfect': 68, 'perfectKept': 4, 'perfectStrong': 0}
+('0', 'M1') {'eligible': 173, 'kept': 37, 'strong': 14, 'perfect': 68, 'perfectKept': 4, 'perfectStrong': 2}
+('5', 'L0') {'eligible': 117, 'kept': 6, 'strong': 3, 'perfect': 66, 'perfectKept': 4, 'perfectStrong': 1}
+('5', 'L1') {'eligible': 117, 'kept': 8, 'strong': 3, 'perfect': 66, 'perfectKept': 3, 'perfectStrong': 0}
+('5', 'M0') {'eligible': 117, 'kept': 13, 'strong': 7, 'perfect': 66, 'perfectKept': 5, 'perfectStrong': 1}
+('5', 'M1') {'eligible': 117, 'kept': 22, 'strong': 7, 'perfect': 66, 'perfectKept': 10, 'perfectStrong': 3}

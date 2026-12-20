@@ -1,0 +1,2 @@
+L0 vs near, eligible A, kept neither/far only/near only/both 248 6 26 10
+M0 vs near, eligible A, kept neither/far only/near only/both 216 15 40 19
