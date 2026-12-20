@@ -1,0 +1,5 @@
+0 7224 no candidates 0 zero 2677 pooled zero% 37.057 mean when changed 4.311 residual mean square 2.613
+2 7296 no candidates 0 zero 2653 pooled zero% 36.362 mean when changed 4.406 residual mean square 3.306
+3 7132 no candidates 0 zero 2720 pooled zero% 38.138 mean when changed 4.41 residual mean square 3.191
+4 7301 no candidates 0 zero 2710 pooled zero% 37.118 mean when changed 4.621 residual mean square 3.799
+5 7376 no candidates 0 zero 3198 pooled zero% 43.357 mean when changed 4.933 residual mean square 6.815
