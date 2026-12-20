@@ -1,0 +1,26 @@
+              B0  B1  B1z  B2  B2z  B3  B3z  B4  B4s  B5  T
+proof                                                      
+collision      0   0    0   0    0   0    0   0    0   0  0
+intersection   0   0    0   0    0   0    0   9    7  10  0
+linear         1   2    1  10    5  32   25  46   46  46  1
+                  B0    B1   B1z    B2   B2z    B3   B3z    B4   B4s     B5     T         proof
+seed  type rev                                                                                 
+25016 5    0    25.0  62.5  62.5  62.5  62.5  75.0  62.5  87.5  87.5  100.0  62.5  intersection
+B0               50.0
+B1               75.0
+B1z              75.0
+B2               75.0
+B2z              75.0
+B3               75.0
+B3z              75.0
+B4              100.0
+B4s             100.0
+B5              100.0
+T                62.5
+proof    intersection
+Name: (25003, 5, 1), dtype: object
+proof
+linear          14
+intersection     9
+Name: count, dtype: int64
+126
