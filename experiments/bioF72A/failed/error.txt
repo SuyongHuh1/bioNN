@@ -1,0 +1,1 @@
+Initial independent audit.py line 27 raised AssertionError. Compared 9 fields to an 8-item list. Changed slice to first 8 fields. Raw, analysis and preregistration unchanged.

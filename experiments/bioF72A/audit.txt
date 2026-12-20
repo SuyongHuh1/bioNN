@@ -1,0 +1,2 @@
+0 {'eligible': 317, 'kept': 47, 'strong': 16, 'first': 54, 'later': 216, 'never': 10, 'keptMoving': 37}
+1 {'eligible': 317, 'kept': 54, 'strong': 13, 'first': 74, 'later': 189, 'never': 10, 'keptMoving': 44}
