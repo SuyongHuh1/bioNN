@@ -1,0 +1,32 @@
+   N   subset  states  errors  missing  pairs  Bperfect
+ 512 eligible     274     542       10    532         6
+ 512      all    1024    2029      230   1799         6
+ 512  perfect     124     246        2    244         6
+ 512       T0     164     317        9    308         3
+ 512       T5     110     225        1    224         3
+1024 eligible      79     165        3    162         0
+1024      all     256     520       70    450         1
+1024  perfect      35      71        0     71         0
+1024       T0      40      87        2     85         0
+1024       T5      39      78        1     77         0
+  N   subset  activeOnly   metric  rows  states  seeds  nonzero      far     near     delta       low      high
+512 eligible       False inactive   532     267    168       20  0.03875  0.43351   0.39476  -0.04358   0.83310
+512 eligible       False     keep   532     267    168      160 82.07491 79.93836  -2.13655  -5.12432   0.85121
+512 eligible       False    cells   532     267    168      168 54.32941 30.25637 -24.07305 -28.83245 -19.31364
+512 eligible       False    joint   532     267    168      116  5.97331  5.40907  -0.56424  -1.94807   0.81960
+512 eligible        True     keep   531     267    168      160 82.05719 79.89377  -2.16343  -5.15065   0.82380
+  N   subset  activeOnly      metric  rows  states  seeds  nonzero     far    near    delta      low     high
+512 eligible       False    inactive   532     267    168       20  0.0388  0.4335   0.3948  -0.0436   0.8331
+512 eligible       False        keep   532     267    168      160 82.0749 79.9384  -2.1366  -5.1243   0.8512
+512 eligible       False        loss   532     267    168      158 16.8426 19.1011   2.2585  -0.6568   5.1738
+512 eligible       False     lostAny   532     267    168      162 17.4084 19.7521   2.3438  -0.6311   5.3186
+512 eligible       False      raster   532     267    168      166 42.7076 48.2703   5.5628   1.6889   9.4367
+512 eligible       False      spread   532     267    168      158 86.2426 82.8135  -3.4291  -5.3781  -1.4801
+512 eligible       False       cells   532     267    168      168 54.3294 30.2564 -24.0730 -28.8325 -19.3136
+512 eligible       False   corrected   532     267    168      134  7.4578  7.5126   0.0548  -1.9934   2.1029
+512 eligible       False        gain   532     267    168      122  8.7327  8.7110  -0.0217  -1.9172   1.8738
+512 eligible       False       joint   532     267    168      116  5.9733  5.4091  -0.5642  -1.9481   0.8196
+512 eligible       False activeJoint   532     267    168      116  5.9733  5.4029  -0.5704  -1.9524   0.8115
+512 eligible       False       worse   532     267    168      122  4.3212  4.9986   0.6774  -0.7928   2.1476
+512 eligible       False      bCells   532     267    168      168 64.0094 31.0820 -32.9274 -37.6498 -28.2049
+143936 draws 96784 distinct interventions within states

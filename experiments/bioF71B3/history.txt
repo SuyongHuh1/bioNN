@@ -1,0 +1,27 @@
+all eligible, cumulative retention after up to k synchronized edits. Stops carried forward.
+k reached both farOnly nearOnly neither farKept nearKept
+1 284 191 39 45 15 230 236
+2 278 143 53 54 40 196 197
+3 271 120 53 53 64 173 173
+4 265 99 48 58 85 147 157
+5 259 82 46 57 105 128 139
+8 239 58 34 52 146 92 110
+12 211 39 30 49 172 69 88
+16 189 32 28 47 183 60 79
+24 158 24 23 47 196 47 71
+32 132 22 21 41 206 43 63
+48 51 20 18 40 212 38 60
+64 24 20 15 39 216 35 59
+96 0 19 15 40 216 34 59
+128 0 19 15 40 216 34 59
+first edit, later losses, retained among 284 edited
+60 196 28
+54 177 53
+first disruption at presentation or earlier: far near
+1 36 29
+4 87 94
+8 132 128
+16 185 169
+32 223 204
+64 245 219
+128 256 231
