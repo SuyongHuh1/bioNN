@@ -1,0 +1,16 @@
+initial 0000
+trained 0110
+restore 507 -> 5 0010
+restore 509 -> 9 0100
+restore 495 -> 488 0100
+restore 493 -> 488 0100
+restore 506 -> 495 0000
+restore 505 -> 499 0100
+restore 505 -> 502 0100
+restore 6 -> 503 0011
+restore 10 -> 507 0010
+restore 0 -> 509 0100
+restore 509 -> 510 0100
+restore 14 -> 510 0000
+restore 12 -> 510 0000
+restore 0 -> 511 0100

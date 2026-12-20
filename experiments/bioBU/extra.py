@@ -1,0 +1,3 @@
+from pathlib import Path
+s=Path('stream.cpp').read_text().replace('12000','12600').replace('12240','12840').replace('"stream"','"extra"').replace('mode<3','mode<6').replace('int seen','int recordMode; int seen').replace('init(seed);','recordMode=mode;init(seed);').replace('int target=q%2;', 'int target=labels[q];').replace('j%2);','labels[j]);').replace('fill_n(seen,48,0);','int labels[16];for(int i=0;i<16;i++)labels[i]=i%2;shuffle(labels,labels+16,g);fill_n(seen,48,0);').replace('if(mode==1)','if(mode==1||mode>=3)').replace('late?172:54','late||(save&&recordMode==5)?172:54').replace('if(save){capt','if(save&&(recordMode!=3||k<=24)&&(recordMode!=4||k>24)){capt')
+Path('extra.cpp').write_text(s)

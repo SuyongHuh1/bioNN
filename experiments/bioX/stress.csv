@@ -1,0 +1,10 @@
+noise,error_rate,post_update_accuracy
+random,0.05,0.999640625
+random,0.1,0.9983390624999999
+random,0.2,0.99290390625
+persistent_label,0.05,0.994796875
+persistent_label,0.1,0.9796578125
+persistent_label,0.2,0.9159906250000001
+paired,0.05,0.9502570312499999
+paired,0.1,0.90042421875
+paired,0.2,0.8019609375000001

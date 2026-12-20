@@ -1,0 +1,31 @@
+           base      acc    edits  bystanders  restored  fill  touched     hits     marked  trueMarks      fix     keep   direct
+mode                                                                                                                            
+BBsum   0.67255  0.74063  1.15875     0.00625   0.02125   0.0  0.95375  0.48875  108.00000    4.00000  0.25925  0.97501  0.98813
+BC      0.67255  0.73947  2.70000     0.00000   0.09500   0.0  0.91875  0.92875    1.01375    1.01375  0.25979  0.97302  1.00000
+combo   0.67255  0.77153  3.31750     0.00750   0.10250   0.0  1.45000  1.19625    1.01375    1.01375  0.38215  0.96111  0.99623
+mCombo  0.67255  0.65523  3.31750     2.12000   0.03125   0.0  0.79750  0.50750  108.00000    4.00000  0.17268  0.89018  0.32743
+mode       BBsum   BC  combo  mCombo
+condition                           
+fixed64      1.0  1.0    1.0     1.0
+           acc         touched         trueMarks        
+lesion       0       1       0       1         0       1
+mode                                                    
+BBsum   0.7703  0.7110  0.3400  1.5675       4.0  4.0000
+BC      0.7765  0.7025  0.6350  1.2025       0.8  1.2275
+combo   0.7851  0.7579  0.8475  2.0525       0.8  1.2275
+mCombo  0.7186  0.5919  0.4000  1.1950       4.0  4.0000
+acc combo BBsum 0.0308984375 [0.02452124 0.03755908]
+acc combo mCombo 0.116298828125 [0.10399219 0.12944434]
+acc BC BBsum -0.001162109375 [-0.00922852  0.0073833 ]
+touched combo BBsum 0.49625 [0.45125 0.54375]
+touched combo mCombo 0.6525 [0.59125    0.71628125]
+touched BC BBsum -0.035 [-0.1025   0.03375]
+        noMarks  noEdits
+mode                    
+BBsum         0      321
+BC          248      290
+combo       248      170
+mCombo        0      170
+BBsum only vs BC 413
+BC only vs BBsum 385
+combo only vs BBsum 399

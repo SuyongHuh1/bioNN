@@ -1,0 +1,70 @@
+end 14 uniform pair safe prob 0.00018159709842723097
+end 22 uniform pair safe prob 0.0009030843433260588
+                 0    1    2    3
+empty          455  455  373  373
+same4          392  373  392  373
+samerow        464  419  392  373
+boost14         41   31   10    8
+cut14           12    1    2    0
+same14          45   34   11    9
+different14     98   82   40   35
+single14        46   31   11    8
+pair14          99   82   40   35
+onlypair14      56   51   29   27
+onlypairfix14   40   36   22   20
+any14          104   82   40   35
+perfect14       22   15    3    1
+boost22        106   85   44   41
+cut22           56   35    9    4
+same22         116   94   51   48
+different22    233  199  136  129
+single22       127   97   47   42
+pair22         234  200  137  130
+onlypair22     116  107   91   88
+onlypairfix22   85   83   72   71
+any22          243  204  138  130
+perfect22       66   50   28   26
+twoOnly         58   51   29   27
+cutPair         16    2    2    0
+type             0    5
+empty          229  226
+same4          180  212
+samerow        221  243
+boost14         31   10
+cut14            8    4
+same14          35   10
+different14     68   30
+single14        34   12
+pair14          69   30
+onlypair14      37   19
+onlypairfix14   26   14
+any14           71   33
+perfect14       19    3
+boost22         74   32
+cut22           37   19
+same22          82   34
+different22    156   77
+single22        86   41
+pair22         157   77
+onlypair22      74   42
+onlypairfix22   49   36
+any22          160   83
+perfect22       43   23
+twoOnly         37   21
+cutPair          9    7
+same4 single22  False  True 
+single14              
+False       341     40
+True          4      7
+unique nets pair only 43
+random boost kind 2 0.00016976611417756038
+random boost kind 3 0.0001816268854364635
+matched pair 392 pair22  False  True 
+pair14              
+False     248    104
+True        7     33
+strong cases
+(18202, 0, 0) [139, 185, 0, 1, 1, 2]
+(18203, 0, 0) [12, 154, 0, 1, 1, 4]
+(18204, 0, 2) [13, 4080, 0, 4, 0, 6]
+(18209, 0, 2) [104, 3962, 0, 4, 0, 3]

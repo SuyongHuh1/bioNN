@@ -1,0 +1,1 @@
+Post hoc seeds 4000..4079. Compare max(BC eligibility, BBsum), matched budget AY2 and BBsum under fixed64. Check overlap of touched cells across standalone methods. Same tag and cue as primary. No tuning.

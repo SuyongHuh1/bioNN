@@ -1,0 +1,73 @@
+512
+cat                96
+rev               258
+onefix             29
+onesafe            12
+oneperfect          1
+oneexclusive        0
+upfix              75
+upsafe             41
+upperfect           1
+upexclusive         0
+samefix            29
+samesafe           12
+sameperfect         1
+sameexclusive       3
+crossfix           35
+crosssafe          16
+crossperfect        2
+crossexclusive      8
+single             46
+pair               16
+any                48
+pair_only           2
+pair_only_fix       2
+perfect             2
+paired_help         4
+dtype: int64
+455
+cat                 0
+rev               227
+onefix              1
+onesafe             1
+oneperfect          0
+oneexclusive        0
+upfix              60
+upsafe             31
+upperfect           1
+upexclusive         0
+samefix             1
+samesafe            1
+sameperfect         0
+sameexclusive       0
+crossfix            2
+crosssafe           2
+crossperfect        1
+crossexclusive      1
+single             31
+pair                2
+any                31
+pair_only           0
+pair_only_fix       0
+perfect             1
+paired_help         1
+dtype: int64
+     onesafe  upsafe  single  samesafe  crosssafe  pair_only  any
+cat                                                              
+0          1      31      31         1          2          0   31
+1          0       2       2         0          2          2    4
+2          0       2       2         0          1          0    2
+3         11       6      11        11         11          0   11
+14 0 fix safe perfect 29 12 1 random prob 4.08956398823866e-05 total 322184.0
+14 1 fix safe perfect 75 41 1 random prob 9.096445755047035e-05 total 322184.0
+14 2 fix safe perfect 29 12 1 random prob 7.179012346930247e-05 total 1127644.0
+14 3 fix safe perfect 35 16 2 random prob 8.154460994708139e-05 total 427269504.0
+22 0 fix safe perfect 78 56 4 random prob 0.00029991589382509347 total 322184.0
+22 1 fix safe perfect 148 106 10 random prob 0.0004539148100347626 total 322184.0
+uniform all pair 8.151656068156488e-05 9.935074453721123e-06
+late single union 127 changed rows 48
+only pair
+              cat  rev  onefix  onesafe  oneperfect  oneexclusive  upfix  upsafe  upperfect  upexclusive  samefix  samesafe  sameperfect  sameexclusive  crossfix  crosssafe  crossperfect  crossexclusive  single  pair   any  pair_only  pair_only_fix  perfect  paired_help
+seed  type a                                                                                                                                                                                                                                                                  
+18217 5    0    1    1   False    False       False         False  False   False      False        False    False     False        False          False      True       True         False            True   False  True  True       True           True    False         True
+           1    1    0   False    False       False         False  False   False      False        False    False     False        False          False      True       True         False            True   False  True  True       True           True    False         True

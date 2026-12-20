@@ -1,0 +1,5 @@
+       seed       late  stable   variable   period6  stablebits  anybits  countcode  sliding  residual  hasbit
+top                                                                                                           
+0    571140   0.000000       0   0.000000  0.000000           0        0          0        0         0       0
+1    571140  56.250741       1  33.414065  0.000000           2      103         43       43        47       2
+2    571140   4.073730       0   1.765625  0.921875           0        7          2        1         2       0

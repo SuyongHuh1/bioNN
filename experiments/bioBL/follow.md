@@ -1,0 +1,1 @@
+Post hoc 4300..4379 fresh nets. Diagnostics: 0.5 attenuation each hop; enabled incoming edges only; mean absolute output probability deviation from .5. Credit control depth preference times local toggle, and shifted wiring times local toggle retaining direct output signal. Separate analysis excluding candidate cells in final layer. 

@@ -1,0 +1,1 @@
+Post hoc diagnosis: first candidate only. For each hidden cell compare its original and proposed outputs on all three old inputs. Uniformly sample a row on which any hidden output differs. Diagnostic upper reference with three local checks, not an address-free rule. Compare conditional detection for single vs multiple changed switches with original marginal traces. 

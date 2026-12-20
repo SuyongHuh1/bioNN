@@ -1,0 +1,15 @@
+import pandas as pd, glob, numpy as np
+a=pd.concat([pd.read_csv(f) for f in sorted(glob.glob('*.ext'))])
+assert len(a)==2016*4*3*2
+assert np.allclose(a.replays+a.external,a.n)
+assert (a.perfect<=a.fix+1e-9).all()
+assert (a[(a['mode']=='cycle')&(a.condition!=2)].intact==1).all()
+assert (a[(a.condition==0)&(a['mode']=='strict')].tries==0).all()
+t=a.groupby(['condition','n','mode']).mean(numeric_only=True).drop(columns=['id','dist'])
+t.to_csv('extra.csv')
+u=a.groupby(['condition','n','mode','dist']).perfect.mean().unstack()
+u.to_csv('extradistance.csv')
+print(t.loc[0].round(4).to_string())
+print(t.loc[1,512].round(4).to_string())
+print(t.loc[2,512].round(4).to_string())
+print(u.loc[0,128].round(4))

@@ -1,0 +1,5 @@
+N 138273 hits 1468
+now [] seeds 103 pairs 7816 AUC [89.577 87.444 91.71 ] pooled 91.78607983623337
+past [] seeds 103 pairs 7816 AUC [77.139 74.199 80.079] pooled 77.83393039918117
+past ['bin'] seeds 90 pairs 1214 AUC [52.969 47.151 58.787] pooled 57.53706754530478
+past ['now'] seeds 56 pairs 776 AUC [53.558 46.743 60.373] pooled 56.70103092783505

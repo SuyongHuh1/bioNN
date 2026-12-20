@@ -1,0 +1,18 @@
+0 data       53.209400
+exclude    61.717320
+random     53.370523
+ex-rand     8.346796
+dtype: float64 data       0.158184
+exclude    0.288565
+random     0.177534
+ex-rand    0.279798
+dtype: float64
+8 data       51.948928
+exclude    59.760380
+random     52.446269
+ex-rand     7.314111
+dtype: float64 data       0.131720
+exclude    0.294051
+random     0.154129
+ex-rand    0.272936
+dtype: float64

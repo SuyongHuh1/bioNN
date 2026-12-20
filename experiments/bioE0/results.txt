@@ -1,0 +1,77 @@
+structure total {'n': 29748, 'remain': 21495, 'untouched': 17457, 'bychance': 8121, 'core': 1397, 'coreLeft': 916, 'otherLeft': 20579}
+no edits 73
+remain n [72.197 69.949 74.446]
+untouched n [59.255 56.263 62.246]
+bychance n [24.141 21.813 26.468]
+coreLeft core [63.644 59.017 68.27 ]
+otherLeft otherN [72.727 70.424 75.031]
+primary remain [48.057 43.783 52.331]
+active bits {'bits': 1895416, 'match': 1642106, 'ctrl': 1393744}
+distance 0
+match bits [86.115 84.337 87.893]
+ctrl bits [67.958 62.943 72.973]
+primary match [18.157 11.138 25.176]
+distance 1
+match bits [83.722 81.998 85.447]
+ctrl bits [67.374 62.223 72.525]
+primary match [16.348  9.368 23.329]
+distance 2
+match bits [85.259 83.911 86.606]
+ctrl bits [66.93  61.696 72.164]
+primary match [18.329 11.138 25.519]
+distance 3
+match bits [86.796 85.113 88.479]
+ctrl bits [68.161 63.172 73.15 ]
+primary match [18.634 11.648 25.62 ]
+distance 4
+match bits [88.628 86.839 90.417]
+ctrl bits [70.788 65.79  75.785]
+primary match [17.84  10.908 24.772]
+init [50. 50. 50.]
+A [60.612 58.302 62.922]
+AB [50.065 49.063 51.067]
+Bonly [50. 50. 50.]
+Bscore [61.458 59.013 63.903]
+Bctrl [61.328 58.71  63.946]
+reset [49.284 48.344 50.224]
+finAgain [60.221 58.044 62.399]
+finCtrl [61.328 58.996 63.661]
+ab minus reset [ 0.781 -0.567  2.13 ]
+first again control {'errFirst': 55.58, 'errAgain': 56.36, 'errCtrl': 55.69, 'editFirst': 155.38, 'editAgain': 195.54, 'editCtrl': 189.02}
+primary saving [-0.672 -2.987  1.644] vs first [-0.781 -2.407  0.845]
+paired final [-1.107 -3.581  1.367]
+pct 5
+same AB 50.781 B 50.26 delta AB [ 0.716 -0.207  1.639] difference [ 0.456 -0.558  1.47 ]
+other AB 49.414 B 49.609 delta AB [-0.651 -1.747  0.445] difference [-0.26  -1.542  1.021]
+random AB 49.805 B 49.479 delta AB [-0.26  -1.529  1.008] difference [ 0.26  -1.201  1.722]
+pct 10
+same AB 50.846 B 50.456 delta AB [ 0.781 -0.296  1.858] difference [ 0.326 -0.827  1.478]
+other AB 49.674 B 49.935 delta AB [-0.391 -1.535  0.754] difference [-0.326 -1.688  1.036]
+random AB 50.13 B 49.74 delta AB [ 0.065 -1.158  1.289] difference [ 0.326 -1.024  1.675]
+pct 20
+same AB 51.237 B 51.237 delta AB [ 1.172 -0.008  2.352] difference [-0.065 -2.013  1.882]
+other AB 49.089 B 49.479 delta AB [-0.977 -2.251  0.298] difference [-0.456 -1.887  0.975]
+random AB 49.089 B 50.13 delta AB [-0.977 -2.314  0.361] difference [-1.107 -2.884  0.671]
+pct 40
+same AB 52.539 B 52.669 delta AB [2.474 1.075 3.873] difference [-0.195 -1.582  1.192]
+other AB 48.307 B 48.307 delta AB [-1.758 -3.326 -0.19 ] difference [-0.065 -1.61   1.479]
+random AB 50.911 B 50.195 delta AB [ 0.846 -0.612  2.305] difference [ 0.651 -0.946  2.248]
+perfect A 55 still 3
+post hoc perfect subset, descriptive only, unique seeds 40
+init 52.72727272727273
+AB 51.36363636363637
+Bonly 49.54545454545455
+finAgain 69.0909090909091
+finCtrl 76.36363636363636
+errAgain 48.054545454545455
+errCtrl 45.70909090909091
+20 [np.float64(51.81818181818182), np.float64(52.72727272727273)]
+40 [np.float64(59.54545454545455), np.float64(59.09090909090909)]
+subset pooled same,ctrl remain      0.734254
+bychance    0.253805
+dtype: float64
+match    0.885811
+ctrl     0.747114
+dtype: float64
+contributing seeds 94 94
+no pattern change A 81 above initial 124

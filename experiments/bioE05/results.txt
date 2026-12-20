@@ -1,0 +1,76 @@
+all, eligible 512 165
+             all  eligible  eligible_seed_mean
+init      50.000    49.848              49.906
+A         60.205    76.061              76.779
+AB        51.025    50.758              50.843
+Bonly     50.000    48.939              48.783
+Bscore    61.084    70.000              69.850
+Bctrl     60.254    67.273              66.807
+lost      18.730    25.345              23.843
+core       1.074     3.333               3.284
+repaired  51.611    52.576              53.488
+random    51.322    51.679              52.159
+allLost   52.539    54.848              54.237
+undo      60.205    76.061              76.779
+postB     57.910    60.152              59.621
+readAB    57.129    58.182              56.765
+readB     53.906    53.788              53.956
+deltaAB   66.016    70.000              67.884
+deltaB    63.770    67.576              66.386
+readA     82.227    93.182              92.533
+A primary (89, array([ 1.328, -1.335,  3.992]))
+repaired AB (89, array([2.645, 0.029, 5.262]))
+allLost AB (89, array([3.394, 0.265, 6.524]))
+postB Bscore (89, array([-10.229, -12.977,  -7.481]))
+random AB (89, array([ 1.317, -0.045,  2.678]))
+B primary (128, array([3.223, 1.015, 5.43 ]))
+delta (128, array([2.246, 0.81 , 3.682]))
+perfect 70 init         49.64
+A           100.00
+AB           53.21
+Bonly        49.29
+Bscore       75.71
+Bctrl        72.14
+lost         17.27
+core          4.21
+repaired     56.07
+random       54.11
+allLost      59.29
+undo        100.00
+postB        66.07
+readAB       55.00
+readB        51.43
+deltaAB      69.29
+deltaB       64.64
+readA        94.64
+dtype: float64
+C circuits 174
+unit (97, array([63.746, 57.987, 69.505]))
+sync (97, array([63.137, 57.007, 69.267]))
+lag (97, array([63.717, 57.789, 69.645]))
+C primary (97, array([-0.029, -3.134,  3.077]))
+D pairs 726
+106 i         856.238498
+j        2520.907923
+base       50.088028
+one        50.948014
+two        51.456377
+both       51.779636
+joint      -0.536727
+up          0.045692
+down        0.054861
+dtype: float64
+D primary (71, array([-0.537, -2.726,  1.652]))
+joint
+ 0     655
+ 25     37
+-25     31
+ 50      2
+-50      1
+Name: count, dtype: int64
+D double vs baseline (71, array([ 1.692, -0.457,  3.841]))
+D both singles neutral 5 7
+exploratory orig 57.12890625 54.736328125 (128, array([2.393, 0.579, 4.206]))
+exploratory old 66.015625 65.185546875 (128, array([ 0.83 , -0.565,  2.225]))
+exploratory normal 51.025390625 48.974609375 (128, array([ 2.051, -0.119,  4.221]))
+A vs B only normal (128, array([ 1.025, -0.06 ,  2.111]))

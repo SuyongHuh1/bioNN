@@ -1,0 +1,1 @@
+Post hoc diagnostic, seeds 3400..3479. Test AY2 with 1/50 update probability (218 vs 4.4 edits in pilot; no guaranteed match), oracle block all non-lesioned edits, AY1 hold both traces when blocked. Noise check identical fixed32 vs varying32 using identical 32-cue initialization. Clean circuit test. Oracle is a diagnosis only.

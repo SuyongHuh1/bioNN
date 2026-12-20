@@ -1,0 +1,1 @@
+Post hoc remove base and provisional mask. Only current binary switches. Independent telegraph dynamics: per switch flip with probability 1/6 on incorrect answer, 1/16384 on success or during silent rest. No switches chosen centrally. Also compare frozen on success/rest and matched unconditional slow noise. Same 2016 tasks, new streams, 48 runs each; no task filtering. 

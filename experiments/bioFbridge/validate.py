@@ -1,0 +1,10 @@
+from pathlib import Path
+s=Path('bridge.cpp').read_text().replace('4600;seed<4680','7400;seed<7480')
+s=s.replace('for(int split:{0,1})','for(int split:{0,1})for(int rule:{0,1,2})').replace('repair,split,mode','repair,split,rule,mode').replace("<<split<<','<<mode","<<split<<','<<rule<<','<<mode")
+s=s.replace('for(auto j:n.src[i])p-=delta(i/12,j);','if(rule==0)for(auto j:n.src[i])p-=delta(i/12,j);if(rule==2){p*=8;for(auto j:n.src[i])p-=delta(i/12,j);}')
+s=s.replace('for(int mode:{0,1,2,3})','for(int mode:{0,2})')
+s=s.replace('for(int j=0;j<512;j++){\n if(!wrong','for(int j=0;j<512;j++){\n if(!wrong')
+s=s.replace('q=8*pool[(q/8)%pool.size()]+q%8;', 'q=8*pool[pick()%pool.size()]+q%8;').replace('S s=start;','mt19937 pick(seed*120+t);S s=start;')
+Path('val.cpp').write_text(s)
+s=Path('reservoir.py').read_text().replace('5]=1;inp[1,5:10]=1','8]=1;inp[1,8:16]=1').replace('v=(a@x-b@y+inp[u]>th).astype(float);q','v=(a@x-b@y>th).astype(float);v[:16]=inp[u,:16];q').replace('v-10/e','v-16/e').replace("['local','loop','static','ip','sorn']","['static','ip','sorn']").replace("'res'+","'clamp'+")
+Path('clamp.py').write_text(s)

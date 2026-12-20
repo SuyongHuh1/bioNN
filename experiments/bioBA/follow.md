@@ -1,0 +1,1 @@
+Post hoc replication seeds 3800..3879, identical fixed64/vary32; measure touched direct cells and contacts. Extra clean stress: initial 16 complementary pairs vs varying 16 of 32 pairs, each input bit at 50% every block. Hold out 64 other pairs. Test for false edits due to joint distribution changes. No retuning.
