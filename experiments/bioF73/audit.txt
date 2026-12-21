@@ -1,0 +1,6 @@
+I strong, final 8 22
+K strong, final 9 21
+C strong, final 9 22
+X strong, final 0 0
+K C identical records except opportunities 571
+9 paired comparisons matched
