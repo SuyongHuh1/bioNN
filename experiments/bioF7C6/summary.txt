@@ -1,0 +1,46 @@
+sample [2]
+D 1376 1422 0.967651
+U 976 1047 0.932187
+Z 11498 12003 0.957927
+UZ 12474 13050 0.955862
+DU all [108, 111] weight - 0.035464 0.007937 0.062991
+DU size [108, 111] weight 1042 0.035895 0.008184 0.063607
+DZ all [108, 124] weight - 0.009724 -0.00816 0.027608
+DZ size [108, 124] weight 1421 -0.001859 -0.018693 0.014976
+UZ all [111, 124] weight - -0.02574 -0.054271 0.002791
+UZ size [111, 124] weight 1045 -0.036453 -0.06402 -0.008887
+U paths >=2 opportunities, >=2 blocked, pairs, null mean, p 212 200 2205 2142.473736868434 0.001
+sample [3, 4]
+D 2747 2820 0.974113
+U 2110 2222 0.949595
+Z 24007 25060 0.957981
+UZ 26117 27282 0.957298
+DU all [211, 217] weight - 0.024519 0.007809 0.041228
+DU size [211, 217] weight 2216 0.024671 0.007817 0.041524
+DZ all [211, 247] weight - 0.016133 0.003665 0.0286
+DZ size [211, 247] weight 2819 0.005167 -0.006742 0.017077
+UZ all [217, 247] weight - -0.008386 -0.025495 0.008723
+UZ size [217, 247] weight 2222 -0.019774 -0.035783 -0.003764
+U paths >=2 opportunities, >=2 blocked, pairs, null mean, p 437 419 5252 5137.185092546273 0.0005
+arm action full actual count
+H allow D D 58
+H allow U U 111
+H allow Z Z 964
+H stop D Z 1681
+H stop U Z 790
+H stop Z Z 8107
+L allow D D 31
+L allow U U 52
+L allow Z Z 762
+L partial D D 8
+L partial D U 24
+L partial D Z 666
+L partial U D 1
+L partial U U 60
+L partial U Z 228
+L partial Z D 3
+L partial Z U 15
+L partial Z Z 2723
+L stop D Z 1103
+L stop U Z 320
+L stop Z Z 5029
