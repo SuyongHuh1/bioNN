@@ -1,0 +1,3 @@
+exact cases 191 mean edits 9.968586387434556 median 9 self 1144 of 1904
+mismatch cases 1250 mean edits 36.576 median 30.0 self 13536 of 45720
+unchanged cases 97 mean edits 1.2164948453608246 median 0 self 118 of 118
