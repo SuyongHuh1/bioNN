@@ -1,0 +1,26 @@
+0_C 1567 115
+0_R 681 113
+0_silent 297 96
+5_C 3167 103
+5_R 704 95
+5_silent 605 83
+C 4734 125
+R 1385 124
+arrivals_-1 521 120
+arrivals_0 57 39
+arrivals_1 807 123
+bundle 1585 126
+decision 1 1
+decision_row 1 1
+edits 7021 126
+empty 463 68
+return_row 1893 124
+score_row 31 23
+sender 1425 124
+silent 902 119
+direction Counter({('stronger', 'exc', 1): 695, ('weaker', 'exc', -1): 278, ('stronger', 'exc', -1): 201, ('weaker', 'exc', 1): 96, ('stronger', 'inh', -1): 38, ('stronger', 'exc', 0): 37, ('weaker', 'exc', 0): 18, ('weaker', 'inh', 1): 9, ('stronger', 'inh', 1): 7, ('weaker', 'inh', -1): 4, ('stronger', 'inh', 0): 1, ('weaker', 'inh', 0): 1})
+lag min median max 2 8 20
+mixed bundles 692 seeds 122
+stable R C diff low high 0.8045239 0.8606421 -0.0561182 -0.1106006 -0.0016357
+J_full-minus R C diff low high -0.0013625 0.0030808 -0.0044433 -0.0175645 0.0086779
+K_full-minus R C diff low high 1.4e-05 0.0025845 -0.0025705 -0.0369473 0.0318062

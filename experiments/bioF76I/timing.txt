@@ -1,0 +1,1 @@
+return,possible,score,decision,earliest<=17 [ 1893, 1489, 31, 1, 740 ]
