@@ -1,0 +1,4 @@
+Post hoc R opposite seed count 134 joint, exclusive, J, loss (pp) [-0.6549, 0.1363, 0.1185, -2.2394]
+Post hoc R same seed count 134 joint, exclusive, J, loss (pp) [0.1069, 0.0127, 0.224, -1.4101]
+Verified 20 matched differences
+{'total': 127326, 'flat': 94201, 'flatJoint': 215, 'bothLoss': 992, 'bothLossJoint': 11, 'origCostJoint': 2, 'bothBad': 1328, 'badReverse': 4, 'badJoint': 4, 'originalBadJoint': 2}

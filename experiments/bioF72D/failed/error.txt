@@ -1,0 +1,1 @@
+First independent audit.py stopped at line 36: ValueError: too many values to unpack (expected 1). Use (type,rev) as one starting condition key per plan.

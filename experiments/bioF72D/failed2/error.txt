@@ -1,0 +1,1 @@
+Audit attempt 2 line 39 AssertionError. Nested position within path gave unequal weights to observed (path,position) groups when one was missing. Combined path and position as one key per plan.

@@ -1,6 +1,6 @@
 # 다음 세션을 위한 인수인계
 
-> **최신 상태** [F7-2C까지 완료](../experiments/bioF72C/README.md) · [중간 점검](F7-REVIEW.md) · [F6](F6.md) · [다음 세션 요청](PROMPT.md). 아래는 E3 당시 기록이다. 후속 실험은 사전 계획과 결과를 GitHub에 계속 보존한다.
+> **최신 상태** [F7-2D까지 완료](../experiments/bioF72D/README.md) · [중간 점검](F7-REVIEW.md) · [F6](F6.md) · [다음 세션 요청](PROMPT.md). 아래는 E3 당시 기록이다. 후속 실험은 사전 계획과 결과를 GitHub에 계속 보존한다.
 
 
 ## 그대로 전달할 요청
