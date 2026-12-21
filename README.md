@@ -1,5 +1,7 @@
 # bioNN · 경험이 연산 회로에 남는 조건
 
+**[F7-6C 완료](experiments/bioF76C/README.md)** · 새 순서에서 A 연속 동일과 B 개선의 동시 달성은 S 선택 7.13%, 무작위 경로 5.59%, 원상태 4.39%였다. 선택의 재현성은 미확정이다. [F7-6A 원자료 대조](experiments/bioF76A/recovery.csv)도 완료했다.
+
 **새 대화를 열 때** [첫 메시지 복사](docs/PROMPT.md) · [연구 인수인계](docs/SESSION.md)
 
 [인간 뇌 연구에서 얻은 단서와 F7-1A 진단 제안](docs/F7-BIOLOGY.md)
