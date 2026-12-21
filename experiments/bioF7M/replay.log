@@ -1,0 +1,10 @@
+plan.md: OK
+run.cpp: OK
+launch.sh: OK
+verify.py: OK
+../bioE3/common.h: OK
+../bioE3/learner.h: OK
+../bioE3/net.h: OK
+raw.tar.xz: OK
+raw.part00: OK
+520 checked

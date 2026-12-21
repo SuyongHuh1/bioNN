@@ -1,0 +1,10 @@
+matched.cpp: In function ‘int main(int, char**)’:
+matched.cpp:40:8: error: ‘meta’ was not declared in this scope
+   40 |     if(meta||slow)for(int i=0;i<N;i++)for(int t=3;t<25;t++)if(z.s.x[t][i]){fired.set(i);break;}
+      |        ^~~~
+matched.cpp:40:14: error: ‘slow’ was not declared in this scope
+   40 |     if(meta||slow)for(int i=0;i<N;i++)for(int t=3;t<25;t++)if(z.s.x[t][i]){fired.set(i);break;}
+      |              ^~~~
+matched.cpp:44:20: error: ‘meta’ was not declared in this scope
+   44 |      double factor=meta?exp(-m[q]*u):1.;
+      |                    ^~~~

@@ -1,0 +1,7 @@
+16 primary comparisons matched
+I 2
+H 0
+P 25
+M 6
+C 0
+MC 3
