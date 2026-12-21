@@ -1,5 +1,7 @@
 # bioNN · 경험이 연산 회로에 남는 조건
 
+**[F7-6D 완료](experiments/bioF76D/README.md)** · 새 순서와 새 연결 추첨에서 동시 성공 8.15%, 무작위 경로 6.39%. 최종 정확도와의 결합 이득 및 시작 A≥3에서의 이점은 미확정이다. F7-6E는 미실행 제안이다.
+
 **[F7-6C 완료](experiments/bioF76C/README.md)** · 새 순서에서 A 연속 동일과 B 개선의 동시 달성은 S 선택 7.13%, 무작위 경로 5.59%, 원상태 4.39%였다. 선택의 재현성은 미확정이다. [F7-6A 원자료 대조](experiments/bioF76A/recovery.csv)도 완료했다.
 
 **새 대화를 열 때** [첫 메시지 복사](docs/PROMPT.md) · [연구 인수인계](docs/SESSION.md)
