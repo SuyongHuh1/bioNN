@@ -1,0 +1,5 @@
+decision differences [((51047, 0, 0, 2, 4058), 15, 4, 4, 0, 0.0, 0.06058693718652421, 0.05399849428795278), ((51181, 0, 1, 1, 155), 9, 4, -2, 2, 0.06058693718652421, 0.0, 0.027503018267452717)]
+total expected disagreements under redrawn common uniforms on fixed path 2.671966415785236
+all seeds cases single_sign net_positive mean_ratio 122 294 219 127 0.9285409347279006
+one_row seeds cases single_sign net_positive mean_ratio 115 246 192 103 0.9307552745233124
+multiple_rows seeds cases single_sign net_positive mean_ratio 39 48 27 24 0.893012324661145
