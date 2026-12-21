@@ -1,0 +1,6 @@
+sample 0 C6 Counter({'Z': 12003, 'ZH': 11498, 'D': 1422, 'DH': 1376, 'U': 1047, 'UH': 976}) eligible Counter({'D': 1392, 'U': 995})
+match_correct False events/seeds [('D', 1220, 107), ('U', 869, 111)] weight 801 D U diff lo hi 4.000073 5.228488 1.228415 0.562609 1.894221
+match_correct True events/seeds [('D', 966, 103), ('U', 651, 109)] weight 448 D U diff lo hi 4.088228 4.381791 0.293563 -0.631689 1.218815
+sample 1 C6 Counter({'Z': 25060, 'ZH': 24007, 'D': 2820, 'DH': 2747, 'U': 2222, 'UH': 2110}) eligible Counter({'D': 2777, 'U': 2144})
+match_correct False events/seeds [('D', 2548, 209), ('U', 1944, 214)] weight 1778 D U diff lo hi 4.119926 5.267108 1.147182 0.627281 1.667084
+match_correct True events/seeds [('D', 2182, 206), ('U', 1587, 213)] weight 1130 D U diff lo hi 4.200774 4.6642 0.463426 -0.178943 1.105795
