@@ -1,0 +1,2 @@
+Counter({'all_damage': 1363, 'tie_gain_diff': 973, 'tie_loss_diff': 960, 'tie': 720, 'choice_loss_diff': 600, 'choice_gain_diff': 561, 'tie_avoided': 474, 'choice': 411, 'choice_avoided': 275, 'single': 120, 'no_pair': 112})
+O-R gross gains per path -0.62109375 -0.9899592563990447 -0.25222824360095536
