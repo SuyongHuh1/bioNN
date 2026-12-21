@@ -1,0 +1,4 @@
+I {'start': 1024, 'old': 879, 'oldHeld': 740, 'new': 342, 'newHeld': 214, 'lostDuringA': 145, 'allHeld': 954, 'allA': 1221, 'Bearned': 289, 'Blost': 69, 'newContinuous': 96, 'jointNew': 86, 'strongNew': 1} new retention 0.6257309941520468
+W {'start': 1024, 'old': 878, 'oldHeld': 709, 'new': 406, 'newHeld': 224, 'lostDuringA': 146, 'allHeld': 933, 'allA': 1284, 'Bearned': 369, 'Blost': 127, 'newContinuous': 80, 'jointNew': 90, 'strongNew': 1} new retention 0.5517241379310345
+P {'start': 1024, 'old': 1006, 'oldHeld': 993, 'new': 140, 'newHeld': 131, 'lostDuringA': 18, 'allHeld': 1124, 'allA': 1146, 'Bearned': 92, 'Blost': 2, 'newContinuous': 129, 'jointNew': 35, 'strongNew': 20} new retention 0.9357142857142857
+WP {'start': 1024, 'old': 1008, 'oldHeld': 992, 'new': 163, 'newHeld': 153, 'lostDuringA': 16, 'allHeld': 1145, 'allA': 1171, 'Bearned': 110, 'Blost': 0, 'newContinuous': 147, 'jointNew': 46, 'strongNew': 22} new retention 0.9386503067484663
