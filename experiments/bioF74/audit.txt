@@ -1,0 +1,23 @@
+D group A -0.41336 -2.12533 1.29861
+D group J -0.0372 -1.04975 0.97535
+D group current 3.51002 1.00624 6.01379
+D group joint 0.37557 -1.61238 2.36351
+D group loss 1.08655 -3.75518 5.92827
+D group otherB -0.71807 -2.72577 1.28964
+F group A -0.57787 -1.39616 0.24043
+F group J 0.02305 -0.54344 0.58954
+F group current 4.19572 2.66252 5.72892
+F group joint 0.23351 -1.38237 1.8494
+F group loss 2.35236 0.0321 4.67262
+F group otherB -0.56663 -1.55066 0.4174
+N group A -0.42544 -1.18961 0.33874
+N group J 0.07285 -0.46944 0.61515
+N group current 3.38683 2.29983 4.47384
+N group joint -0.02055 -1.46247 1.42137
+N group loss 1.48774 -0.50666 3.48214
+N group otherB -0.36742 -1.29354 0.55871
+12 primary and 18 secondary contrasts checked
+Current row failures: seed type rev step row m k base all selected damaging_single_drops
+D 0 []
+N 1 [(34013, 5, 1, 35, 0, 48, 31, 158, 94, 70, 0)]
+F 2 [(34013, 5, 1, 35, 0, 48, 24, 158, 94, 68, 0), (34175, 0, 0, 99, 0, 17, 9, 150, 149, 133, 0)]

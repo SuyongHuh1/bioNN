@@ -1,0 +1,2 @@
+failed/replay.sh.orig: line 13: syntax error near unexpected token `)'
+failed/replay.sh.orig: line 13: `python3 >post.txt)'
