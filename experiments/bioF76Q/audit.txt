@@ -1,0 +1,1 @@
+6P overlap: conditions 64 starting states 192 R and F repeat outcomes 40
