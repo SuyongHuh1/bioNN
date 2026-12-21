@@ -1,0 +1,4 @@
+verified 6 direction contrasts and all raw pair classes
+post hoc deduplicated by seed type rev path unordered edge-direction pair 173700
+{'inert': 134809, 'inertGain': 365, 'inertLoss': 430, 'inertJoint': 239, 'inertJointOriginal': 61, 'eachJoint': 388, 'remainJoint': 361, 'reversal': 3, 'reversalOriginal': 0}
+both single A counts decline, combined preserve A and gain B: 7 of which original A retained: 2

@@ -1,0 +1,14 @@
+,seed,ty,rev,h,pos,mode,draw,x,wx,y,wy,zz,first,dx,dy,X,Y,Z,class,positive,zero,negative,joint,interaction,bothJoint,safe,signed
+22920,31132,0,0,0,1,1,0,388,1,298,1,14,1,-1,-1,140,138,142,bothFlat,True,False,False,True,12.5,False,True,False
+154600,31131,5,1,0,0,1,16,4002,2,180,1,111,0,1,1,237,238,239,bothFlat,True,False,False,True,12.5,False,True,True
+293,31002,0,0,1,0,0,5,3993,2,4025,1,171,1,-1,-1,59,171,187,bothFlat,True,False,False,True,12.5,False,False,False
+302,31002,0,0,1,0,0,14,42,-1,3993,2,171,1,-1,-1,171,59,187,bothFlat,True,False,False,True,12.5,False,False,False
+591,31004,0,1,0,0,0,15,203,1,204,1,154,2,-1,-1,154,154,186,bothFlat,True,False,False,True,12.5,False,False,True
+19611,31119,0,1,0,0,1,3,3945,1,4042,1,71,0,-1,-1,55,103,7,bothGood,False,False,True,False,-37.5,True,False,False
+35995,31213,0,0,0,1,1,19,3887,1,3871,1,67,4,-1,-1,111,79,40,bothGood,False,False,True,False,-75.0,False,False,False
+48371,31024,0,1,1,1,1,11,3949,1,3813,1,158,0,-1,1,190,190,150,bothGood,False,False,True,False,-37.5,True,False,False
+70255,31144,5,1,1,1,1,7,3012,1,3325,1,165,3,-1,1,164,104,236,bothBad,True,False,False,False,37.5,False,False,False
+76107,31185,5,0,0,1,1,3,1965,1,1872,1,235,1,-1,1,230,225,247,bothBad,True,False,False,False,50.0,False,False,False
+77352,31193,5,1,1,1,1,0,573,2,390,1,110,4,-1,1,219,238,154,bothGood,False,False,True,False,-37.5,False,False,False
+81293,31217,0,0,0,1,1,5,3876,1,3821,1,109,0,-1,1,159,125,92,bothGood,False,False,True,False,-37.5,False,False,True
+102229,31092,0,0,0,1,1,13,3939,1,3851,-1,154,6,1,-1,138,152,185,bothBad,True,False,False,False,37.5,False,False,False

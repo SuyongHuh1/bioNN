@@ -1,0 +1,2 @@
+A cost alone, joint success 31131 5 1 0 2855 3601 111 103 237 239 first loss 0
+{'draws': 43425, 'inert': 32577, 'inertGain': 121, 'inertLoss': 116, 'inertJoint': 79, 'inertJointOriginal': 23, 'good': 374, 'goodGain': 346, 'goodLoss': 1, 'bad': 527, 'badGain': 0}
