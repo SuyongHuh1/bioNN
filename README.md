@@ -4,7 +4,7 @@
 
 [인간 뇌 연구에서 얻은 단서와 F7-1A 진단 제안](docs/F7-BIOLOGY.md)
 
-[F7-6A 본 시험 기록](experiments/bioF76A/README.md) · 균등 교란에서 출력 여유의 일관된 우위 미확정
+**[F7-6B 완료](experiments/bioF76B/README.md)** · 당장 판정이 바뀌지 않는 수정은 이후 결과를 바꿨지만 평균 개선 미확정. [F7-6A 재검증과 보충](experiments/bioF76A/README.md)에서 역방향 후보 변경 시 큰 출력 여유는 정답과 오답을 모두 유지하는 경향을 보였다.
 
 **[F7-5A/B 및 전파 진단 완료](experiments/bioF75/README.md)** · 반복 민감도에 따른 보호는 미채택. 다음은 같은 판정 안에 남은 차이가 후속 수정에 미치는 영향을 진단한다.
 

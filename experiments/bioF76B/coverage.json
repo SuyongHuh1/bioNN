@@ -1,0 +1,20 @@
+{
+  "B.conditions": 256,
+  "B.eligible": 255,
+  "B.nI": 255,
+  "B.triesT": 2492,
+  "B.acceptT": 2040,
+  "B.nT1": 255,
+  "B.nT8": 255,
+  "B.triesU": 2167,
+  "B.acceptU": 2040,
+  "B.nU1": 255,
+  "B.nU8": 255,
+  "B.complete": 255,
+  "B.high": 68,
+  "B.I.success": 14,
+  "B.T1.success": 12,
+  "B.T8.success": 14,
+  "B.U1.success": 13,
+  "B.U8.success": 12
+}

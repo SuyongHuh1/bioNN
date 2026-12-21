@@ -1,0 +1,14 @@
+{
+  "A.conditions": 512,
+  "A.R": 2649,
+  "A.equal": 1914,
+  "A.pairs": 644,
+  "A.comboOnly": 7,
+  "A.soloOnly": 19,
+  "X.conditions": 512,
+  "X.R": 3172,
+  "X.equal": 2278,
+  "X.pairs": 761,
+  "X.valid": 759,
+  "X.noWrong": 2
+}
