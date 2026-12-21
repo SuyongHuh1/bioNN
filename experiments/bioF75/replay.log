@@ -1,0 +1,16 @@
+plan.md: OK
+observe.inc: OK
+run.cpp: OK
+launch.sh: OK
+verify.py: OK
+../bioE3/common.h: OK
+../bioE3/learner.h: OK
+../bioE3/net.h: OK
+raw.tar.xz: OK
+raw.part00: OK
+raw.part01: OK
+raw.part02: OK
+raw.part03: OK
+raw.part04: OK
+trace.tar.xz: OK
+386 check.log

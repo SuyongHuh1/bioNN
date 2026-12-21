@@ -1,0 +1,2 @@
+{'proposals': 82793, 'complete': 79252, 'repeatF': 29062, 'alsoWrong': 21017}
+8 primary contrasts and R/S matching counts passed
