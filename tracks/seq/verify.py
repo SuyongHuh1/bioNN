@@ -16,6 +16,7 @@ J=[('S00-learning-length','long.cpp',0,'59000 59001 1024',None),
 ('S12-spill','k.cpp',512,'97003 1 0 1024 1 32','97003.csv'),('S14-order-task','o2.cpp',512,'98003 0 0','0_98003.csv'),('S14-order-task','o2.cpp',512,'98003 0.5 0','0.5_98003.csv'),
 ('S15-predict-next','f.cpp',512,'99003 .0625 0 3 512 6','f_99003.csv'),
 ('S16-used-wiring','g.cpp',0,'99103 .0625 0 3 512 6','g_99103.csv'),
+('S17-fade-sprout','t.cpp',0,'99203 .0625 0 3 512 6 .02 .002 0 1','t_99203.csv'),('S18-shrink','u.cpp',0,'99303 .0625 0 3 512 6 .02 8 1','u1_99303.csv'),
 ('S13-order-seen','q.cpp',512,'97003 1 0 1024 1 32',None),('S06-free-activity','c.cpp',0,'90003',None)]
 def ref(d,f):
     p=os.path.join(H,d,'raw',f)
