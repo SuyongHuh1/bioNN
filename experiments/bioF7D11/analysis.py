@@ -18,7 +18,7 @@ for f in sorted(glob.glob('raw/*.csv')):
    vals=[list(map(float,v.split(':'))) for v in x]
    P[k]=None
    if min(v[1] for v in vals)>0:
-    rep,again,cue,ctx,b=[100*l/h for score,m,l,h in vals]
+    rep,again,cue,ctx,b=[100*(l/h) for score,m,l,h in vals]
     assert rep==100
     P[k]=[rep,cue,ctx,b,(cue+ctx)/2-b,cue-b,ctx-b,len({v[0]>0 for v in vals})==1]
   elif kind=='T':
