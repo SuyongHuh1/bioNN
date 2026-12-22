@@ -1,0 +1,4 @@
+seeds 64 skip [] cases 245760
+P first recovery tick (0 censored) [22197     0     0     0     0     0     0     0     0     0     0 13332
+   603  1147  1372   556   426   467   246   232   182   200]
+S all stable G changes, S any changes G stable 17 19
