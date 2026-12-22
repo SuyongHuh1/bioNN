@@ -1,0 +1,58 @@
+replay 128
+W
+A 7.422 71.484 91.016 ('strict', 89.062) ('f1', 67.843) ('w', 515.75) ('d', 0) ('moved', 0) ('reset', 91.016) ('resetEnd', 96.875) full/end n 46 62
+X 9.375 75.391 88.672 ('strict', 87.5) ('f1', 69.968) ('w', 562.078) ('d', 0) ('moved', 0) ('reset', 88.672) ('resetEnd', 93.75) full/end n 38 60
+old 91.016 67.188 33.203 ('strict', 25.781) ('f1', 39.497) ('w', 522.297) ('d', 0) ('moved', 0) ('reset', 33.203) ('resetEnd', 25) full/end n 0 16
+new 1.953 50 89.062 ('strict', 87.5) ('f1', 66.089) ('w', 522.297) ('d', 0) ('moved', 0) ('reset', 89.062) ('resetEnd', 93.75) full/end n 42 60
+retained 0 of 46 both 0
+X examples fail/success 103008 103000
+WR
+A 7.422 34.375 60.156 ('strict', 55.078) ('f1', 47.21) ('w', 1191.031) ('d', 0) ('moved', 1002.719) ('reset', 60.156) ('resetEnd', 64.062) full/end n 5 41
+X 9.375 47.656 66.406 ('strict', 63.281) ('f1', 56.052) ('w', 1161.016) ('d', 0) ('moved', 976.25) ('reset', 66.406) ('resetEnd', 34.375) full/end n 4 22
+old 60.156 39.453 15.234 ('strict', 9.766) ('f1', 33.978) ('w', 937.156) ('d', 0) ('moved', 743.328) ('reset', 15.234) ('resetEnd', 7.812) full/end n 0 5
+new 0.391 15.234 51.953 ('strict', 49.219) ('f1', 46.885) ('w', 937.156) ('d', 0) ('moved', 743.328) ('reset', 51.953) ('resetEnd', 51.562) full/end n 8 33
+retained 0 of 5 both 0
+X examples fail/success 103000 103009
+H
+A 7.422 82.422 100 ('strict', 99.609) ('f1', 87.164) ('w', 6920.984) ('d', 0) ('moved', 0) ('reset', 100) ('resetEnd', 100) full/end n 64 64
+X 9.375 79.688 97.266 ('strict', 96.094) ('f1', 84.668) ('w', 8025.266) ('d', 0) ('moved', 0) ('reset', 97.266) ('resetEnd', 95.312) full/end n 57 61
+old 100 52.734 10.938 ('strict', 7.422) ('f1', 36.597) ('w', 5156.312) ('d', 0) ('moved', 0) ('reset', 10.938) ('resetEnd', 0) full/end n 0 0
+new 0.781 64.453 98.828 ('strict', 98.828) ('f1', 81.569) ('w', 5156.312) ('d', 0) ('moved', 0) ('reset', 98.828) ('resetEnd', 100) full/end n 61 64
+retained 0 of 64 both 0
+X examples fail/success 103012 103000
+D
+A 7.422 21.875 36.719 ('strict', 26.562) ('f1', 26.124) ('w', 0) ('d', 581.266) ('moved', 0) ('reset', 7.422) ('resetEnd', 0) full/end n 2 37
+X 9.375 27.734 43.359 ('strict', 31.641) ('f1', 30.45) ('w', 0) ('d', 625.25) ('moved', 0) ('reset', 9.375) ('resetEnd', 0) full/end n 2 39
+old 36.719 27.734 19.922 ('strict', 14.453) ('f1', 23.113) ('w', 0) ('d', 550.234) ('moved', 0) ('reset', 7.422) ('resetEnd', 0) full/end n 0 4
+new 3.516 11.328 26.172 ('strict', 24.609) ('f1', 28.893) ('w', 0) ('d', 550.234) ('moved', 0) ('reset', 5.859) ('resetEnd', 0) full/end n 0 23
+retained 0 of 2 both 0
+X examples fail/success 103000 103002
+C
+A 7.422 64.453 93.359 ('strict', 92.188) ('f1', 70.033) ('w', 251.328) ('d', 157.984) ('moved', 0) ('reset', 74.219) ('resetEnd', 84.375) full/end n 49 63
+X 9.375 70.312 92.969 ('strict', 92.188) ('f1', 73.476) ('w', 271.594) ('d', 162.828) ('moved', 0) ('reset', 76.172) ('resetEnd', 48.438) full/end n 47 62
+old 93.359 72.656 41.797 ('strict', 32.812) ('f1', 43.115) ('w', 251.375) ('d', 156.672) ('moved', 0) ('reset', 33.203) ('resetEnd', 12.5) full/end n 2 16
+new 2.344 42.578 87.891 ('strict', 86.719) ('f1', 66.39) ('w', 251.375) ('d', 156.672) ('moved', 0) ('reset', 67.969) ('resetEnd', 70.312) full/end n 39 62
+retained 2 of 49 both 0
+X examples fail/success 103046 103000
+CR
+A 7.422 57.422 93.75 ('strict', 91.406) ('f1', 68.268) ('w', 316.891) ('d', 219.906) ('moved', 164.094) ('reset', 85.156) ('resetEnd', 92.188) full/end n 50 62
+X 9.375 65.625 93.359 ('strict', 90.625) ('f1', 71.317) ('w', 337.469) ('d', 227.406) ('moved', 169.188) ('reset', 76.172) ('resetEnd', 56.25) full/end n 48 59
+old 93.75 72.266 44.531 ('strict', 36.719) ('f1', 42.04) ('w', 312.797) ('d', 216.297) ('moved', 161.641) ('reset', 39.844) ('resetEnd', 17.188) full/end n 3 16
+new 1.172 39.062 87.5 ('strict', 85.547) ('f1', 63.879) ('w', 312.797) ('d', 216.297) ('moved', 161.641) ('reset', 73.047) ('resetEnd', 75) full/end n 37 61
+retained 2 of 50 both 1
+X examples fail/success 103001 103000
+test W absolute A512_item 85 64 91.015625 84.162348 97.868902 0
+test W WR A512_item 0 55 30.859375 20.054241 41.664509 1
+test W WR A512_f1 0 64 20.633706 17.204778 24.062633 1
+replication open
+test C W X512_end 0 6 3.125 -10.306038 16.556038 0
+test C W X512_item -5 22 4.296875 -2.327454 10.921204 1
+test C CR X512_end 0 7 4.6875 -9.748606 19.123606 0
+test C CR X512_item -5 17 -0.390625 -6.069634 5.288384 0
+timing open
+test C W both 0 0 0 0.0 0.0 0
+test C CR both 0 1 -1.5625 -7.03125 3.90625 0
+sequential open
+X512_end Counter({(1, 1, 1): 54, (1, 1, 0): 4, (0, 1, 1): 3, (1, 0, 1): 2, (0, 1, 0): 1})
+X512_full Counter({(1, 1, 1): 30, (0, 1, 1): 10, (0, 0, 0): 8, (0, 1, 0): 4, (0, 0, 1): 4, (1, 0, 1): 4, (1, 1, 0): 3, (1, 0, 0): 1})
+both Counter({(0, 0, 0): 63, (0, 0, 1): 1})
