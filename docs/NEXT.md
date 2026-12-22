@@ -1,9 +1,30 @@
-# 다음 실험 F6-0 · 지금 배선으로 두 과제를 동시에 풀 수 있는가
+# 다음 작업 · 중간점검 ② 이후
 
-> **최신 상태** [F7-C5 완료](../experiments/bioF7C5/README.md) · [F7-C4 완료](../experiments/bioF7C4/README.md) · [F7-C3 완료](../experiments/bioF7C3/README.md) · [F7-C2 완료](../experiments/bioF7C2/README.md) · [F7-C1 완료](../experiments/bioF7C1/README.md) · [중간점검 1](../experiments/bioF7Review1/README.md) · [F7-6Q 완료](../experiments/bioF76Q/README.md) · [F7-6P 완료](../experiments/bioF76P/README.md) · [중복 점검](F7-6P-REVIEW.md) · [F7-6O 완료](../experiments/bioF76O/README.md) · [F7-6N 완료](../experiments/bioF76N/README.md) · [F7-6M 완료](../experiments/bioF76M/README.md) · [F7-6L 완료](../experiments/bioF76L/README.md) · [F7-6K 완료](../experiments/bioF76K/README.md) · [F7-6J 완료](../experiments/bioF76J/README.md) · [F7-6I 완료](../experiments/bioF76I/README.md) · [F7-6H 완료](../experiments/bioF76H/README.md) · [F7-6G 완료](../experiments/bioF76G/README.md) · [F7-6F 완료](../experiments/bioF76F/README.md) · [F7-6E 완료](../experiments/bioF76E/README.md) · [F7-6D 완료](../experiments/bioF76D/README.md) · [F7-6C 완료](../experiments/bioF76C/README.md) · [F7-6B 완료](../experiments/bioF76B/README.md) · [F7-6A 및 보충](../experiments/bioF76A/README.md) · [F7-5A/B 완료](../experiments/bioF75/README.md) · [F7-M](../experiments/bioF7M/README.md) · [F7-4](../experiments/bioF74/README.md) · [중간 점검](F7-REVIEW.md) · [F6](F6.md) · [다음 세션 요청](PROMPT.md). 아래는 E3 당시 기록이다. 후속 실험은 사전 계획과 결과를 GitHub에 계속 보존한다.
+> **현재 기준** [중간점검 ②](F7-C7-REVIEW.md) · [다음 작업](NEXT.md) · [복사용 프롬프트](PROMPT.md) · [F7-C7](../experiments/bioF7C7/README.md) · [F7-C6](../experiments/bioF7C6/README.md)
+
+> **이전 단계별 기록** [F7-C5 완료](../experiments/bioF7C5/README.md) · [F7-C4 완료](../experiments/bioF7C4/README.md) · [F7-C3 완료](../experiments/bioF7C3/README.md) · [F7-C2 완료](../experiments/bioF7C2/README.md) · [F7-C1 완료](../experiments/bioF7C1/README.md) · [중간점검 1](../experiments/bioF7Review1/README.md) · [F7-6Q 완료](../experiments/bioF76Q/README.md) · [F7-6P 완료](../experiments/bioF76P/README.md) · [중복 점검](F7-6P-REVIEW.md) · [F7-6O 완료](../experiments/bioF76O/README.md) · [F7-6N 완료](../experiments/bioF76N/README.md) · [F7-6M 완료](../experiments/bioF76M/README.md) · [F7-6L 완료](../experiments/bioF76L/README.md) · [F7-6K 완료](../experiments/bioF76K/README.md) · [F7-6J 완료](../experiments/bioF76J/README.md) · [F7-6I 완료](../experiments/bioF76I/README.md) · [F7-6H 완료](../experiments/bioF76H/README.md) · [F7-6G 완료](../experiments/bioF76G/README.md) · [F7-6F 완료](../experiments/bioF76F/README.md) · [F7-6E 완료](../experiments/bioF76E/README.md) · [F7-6D 완료](../experiments/bioF76D/README.md) · [F7-6C 완료](../experiments/bioF76C/README.md) · [F7-6B 완료](../experiments/bioF76B/README.md) · [F7-6A 및 보충](../experiments/bioF76A/README.md) · [F7-5A/B 완료](../experiments/bioF75/README.md) · [F7-M](../experiments/bioF7M/README.md) · [F7-4](../experiments/bioF74/README.md) · [중간 점검](F7-REVIEW.md) · [F6](F6.md) · [다음 세션 요청](PROMPT.md). 아래는 E3 당시 기록이다. 후속 실험은 사전 계획과 결과를 GitHub에 계속 보존한다.
 
 
-**설계 초안, 미실행.** [E3](../experiments/bioE3/README.md)의 결합 실험은 A를 조금 더 지키는 대신 B를 덜 배웠다. 두 기억을 모두 표현하는 회로가 처음부터 거의 없다면, 보호와 판독을 바꾸는 실험만으로는 원인을 가르기 어렵다. 반대로 그런 회로가 많아도 드문 수정 경로나 부정확한 크레딧 탓에 못 찾을 수 있다.
+## 먼저 확인할 것
+
+중간점검에서 제안한 후보다. 새 분석의 명칭과 판정 기준은 아직 확정하지 않았다. [중간점검 ①](../experiments/bioF7Review1/README.md)의 연속 학습과 아래의 한 단계 진단을 분리한다.
+
+1. [F7-2C](../experiments/bioF72C/README.md)와 [원래 강도 범위 집계](../experiments/bioF72C/native.txt), [F7-2D](../experiments/bioF72D/README.md)의 [계획](../experiments/bioF72D/plan.md)·[분석](../experiments/bioF72D/analysis.py)·[검산](../experiments/bioF72D/audit.py)·[사례 표](../experiments/bioF72D/reversals.csv)를 대조한다.
+2. 같은 상태에서 무변경, 한 선씩 두 경우, 두 선 결합의 마스크를 비교한다. 두 단독이 모두 안전한데 결합하면 손상되는 경우와 그 역방향, 두 단독이 모두 무이득인데 결합하면 획득하는 경우와 그 역방향의 기존 집계 범위를 먼저 표로 정리한다. A 정답 수 감소, 기존 정답 하나라도 손실, A 마스크 동일, B 순증, 여덟 문항 총점 변화는 다른 조건이다. 두 단독의 판정 불변은 두 단독의 무이득보다 엄격하다.
+3. F7-2D 검산은 같은 시드·배선·반전·경로에서 순서와 재추첨을 제거한 127,326쌍을 이미 분석했다. 단독 모두 여덟 판정 불변인 94,201쌍 중 215쌍은 결합으로 현재 A 마스크를 유지하며 B가 증가했다. 단독 모두 A 정답 수가 감소한 992쌍 중 11쌍도 이 기준을 만족했다. 단독 모두 전체 정답 수가 감소한 1,328쌍 중 결합 순증은 4쌍이다. 이 수치를 새 발견으로 세지 않는다. F7-2C의 추출 분포와 구분한다.
+4. [F6-1](../experiments/bioF61/README.md)의 선별 11조건 중 8개에서 한 선씩 안전한 경로가 있었다. [공동 추첨](../experiments/bioF61F/README.md)과 [수신부별 보호](../experiments/bioF7C2/README.md)도 확인한다. 특정 조합의 효과만으로 동시 수정의 필수성이나 국소 규칙의 우위를 주장하지 않는다.
+
+새 계산이 필요하면 중복과 차이, 반례, 사용 가능한 국소 신호, 시드와 대응 단위, 예산, 판정 기준을 실행 전에 별도 폴더에 커밋한다. 같은 시드의 반복 추첨과 고유 쌍을 구분한다. 재분석과 새 시드 검증의 근거 수준을 구분한다. 전역 마스크는 진단에만 사용한다. 결과가 부정적이거나 자료 접근이 막힌 경우도 기록한다.
+
+## 보류한 분기
+
+C7 표식 최근성의 같은 상태 대안 비교, 자기조직화에 의한 안정화는 후보로 남긴다. 연구 B와 하드웨어, 규모 확대, 6R은 보류한다.
+
+---
+
+## 기록 보존 · E3 당시 F6-0 설계
+
+[F6-0 결과](../experiments/bioF60/README.md)가 이후 게시됐다. 아래는 당시 설계 초안이다. [E3](../experiments/bioE3/README.md)의 결합 실험은 A를 조금 더 지키는 대신 B를 덜 배웠다. 두 기억을 모두 표현하는 회로가 처음부터 거의 없다면, 보호와 판독을 바꾸는 실험만으로는 원인을 가르기 어렵다. 반대로 그런 회로가 많아도 드문 수정 경로나 부정확한 크레딧 탓에 못 찾을 수 있다.
 
 ## 한 번에 한 가지씩 구분하기
 
@@ -40,4 +61,4 @@
 | F6-4 | 표현 범위가 달라진 뒤 보호가 유용해지는가 | 보호 유무와 후보 범위의 상호작용, A·B 손익 |
 | F6-5 | 사용 이력만으로 생성·가지치기를 정할 수 있는가 | 국소 접근 정보, 추가 상태량, 접속 변경 비용과 장기 간섭 |
 
-위 번호는 후속 설계용이다. 아직 결과나 고정된 합격선이 없다. 연구 A에서 이 문제를 먼저 다루고 연구 B는 보류한다.
+위 번호는 후속 설계용이다. 당시에는 결과나 고정된 합격선이 없었다. 연구 A에서 이 문제를 먼저 다루고 연구 B는 보류한다.

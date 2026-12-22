@@ -1,7 +1,24 @@
 # 자료 복원과 재검증
 
-> **최신 상태** [F7-C5 완료](../experiments/bioF7C5/README.md) · [F7-C4 완료](../experiments/bioF7C4/README.md) · [F7-C3 완료](../experiments/bioF7C3/README.md) · [F7-C2 완료](../experiments/bioF7C2/README.md) · [F7-C1 완료](../experiments/bioF7C1/README.md) · [중간점검 1](../experiments/bioF7Review1/README.md) · [F7-6Q 완료](../experiments/bioF76Q/README.md) · [F7-6P 완료](../experiments/bioF76P/README.md) · [중복 점검](F7-6P-REVIEW.md) · [F7-6O 완료](../experiments/bioF76O/README.md) · [F7-6N 완료](../experiments/bioF76N/README.md) · [F7-6M 완료](../experiments/bioF76M/README.md) · [F7-6L 완료](../experiments/bioF76L/README.md) · [F7-6K 완료](../experiments/bioF76K/README.md) · [F7-6J 완료](../experiments/bioF76J/README.md) · [F7-6I 완료](../experiments/bioF76I/README.md) · [F7-6H 완료](../experiments/bioF76H/README.md) · [F7-6G 완료](../experiments/bioF76G/README.md) · [F7-6F 완료](../experiments/bioF76F/README.md) · [F7-6E 완료](../experiments/bioF76E/README.md) · [F7-6D 완료](../experiments/bioF76D/README.md) · [F7-6C 완료](../experiments/bioF76C/README.md) · [F7-6B 완료](../experiments/bioF76B/README.md) · [F7-6A 및 보충](../experiments/bioF76A/README.md) · [F7-5A/B 완료](../experiments/bioF75/README.md) · [F7-M](../experiments/bioF7M/README.md) · [F7-4](../experiments/bioF74/README.md) · [중간 점검](F7-REVIEW.md) · [F6](F6.md) · [다음 세션 요청](PROMPT.md). 아래는 E3 당시 기록이다. 후속 실험은 사전 계획과 결과를 GitHub에 계속 보존한다.
+> **현재 기준** [중간점검 ②](F7-C7-REVIEW.md) · [다음 작업](NEXT.md) · [복사용 프롬프트](PROMPT.md) · [F7-C7](../experiments/bioF7C7/README.md) · [F7-C6](../experiments/bioF7C6/README.md)
 
+> **이전 단계별 기록** [F7-C5 완료](../experiments/bioF7C5/README.md) · [F7-C4 완료](../experiments/bioF7C4/README.md) · [F7-C3 완료](../experiments/bioF7C3/README.md) · [F7-C2 완료](../experiments/bioF7C2/README.md) · [F7-C1 완료](../experiments/bioF7C1/README.md) · [중간점검 1](../experiments/bioF7Review1/README.md) · [F7-6Q 완료](../experiments/bioF76Q/README.md) · [F7-6P 완료](../experiments/bioF76P/README.md) · [중복 점검](F7-6P-REVIEW.md) · [F7-6O 완료](../experiments/bioF76O/README.md) · [F7-6N 완료](../experiments/bioF76N/README.md) · [F7-6M 완료](../experiments/bioF76M/README.md) · [F7-6L 완료](../experiments/bioF76L/README.md) · [F7-6K 완료](../experiments/bioF76K/README.md) · [F7-6J 완료](../experiments/bioF76J/README.md) · [F7-6I 완료](../experiments/bioF76I/README.md) · [F7-6H 완료](../experiments/bioF76H/README.md) · [F7-6G 완료](../experiments/bioF76G/README.md) · [F7-6F 완료](../experiments/bioF76F/README.md) · [F7-6E 완료](../experiments/bioF76E/README.md) · [F7-6D 완료](../experiments/bioF76D/README.md) · [F7-6C 완료](../experiments/bioF76C/README.md) · [F7-6B 완료](../experiments/bioF76B/README.md) · [F7-6A 및 보충](../experiments/bioF76A/README.md) · [F7-5A/B 완료](../experiments/bioF75/README.md) · [F7-M](../experiments/bioF7M/README.md) · [F7-4](../experiments/bioF74/README.md) · [중간 점검](F7-REVIEW.md) · [F6](F6.md) · [다음 세션 요청](PROMPT.md). 아래는 E3 당시 기록이다. 후속 실험은 사전 계획과 결과를 GitHub에 계속 보존한다.
+
+
+## 인수인계 시 우선 확인할 재생 절차
+
+저장소 루트에서 각 명령을 별도로 실행한다. 실험별 README의 의존성과 원자료를 먼저 확인한다.
+
+```bash
+set -eo pipefail
+(cd experiments/bioF72D && bash replay.sh)
+(cd experiments/bioF7C6 && bash verify.sh)
+(cd experiments/bioF7C7 && bash run.sh | diff - summary.txt)
+```
+
+- [F7-2D](../experiments/bioF72D/README.md)는 archive.sha256에 raw.part00~07과 결합본, observations.sha256에 515개 항목이 있다. replay.sh는 보관 자료의 해시와 재집계를 확인한다. 원 회로 전체 재실행 절차는 별도다.
+- [C6](../experiments/bioF7C6/README.md)의 masks.gz와 [C7](../experiments/bioF7C7/README.md)의 events는 스크립트에서 임시 생성한다. C2~C4 원자료와 bioE0 헤더가 필요하다. C6 압축 재생본은 별도 업로드하지 않았다.
+- 이번 문서 점검에서는 명령과 기록을 대조했다. 전체 저장소 해시 검증이나 위 세 실험의 재실행은 하지 않았다.
 
 ## 저장소 사본 만들기
 

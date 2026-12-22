@@ -1,11 +1,17 @@
-# bioNN 연구 인수인계 · E3에서 F6-0으로
+# 연구 세션 기록 · F7-C7 및 중간점검 ② 완료
 
-> **최신 상태** [F7-C7 완료](../experiments/bioF7C7/README.md) · [F7-C6 완료](../experiments/bioF7C6/README.md) · [F7-C5 완료](../experiments/bioF7C5/README.md) · [F7-C4 완료](../experiments/bioF7C4/README.md) · [F7-C3 완료](../experiments/bioF7C3/README.md) · [F7-C2 완료](../experiments/bioF7C2/README.md) · [F7-C1 완료](../experiments/bioF7C1/README.md) · [중간점검 1](../experiments/bioF7Review1/README.md) · [F7-6Q 완료](../experiments/bioF76Q/README.md) · [F7-6P 완료](../experiments/bioF76P/README.md) · [중복 점검](F7-6P-REVIEW.md) · [F7-6O 완료](../experiments/bioF76O/README.md) · [F7-6N 완료](../experiments/bioF76N/README.md) · [F7-6M 완료](../experiments/bioF76M/README.md) · [F7-6L 완료](../experiments/bioF76L/README.md) · [F7-6K 완료](../experiments/bioF76K/README.md) · [F7-6J 완료](../experiments/bioF76J/README.md) · [F7-6I 완료](../experiments/bioF76I/README.md) · [F7-6H 완료](../experiments/bioF76H/README.md) · [F7-6G 완료](../experiments/bioF76G/README.md) · [F7-6F 완료](../experiments/bioF76F/README.md) · [F7-6E 완료](../experiments/bioF76E/README.md) · [F7-6D 완료](../experiments/bioF76D/README.md) · [F7-6C 완료](../experiments/bioF76C/README.md) · [F7-6B 완료](../experiments/bioF76B/README.md) · [F7-6A 및 보충](../experiments/bioF76A/README.md) · [F7-5A/B 완료](../experiments/bioF75/README.md) · [F7-M](../experiments/bioF7M/README.md) · [F7-4](../experiments/bioF74/README.md) · [중간 점검](F7-REVIEW.md) · [F6](F6.md) · [다음 세션 요청](PROMPT.md). 아래는 E3 당시 기록이다. 후속 실험은 사전 계획과 결과를 GitHub에 계속 보존한다.
+> **현재 기준** [중간점검 ②](F7-C7-REVIEW.md) · [다음 작업](NEXT.md) · [복사용 프롬프트](PROMPT.md) · [F7-C7](../experiments/bioF7C7/README.md) · [F7-C6](../experiments/bioF7C6/README.md)
+
+> **이전 단계별 기록** [F7-C7 완료](../experiments/bioF7C7/README.md) · [F7-C6 완료](../experiments/bioF7C6/README.md) · [F7-C5 완료](../experiments/bioF7C5/README.md) · [F7-C4 완료](../experiments/bioF7C4/README.md) · [F7-C3 완료](../experiments/bioF7C3/README.md) · [F7-C2 완료](../experiments/bioF7C2/README.md) · [F7-C1 완료](../experiments/bioF7C1/README.md) · [중간점검 1](../experiments/bioF7Review1/README.md) · [F7-6Q 완료](../experiments/bioF76Q/README.md) · [F7-6P 완료](../experiments/bioF76P/README.md) · [중복 점검](F7-6P-REVIEW.md) · [F7-6O 완료](../experiments/bioF76O/README.md) · [F7-6N 완료](../experiments/bioF76N/README.md) · [F7-6M 완료](../experiments/bioF76M/README.md) · [F7-6L 완료](../experiments/bioF76L/README.md) · [F7-6K 완료](../experiments/bioF76K/README.md) · [F7-6J 완료](../experiments/bioF76J/README.md) · [F7-6I 완료](../experiments/bioF76I/README.md) · [F7-6H 완료](../experiments/bioF76H/README.md) · [F7-6G 완료](../experiments/bioF76G/README.md) · [F7-6F 완료](../experiments/bioF76F/README.md) · [F7-6E 완료](../experiments/bioF76E/README.md) · [F7-6D 완료](../experiments/bioF76D/README.md) · [F7-6C 완료](../experiments/bioF76C/README.md) · [F7-6B 완료](../experiments/bioF76B/README.md) · [F7-6A 및 보충](../experiments/bioF76A/README.md) · [F7-5A/B 완료](../experiments/bioF75/README.md) · [F7-M](../experiments/bioF7M/README.md) · [F7-4](../experiments/bioF74/README.md) · [중간 점검](F7-REVIEW.md) · [F6](F6.md) · [다음 세션 요청](PROMPT.md). 아래는 E3 당시 기록이다. 후속 실험은 사전 계획과 결과를 GitHub에 계속 보존한다.
 
 
 [복사할 프롬프트](PROMPT.md) · [연구 원칙](HANDOFF.md) · [실험 기준 커밋](https://github.com/SuyongHuh1/bioNN/tree/ff1981c8940ae4c0613d44d2b5e828507ac55284) · [다음 설계](NEXT.md)
 
-**마지막 판정은 E3 결합 효과 미확정이다.** 다음에 확인할 것은 같은 배선과 판독기에서 여덟 입력을 모두 맞히는 강도 배치가 실제로 존재하는가이다. F6-0은 아직 실행하지 않았다.
+## 아래는 E3 종료 당시의 기록
+
+현재 진행 지시는 [인수인계](HANDOFF.md)를 따른다. F6-0은 이후 [실행 완료](../experiments/bioF60/README.md)했다.
+
+**E3 당시 판정은 E3 결합 효과 미확정이다.** 다음에 확인할 것은 같은 배선과 판독기에서 여덟 입력을 모두 맞히는 강도 배치가 실제로 존재하는가이다. 이 시점은 F6-0 실행 전이다.
 
 ## 1. 이 연구가 풀려는 문제
 
@@ -52,7 +58,7 @@
 
 **특히 완전 성공률이 0보다 크다.** 따라서 일부 회로에는 이미 해가 있다. F6-0의 핵심은 배선별로 해가 얼마나 널리 존재하며, 실제 학습에 실패한 조건 중 얼마가 표현 가능한지 밝히는 것이다. 총합 판독에서 성공한 기존 사례는 동일 설정을 복원한 검사기의 양성 대조로 쓸 수 있다. 정오 마스크만으로 최종 가중치를 복구할 수 없으므로 필요한 경우 같은 실행을 재현해 강도를 저장한다.
 
-## 5. 다음 세션의 첫 작업
+## 5. E3 당시의 후속 계획
 
 1. [복원 안내](REPRODUCE.md)에 따라 작업 복사본에서 해시와 E3 두 집계를 확인한다. 저장된 자료는 2,594개 파일이다. 초기 H-B와 Bio-1·2A는 다른 VM에서 전달받은 대화 기록만 확보했다.
 2. [F6-0 설계](NEXT.md)와 [망 생성 코드](../experiments/bioE3/net.h)를 대조한다. T0·T5, 512세포, 지연, 보정된 문턱, 부호, 양 끝점, 판독기와 수정 허용 범위를 고정한다. 허용 강도는 1과 2다. 여덟 행이 같은 강도 변수를 공유해야 한다.

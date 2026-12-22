@@ -1,11 +1,18 @@
 # 다음 세션을 위한 인수인계
 
-> **최신 상태** [F7-C5 완료](../experiments/bioF7C5/README.md) · [F7-C4 완료](../experiments/bioF7C4/README.md) · [F7-C3 완료](../experiments/bioF7C3/README.md) · [F7-C2 완료](../experiments/bioF7C2/README.md) · [F7-C1 완료](../experiments/bioF7C1/README.md) · [중간점검 1](../experiments/bioF7Review1/README.md) · [F7-6Q 완료](../experiments/bioF76Q/README.md) · [F7-6P 완료](../experiments/bioF76P/README.md) · [중복 점검](F7-6P-REVIEW.md) · [F7-6O 완료](../experiments/bioF76O/README.md) · [F7-6N 완료](../experiments/bioF76N/README.md) · [F7-6M 완료](../experiments/bioF76M/README.md) · [F7-6L 완료](../experiments/bioF76L/README.md) · [F7-6K 완료](../experiments/bioF76K/README.md) · [F7-6J 완료](../experiments/bioF76J/README.md) · [F7-6I 완료](../experiments/bioF76I/README.md) · [F7-6H 완료](../experiments/bioF76H/README.md) · [F7-6G 완료](../experiments/bioF76G/README.md) · [F7-6F 완료](../experiments/bioF76F/README.md) · [F7-6E 완료](../experiments/bioF76E/README.md) · [F7-6D 완료](../experiments/bioF76D/README.md) · [F7-6C 완료](../experiments/bioF76C/README.md) · [F7-6B 완료](../experiments/bioF76B/README.md) · [F7-6A 및 보충](../experiments/bioF76A/README.md) · [F7-5A/B 완료](../experiments/bioF75/README.md) · [F7-M](../experiments/bioF7M/README.md) · [F7-4](../experiments/bioF74/README.md) · [중간 점검](F7-REVIEW.md) · [F6](F6.md) · [다음 세션 요청](PROMPT.md). 아래는 E3 당시 기록이다. 후속 실험은 사전 계획과 결과를 GitHub에 계속 보존한다.
+> **현재 기준** [중간점검 ②](F7-C7-REVIEW.md) · [다음 작업](NEXT.md) · [복사용 프롬프트](PROMPT.md) · [F7-C7](../experiments/bioF7C7/README.md) · [F7-C6](../experiments/bioF7C6/README.md)
+
+> **이전 단계별 기록** [F7-C5 완료](../experiments/bioF7C5/README.md) · [F7-C4 완료](../experiments/bioF7C4/README.md) · [F7-C3 완료](../experiments/bioF7C3/README.md) · [F7-C2 완료](../experiments/bioF7C2/README.md) · [F7-C1 완료](../experiments/bioF7C1/README.md) · [중간점검 1](../experiments/bioF7Review1/README.md) · [F7-6Q 완료](../experiments/bioF76Q/README.md) · [F7-6P 완료](../experiments/bioF76P/README.md) · [중복 점검](F7-6P-REVIEW.md) · [F7-6O 완료](../experiments/bioF76O/README.md) · [F7-6N 완료](../experiments/bioF76N/README.md) · [F7-6M 완료](../experiments/bioF76M/README.md) · [F7-6L 완료](../experiments/bioF76L/README.md) · [F7-6K 완료](../experiments/bioF76K/README.md) · [F7-6J 완료](../experiments/bioF76J/README.md) · [F7-6I 완료](../experiments/bioF76I/README.md) · [F7-6H 완료](../experiments/bioF76H/README.md) · [F7-6G 완료](../experiments/bioF76G/README.md) · [F7-6F 완료](../experiments/bioF76F/README.md) · [F7-6E 완료](../experiments/bioF76E/README.md) · [F7-6D 완료](../experiments/bioF76D/README.md) · [F7-6C 완료](../experiments/bioF76C/README.md) · [F7-6B 완료](../experiments/bioF76B/README.md) · [F7-6A 및 보충](../experiments/bioF76A/README.md) · [F7-5A/B 완료](../experiments/bioF75/README.md) · [F7-M](../experiments/bioF7M/README.md) · [F7-4](../experiments/bioF74/README.md) · [중간 점검](F7-REVIEW.md) · [F6](F6.md) · [다음 세션 요청](PROMPT.md). 아래는 E3 당시 기록이다. 후속 실험은 사전 계획과 결과를 GitHub에 계속 보존한다.
 
 
-## 그대로 전달할 요청
+## 어디서 이어가나
 
-> SuyongHuh1/bioNN의 main에서 README.md, docs/HANDOFF.md, docs/NEXT.md와 docs/01~04 문서를 읽고 이어가자. 원자료는 tools/restore.py로 검증한 복사본에서 사용해. 연구 A의 마지막 단계는 E3이고 F6-0은 아직 계획이다. 우선 고정 회로 표현력, 안전한 수정 경로, 학습기의 탐색 실패를 분리해. 기존 실험을 덮어쓰지 말고 가설, 반례, 대조군, 판정 기준을 실행 전에 남겨. 사용자 아이디어도 틀릴 수 있고 실패 결과도 보존해. 설명은 한국어로, 무엇을 왜 바꾸는지와 결과가 어느 정도인지 알려줘. 연구 B와 하드웨어 확장은 A가 성립한 뒤로 미룬다.
+2026-12-22 기준 마지막 연구 기록은 [중간점검 ②](F7-C7-REVIEW.md)다. F7-C7까지 마쳤고 중간점검에서는 새 실험을 실행하지 않았다. [첫 메시지](PROMPT.md)를 새 세션에 전달한다. [SESSION](SESSION.md)의 E3 본문은 과거 기록이다.
+
+- **통합 성능**은 [중간점검 ①](../experiments/bioF7Review1/README.md)에서 확인한다. 512세포, 128시드 × 네 조건, A와 B 각 네 훈련 문항이다. 기본형 I 55.15%, 결합형 WP 55.69%, WP의 8/8은 1/512다. 초기 오답에서 새로 얻은 A 문항 중 B 내내 맞은 건수는 I 96, WP 147이고 마지막에 맞은 건수는 I 214, WP 153이다. 서로 획득한 문항 자체가 다르다.
+- **보호의 한계**는 C6·C7에서 확인했다. C6의 전체 묶음 보류는 유용한 원안도 93~95% 막았다. C7의 표식 최근성 차이는 직전 정답 수까지 맞추면 미결이다. 시간 감쇠나 집단 보류를 채택하지 않았다. 단일 과제 전역 진단 성적을 통합 성능으로 대체하지 않는다.
+- **다음 후보**는 [F7-2C](../experiments/bioF72C/README.md)와 [F7-2D](../experiments/bioF72D/README.md)의 집단 효과 재검토다. 세포 간 상호작용에서 보호가 자연스럽게 생기는지도 장기 질문으로 남긴다. C7의 같은 시점 대안 비교는 별도 후보이며 어느 쪽도 새 실험으로 확정되지 않았다.
+- **진행 범위**는 연구 A와 현재 규모다. 연구 B, 하드웨어, 6R은 보류한다. 실험별 근거는 해당 폴더의 계획·코드·원자료·집계 순으로 대조한다. 연구 배경을 복원할 때는 [초기 동기](01-ORIGINS.md), [회로](02-CIRCUITS.md), [크레딧](03-CREDIT.md), [유지](04-RETENTION.md)를 참고한다.
 
 ## 대원칙
 
