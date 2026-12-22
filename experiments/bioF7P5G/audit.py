@@ -7,7 +7,7 @@ for r in list(csv.reader(open('cases.csv')))[1:]:
     n+=1
     if r[1]=='S': S[r[0],int(r[2]),int(r[3])]=[float(x) for x in r[4:9]]
     if r[1]=='G': G[r[0],int(r[2]),int(r[3])]=[float(x) for x in r[4:7]]
-U=range(112000,112128);C=sorted({k[0] for k in S});assert len(C)==14 and len(S)==128*(14*4+1) and len(G)==128*13*3
+U=range(112000,112128);C=sorted({k[0] for k in S});assert len(C)==15 and len(S)==128*(15*4+1) and len(G)==128*14*3
 for v in S.values(): assert all(x in (0,.25,.5,.75,1) for x in v[:4])
 for v in G.values(): assert 0<=v[0]<=v[2]+1e-9<=1      # 굳은 정도는 바뀐 연결의 비율을 넘지 못한다
 for u in U:
