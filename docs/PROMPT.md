@@ -1,5 +1,8 @@
 # 새 세션 첫 메시지
 
+> **최신 · [M3 완료](../experiments/bioF7M3/README.md)**. A 만점 69/128. 보호 상한 1은 3보다 B 만점률이 높지만 A 연속 유지와 B 만점 동시 성공은 상한 1·2·3 모두 같은 3조건이다. 규칙 미채택. M4 후보는 이전 교차 제시 실험 대조 후 같은 예산에서 처음부터 혼합 제시와 순차 학습의 양쪽 만점 비교다. 재노출을 자율 기억으로 해석하지 않는다. 세 최종 목표와 512세포, D15 등 보류 범위 유지.
+
+
 > **최신 · [M2 완료](../experiments/bioF7M2/README.md)**. 새 128조건 중 A 만점 79조건. 같은 수정 횟수에서 국소 보호−무작위 보류 A +23.49%p, B 비열등 미결. A 연속 보존·B 만점은 4 대 0건으로 기술만 한다. 다음 후보 M3는 과거 강도·소모 실험 검토 후 보호 지속 시간과 두 과제 동시 성공 비교다. D15 보류, 세 목표·512세포·기존 보류 범위 유지.
 
 
@@ -34,7 +37,7 @@ https://github.com/SuyongHuh1/bioNN 의 main에서 연구 A를 연구 파트너�
 
 최종 목표는 ① 국소적 역전파(현재는 국소 크레딧 분배로 연구), ② 온디바이스 회로 설계 자동화, ③ 메모리로서 작용하는 회로야. HANDOFF의 세 목표를 기준으로 진척을 따로 판단해. 현재 중간 과제는 진화적으로 단순한 세포들의 국소 상호작용으로 연산이 형성되고, 경험이 회로에 남으며, 최종 결과가 필요한 연결의 변화로 이어지는 원리를 찾는 거야. 전역 역전파나 과거 정답표를 학습기에 쓰지 마. 현재 모델은 최종 성공 신호와 국소 역방향 신호를 사용해. 기억이 연산 관계일 가능성, 집단 학습, 선천적 구조, 자기조직화는 모두 가설이야. 내 가설도 반례가 있으면 기각해.
 
-F7-M2까지 완료했어. experiments/bioF7M2/README.md와 plan.md를 먼저 읽어. D15는 보류했어. experiments/bioF7M1/README.md와 plan.md를 먼저 읽어. experiments/bioF7D14/README.md와 plan.md를 먼저 읽어. experiments/bioF7D13/README.md와 plan.md를 먼저 읽어. experiments/bioF7D12/README.md와 plan.md를 먼저 읽어. experiments/bioF7D11/README.md와 plan.md를 먼저 확인해. experiments/bioF7D10/README.md와 plan.md를 확인하고 중첩량 대조를 반복하지 마. 중간점검 ③은 D9 시점이야. experiments/bioF7D6/README.md와 METHODS.md, plan.md를 먼저 대조하고 아래 과거 지시보다 우선해. D5 당시 기록이 이어져. 먼저 experiments/bioF7D5/README.md와 plan.md를 읽고 이후 기록을 우선해. 다음은 C7 당시 제안이니 이미 D5에서 확인한 범위는 반복하지 마. 다음 후보는 두 연결을 따로 바꿨을 때와 함께 바꿨을 때의 손상·획득 차이야. 먼저 experiments/bioF72C와 bioF72D의 README, 계획, 집계 코드와 표를 대조해. 이미 센 것과 아직 모르는 것을 구분하고, 같은 시작 상태에서 단독 두 경우와 결합 결과를 비교할 수 있는지 확인해. 기존 연구를 반복하지 마. 새 분석이 필요하면 가설·대조·표본·예산·기각 기준을 새 폴더에 먼저 커밋한 뒤 진행해. 집단 변화의 존재, 동시 수정의 필요성, 실제 국소 학습의 이득을 구별해.
+F7-M3까지 완료했어. experiments/bioF7M3/README.md와 plan.md를 먼저 읽어. experiments/bioF7M2/README.md와 plan.md를 먼저 읽어. D15는 보류했어. experiments/bioF7M1/README.md와 plan.md를 먼저 읽어. experiments/bioF7D14/README.md와 plan.md를 먼저 읽어. experiments/bioF7D13/README.md와 plan.md를 먼저 읽어. experiments/bioF7D12/README.md와 plan.md를 먼저 읽어. experiments/bioF7D11/README.md와 plan.md를 먼저 확인해. experiments/bioF7D10/README.md와 plan.md를 확인하고 중첩량 대조를 반복하지 마. 중간점검 ③은 D9 시점이야. experiments/bioF7D6/README.md와 METHODS.md, plan.md를 먼저 대조하고 아래 과거 지시보다 우선해. D5 당시 기록이 이어져. 먼저 experiments/bioF7D5/README.md와 plan.md를 읽고 이후 기록을 우선해. 다음은 C7 당시 제안이니 이미 D5에서 확인한 범위는 반복하지 마. 다음 후보는 두 연결을 따로 바꿨을 때와 함께 바꿨을 때의 손상·획득 차이야. 먼저 experiments/bioF72C와 bioF72D의 README, 계획, 집계 코드와 표를 대조해. 이미 센 것과 아직 모르는 것을 구분하고, 같은 시작 상태에서 단독 두 경우와 결합 결과를 비교할 수 있는지 확인해. 기존 연구를 반복하지 마. 새 분석이 필요하면 가설·대조·표본·예산·기각 기준을 새 폴더에 먼저 커밋한 뒤 진행해. 집단 변화의 존재, 동시 수정의 필요성, 실제 국소 학습의 이득을 구별해.
 
 기존 실험은 덮어쓰지 말고 GitHub에 코드·원자료 또는 재생 방법·실패·불확실성·판정과 다음 질문을 남겨. 연속 유지와 최종 회복, 처음부터 맞힌 문항과 새로 획득한 문항을 구분해. 규모 확대, 연구 B, 하드웨어, F7-6R은 보류해.
 ```
