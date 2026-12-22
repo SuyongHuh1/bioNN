@@ -3,6 +3,15 @@
 > **2026-12-22 후속 · [F7-D5 완료](../experiments/bioF7D5/README.md)**. 아래 C7 시점 기록보다 우선한다. 제공된 D2~4를 재집계하고 D4를 전체 재실행했다. D5 새 256시드에서 독립 생성 두 망은 동일 복제보다 J·C가 높았지만 같은 출력 수 단일망 대비 우위와 새 A 연속 유지·새 B 획득 동시 개선은 미결이다. B 첫 복수 수정 2,691건의 단독·결합 검사를 마쳤다. 다음에는 2C·2D·6F·D5 중복을 피하고 감각 입력·수정 기회 통제, 내부 발화 상호작용과 출력 합산 분리, 국소 예측과 자기조직화를 검토한다. C8·D1은 공유 요약만 확인했다. 새 실험 전 별도 계획 커밋, 512세포 유지, 연구 B·하드웨어·6R 보류.
 
 
+## D5 이후의 판단 · 영역 사이 연결과 초기 다양성
+
+[실험 및 판정](../experiments/bioF7D5/README.md) · [회로 구현](../experiments/bioF7D5/run.cpp)
+
+- dup과 div 모두 256세포씩 두 영역 사이 직접 시냅스는 0개다. 두 영역은 같은 감각 입력, 합산 판독, 전체 정오가 결정하는 수정 기회를 공유한다. div의 독립성은 두 번째 회로의 초기 생성 방식에 해당한다. 영역 수와 경계는 실험자가 정했다.
+- 출력 16개에서 div−dup은 J +2.95%p, C +3.91%p였고 새 B 획득 +8.06%p, 새 A 연속 유지 −0.24%p였다. 두 조건 모두 직접 연결이 없으므로 이 차이로 분리의 이점을 추론할 수 없다. 같은 출력 수 단일망 대비 우위와 지속 학습 개선은 미확정이다. 직접 연결 0개는 비교 기준이자 공학 후보로 보존하고 채택을 유보한다.
+- 생물학적 출발점은 연결 강도와 밀도가 다른 영역, 중첩 가능한 기능이다. [마카크 피질 추적 연구](https://pmc.ncbi.nlm.nih.gov/articles/PMC3862262/)의 영역 간 경로 유무와 개별 시냅스의 교차 비율을 구분한다. 생물학과 구조가 달라도 같은 자원에서 신규 획득·기억 유지·종합 성능과 비용을 함께 검증해 일관된 이점이 재현되면 공학적 채택을 고려할 수 있다.
+- 후속 후보는 초기 생성 방식과 영역 간 연결량을 따로 바꾸는 비교다. D2·D3의 대응 위치 연결과 중복을 먼저 확인한다. 감각·판독·수정 기회, 총 연결 수와 지연을 맞추고 영역 내부 재배선 대조를 둔다. 집단 효과의 발생 위치, 국소 신호, 경험별 경로 분화와 자기조직화 질문을 유지한다. 아직 새 실험의 사전등록이나 실행은 없다.
+
 > **현재 기준** [중간점검 ②](F7-C7-REVIEW.md) · [다음 작업](NEXT.md) · [복사용 프롬프트](PROMPT.md) · [F7-C7](../experiments/bioF7C7/README.md) · [F7-C6](../experiments/bioF7C6/README.md)
 
 > **이전 단계별 기록** [F7-C5 완료](../experiments/bioF7C5/README.md) · [F7-C4 완료](../experiments/bioF7C4/README.md) · [F7-C3 완료](../experiments/bioF7C3/README.md) · [F7-C2 완료](../experiments/bioF7C2/README.md) · [F7-C1 완료](../experiments/bioF7C1/README.md) · [중간점검 1](../experiments/bioF7Review1/README.md) · [F7-6Q 완료](../experiments/bioF76Q/README.md) · [F7-6P 완료](../experiments/bioF76P/README.md) · [중복 점검](F7-6P-REVIEW.md) · [F7-6O 완료](../experiments/bioF76O/README.md) · [F7-6N 완료](../experiments/bioF76N/README.md) · [F7-6M 완료](../experiments/bioF76M/README.md) · [F7-6L 완료](../experiments/bioF76L/README.md) · [F7-6K 완료](../experiments/bioF76K/README.md) · [F7-6J 완료](../experiments/bioF76J/README.md) · [F7-6I 완료](../experiments/bioF76I/README.md) · [F7-6H 완료](../experiments/bioF76H/README.md) · [F7-6G 완료](../experiments/bioF76G/README.md) · [F7-6F 완료](../experiments/bioF76F/README.md) · [F7-6E 완료](../experiments/bioF76E/README.md) · [F7-6D 완료](../experiments/bioF76D/README.md) · [F7-6C 완료](../experiments/bioF76C/README.md) · [F7-6B 완료](../experiments/bioF76B/README.md) · [F7-6A 및 보충](../experiments/bioF76A/README.md) · [F7-5A/B 완료](../experiments/bioF75/README.md) · [F7-M](../experiments/bioF7M/README.md) · [F7-4](../experiments/bioF74/README.md) · [중간 점검](F7-REVIEW.md) · [F6](F6.md) · [다음 세션 요청](PROMPT.md). 아래는 E3 당시 기록이다. 후속 실험은 사전 계획과 결과를 GitHub에 계속 보존한다.
