@@ -1,6 +1,6 @@
 #include "../bioE0/learner.h"
-using U=unsigned char;
-U lag[256][256];
+using MaskByte=unsigned char;
+MaskByte lag[256][256];
 struct Stats{
  long both=0,either=0,over=0,any=0,num=0;
  double sum=0;
@@ -24,7 +24,7 @@ int main(){
    Net n(seed,N,16);wire(n,seed,type);assert(ports(n,seed,4));setup(n);
    int m=valid.size()/8;
    for(int rev:{0,1})for(int limit:{0,4096}){
-    vector<vector<U>> v(8,vector<U>(9*m));
+    vector<vector<MaskByte>> v(8,vector<MaskByte>(9*m));
     for(auto &row:v)assert(f.read((char*)row.data(),9*m));
     for(int i=0;i<4;i++)for(int j=i+1;j<4;j++)for(int p:{0,1})for(int q:{0,1}){
      Stats cell,line,pairtime;
