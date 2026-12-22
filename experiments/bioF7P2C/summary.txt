@@ -1,0 +1,26 @@
+strict W A0 42 loss 42 19.0 B0 0 gain 51 329 order {'other': 22, 'before': 34, 'miss': 7, 'same': 1}
+final A B 0 39 writes_loss 55.0 ever/end 1 0 regained 0 longest med/max 8 8
+loss-first 34 35 0.97143 0.87143 1.07143 0.70043 0.99798 1
+transient 1 64 0.01562 -0.03906 0.07031 0.0011 0.18578 -1
+example [(103058, None, 85, 215, 8)]
+strict C A0 47 loss 47 13 B0 0 gain 52 405.0 order {'before': 37, 'other': 17, 'miss': 10}
+final A B 1 37 writes_loss 39 ever/end 4 0 regained 3 longest med/max 33.0 107
+example [(103022, 8, 76, 665, 3), (103025, 137, 181, 181, 107), (103058, None, 41, 218, 46)]
+strict CR A0 47 loss 47 22 B0 0 gain 43 464 order {'before': 32, 'miss': 14, 'other': 17, 'kept': 1}
+final A B 2 34 writes_loss 56 ever/end 7 0 regained 5 longest med/max 12 167
+example [(103014, 448, 665, 689, 4), (103028, 4, 504, 504, 12), (103033, None, 653, 653, 93)]
+strict H A0 63 loss 63 29 B0 0 gain 64 143.5 order {'before': 63, 'other': 1}
+final A B 0 61 writes_loss 318 ever/end 3 0 regained 3 longest med/max 3 5
+example [(103014, 27, 84, 96, 1), (103059, 30, 202, 352, 5), (103060, 29, 71, 71, 3)]
+legacy W A0 46 loss 46 23.0 B0 0 gain 51 309 order {'other': 18, 'before': 38, 'miss': 7, 'kept': 1}
+final A B 0 42 writes_loss 62.5 ever/end 5 0 regained 3 longest med/max 12 53
+example [(103001, 10, 122, 122, 1), (103023, 19, 145, 145, 53), (103038, 193, 218, 311, 35)]
+legacy C A0 49 loss 49 18 B0 0 gain 52 365.0 order {'before': 38, 'other': 15, 'miss': 10, 'kept': 1}
+final A B 2 39 writes_loss 52 ever/end 7 0 regained 6 longest med/max 46 107
+example [(103022, 32, 76, 169, 107), (103025, 483, 181, 181, 107), (103040, 1, 213, 246, 6)]
+legacy CR A0 50 loss 50 24.5 B0 0 gain 43 447 order {'before': 33, 'miss': 16, 'other': 14, 'kept': 1}
+final A B 3 37 writes_loss 63.5 ever/end 8 1 regained 6 longest med/max 33.5 167
+example [(103014, 449, 665, 665, 28), (103023, 25, 569, 679, 39), (103028, 4, 504, 504, 12)]
+legacy H A0 64 loss 64 32.0 B0 0 gain 64 137.5 order {'before': 64}
+final A B 0 61 writes_loss 350.0 ever/end 8 0 regained 8 longest med/max 4.5 7
+example [(103006, 73, 163, 183, 5), (103014, 27, 84, 84, 7), (103022, 32, 61, 61, 1)]
