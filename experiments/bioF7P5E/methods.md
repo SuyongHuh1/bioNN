@@ -13,7 +13,7 @@ cmp cases.csv cases.expected
 python3 audit.py
 ```
 
-전체 재실행은 raw가 없는 별도 사본에서 hashes.txt를 expected.txt로 복사한 뒤 bash launch.sh, cmp hashes.txt expected.txt를 실행한다. 2코어에서 약 20분 걸린다.
+전체 재실행은 raw가 없는 별도 사본에서 hashes.txt를 expected.txt로 복사한 뒤 bash launch.sh, cmp hashes.txt expected.txt를 실행한다. 2코어에서 약 14분 걸린다.
 
 ## 설정 이름
 
