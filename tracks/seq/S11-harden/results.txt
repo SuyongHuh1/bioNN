@@ -1,0 +1,40 @@
+D 32 starts 160 A perfect 81 paired 72 seeds 44
+   same none A 52.4 B 97.2 both 12 A100 12 B100 67 ep 221 W 886 blocked 0 never 4 hard0 0.263 hard1 0.263
+   same soft A 78.1 B 75.0 both 7 A100 28 B100 11 ep 895 W 179 blocked 2364 never 17 hard0 0.263 hard1 0.295
+   same full A 100.0 B 56.2 both 2 A100 72 B100 2 ep 996 W 116 blocked 4487 never 71 hard0 0.263 hard1 0.293
+   same rand A 55.9 B 96.2 both 7 A100 7 B100 65 ep 221 W 519 blocked 320 never 1 hard0 0.263 hard1 0.334
+   split none A 61.5 B 79.9 both 11 A100 12 B100 42 ep 471 W 2313 blocked 0 never 9 hard0 0.263 hard1 0.263
+   split soft A 80.2 B 59.7 both 2 A100 35 B100 2 ep 996 W 337 blocked 3909 never 22 hard0 0.263 hard1 0.360
+   split full A 100.0 B 55.6 both 1 A100 72 B100 1 ep 1010 W 90 blocked 4740 never 72 hard0 0.263 hard1 0.367
+   split rand A 60.1 B 74.7 both 7 A100 8 B100 32 ep 607 W 1686 blocked 1368 never 6 hard0 0.263 hard1 0.418
+    soft -none A same 26.4 +- 10.2 | split 19.3 +- 10.7 | interaction -7.1 +- 13.9
+    soft -none B same -20.5 +- 9.1 | split -20.2 +- 10.9 | interaction 0.3 +- 14.0
+    soft -none both% same -4.5 +- 17.8 | split -11.4 +- 18.8 | interaction -6.8 +- 22.5
+    full -none A same 48.0 +- 10.2 | split 39.2 +- 9.7 | interaction -8.8 +- 14.1
+    full -none B same -39.8 +- 12.0 | split -24.1 +- 11.0 | interaction 15.6 +- 16.8
+    full -none both% same -12.5 +- 17.2 | split -13.6 +- 16.5 | interaction -1.1 +- 20.9
+    rand -none A same 4.8 +- 10.9 | split -0.9 +- 10.0 | interaction -5.7 +- 15.4
+    rand -none B same -0.9 +- 6.3 | split -4.8 +- 6.2 | interaction -4.0 +- 9.0
+    rand -none both% same -6.8 +- 14.6 | split -5.7 +- 13.0 | interaction 1.1 +- 19.3
+    full-rand same A 43.2 +- 10.5 B -38.9 +- 11.4 both% -5.7 +- 14.2
+    full-rand split A 40.1 +- 8.7 B -19.3 +- 9.9 both% -8.0 +- 11.3
+D 16 starts 160 A perfect 88 paired 88 seeds 50
+   same none A 48.9 B 90.9 both 2 A100 2 B100 69 ep 312 W 956 blocked 0 never 1 hard0 0.216 hard1 0.216
+   same soft A 76.4 B 69.3 both 6 A100 26 B100 9 ep 949 W 215 blocked 2209 never 9 hard0 0.216 hard1 0.244
+   same full A 99.1 B 54.0 both 1 A100 86 B100 1 ep 1012 W 136 blocked 3606 never 83 hard0 0.216 hard1 0.245
+   same rand A 52.8 B 86.1 both 3 A100 3 B100 60 ep 414 W 884 blocked 488 never 1 hard0 0.216 hard1 0.306
+   split none A 56.2 B 81.5 both 5 A100 5 B100 54 ep 487 W 1619 blocked 0 never 3 hard0 0.216 hard1 0.216
+   split soft A 80.7 B 60.2 both 1 A100 39 B100 2 ep 1009 W 295 blocked 2763 never 18 hard0 0.216 hard1 0.288
+   split full A 99.7 B 55.7 both 0 A100 87 B100 0 ep 1024 W 121 blocked 3378 never 86 hard0 0.216 hard1 0.292
+   split rand A 56.0 B 75.6 both 5 A100 7 B100 40 ep 630 W 1288 blocked 801 never 4 hard0 0.216 hard1 0.347
+    soft -none A same 26.5 +- 10.0 | split 24.8 +- 10.2 | interaction -1.8 +- 13.1
+    soft -none B same -19.2 +- 8.9 | split -20.2 +- 9.6 | interaction -1.0 +- 12.0
+    soft -none both% same 4.0 +- 8.4 | split -5.0 +- 10.3 | interaction -9.0 +- 11.9
+    full -none A same 49.0 +- 7.4 | split 43.2 +- 7.8 | interaction -5.8 +- 10.2
+    full -none B same -33.8 +- 11.7 | split -24.8 +- 11.2 | interaction 9.0 +- 14.3
+    full -none both% same -1.0 +- 3.5 | split -6.0 +- 9.5 | interaction -5.0 +- 10.3
+    rand -none A same 3.5 +- 9.2 | split -0.2 +- 8.6 | interaction -3.8 +- 12.5
+    rand -none B same -3.2 +- 7.7 | split -6.2 +- 8.0 | interaction -3.0 +- 12.2
+    rand -none both% same 1.0 +- 6.1 | split -1.0 +- 9.3 | interaction -2.0 +- 11.1
+    full-rand same A 45.5 +- 8.2 B -30.5 +- 12.0 both% -2.0 +- 4.9
+    full-rand split A 43.5 +- 8.5 B -18.5 +- 10.2 both% -5.0 +- 7.5

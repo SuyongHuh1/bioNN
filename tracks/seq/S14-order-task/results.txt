@@ -1,0 +1,36 @@
+leak 0 files 64 starts 128 A init 50.0 @128 84.6 final 98.0 perfect 123 epochs med 25.0 act 0.099
+   SEQ B other order n 118 A 49.8 B 99.4 both 6 A100 6 epB 67 W 358
+   MIX B other order n 128 A 84.8 B 85.2 both 84
+   SEQ B new stimuli n 119 A 52.9 B 98.9 both 8 A100 8 epB 79 W 455
+   MIX B new stimuli n 128 A 82.2 B 83.8 both 81
+leak 0.5 files 64 starts 128 A init 50.0 @128 81.8 final 95.5 perfect 116 epochs med 23.5 act 0.084
+   SEQ B other order n 113 A 54.2 B 98.9 both 9 A100 9 epB 77 W 691
+   MIX B other order n 128 A 85.0 B 84.0 both 87
+   SEQ B new stimuli n 113 A 50.7 B 100.0 both 5 A100 5 epB 47 W 413
+   MIX B new stimuli n 128 A 82.0 B 83.2 both 82
+leak 0.8 files 64 starts 128 A init 50.0 @128 70.1 final 92.8 perfect 110 epochs med 52.0 act 0.074
+   SEQ B other order n 104 A 49.3 B 97.8 both 2 A100 2 epB 127 W 531
+   MIX B other order n 128 A 75.4 B 76.4 both 63
+   SEQ B new stimuli n 106 A 54.2 B 98.1 both 6 A100 6 epB 106 W 442
+   MIX B new stimuli n 128 A 74.4 B 72.7 both 61
+leak 0.5 - 0 | A perfect% -5.5 +- 14.1 (n64)
+     seq B 1 A 4.6 +- 10.3 (n57)
+     seq B 1 B 0.0 +- 2.9 (n57)
+     seq B 1 both% starts 2.3 +- 10.6 (n64)
+     mix B 1 both% 2.3 +- 22.9 (n64)
+     seq B 2 A -1.3 +- 13.2 (n57)
+     seq B 2 B 1.1 +- 3.2 (n57)
+     seq B 2 both% starts -2.3 +- 9.1 (n64)
+     mix B 2 both% 0.8 +- 23.5 (n64)
+leak 0.8 - 0 | A perfect% -10.2 +- 17.1 (n64)
+     seq B 1 A -3.6 +- 11.1 (n55)
+     seq B 1 B -1.8 +- 5.1 (n55)
+     seq B 1 both% starts -3.1 +- 7.7 (n64)
+     mix B 1 both% -16.4 +- 26.7 (n64)
+     seq B 2 A 5.9 +- 10.9 (n55)
+     seq B 2 B -1.6 +- 6.6 (n55)
+     seq B 2 both% starts -1.6 +- 9.5 (n64)
+     mix B 2 both% -15.6 +- 27.5 (n64)
+leak 0 A: other order - new stimuli -0.4 +- 10.5 (n62)
+leak 0.5 A: other order - new stimuli 3.4 +- 11.8 (n59)
+leak 0.8 A: other order - new stimuli -7.0 +- 8.6 (n57)

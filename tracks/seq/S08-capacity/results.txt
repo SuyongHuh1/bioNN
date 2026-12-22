@@ -1,0 +1,20 @@
+SEQ
+512 nofat rate/ 1 starts 64 A perfect 32 | finA 60.5 finB 96.8 both 1 of 31 cells A 85 overlap 0.88 epochs A 622 B 571 writesB 2093
+512 fat rate/ 1 starts 64 A perfect 63 | finA 50.0 finB 98.8 both 0 of 62 cells A 146 overlap 0.95 epochs A 93 B 145 writesB 1017
+1024 fat rate/ 1 starts 64 A perfect 63 | finA 48.8 finB 99.2 both 2 of 63 cells A 357 overlap 0.95 epochs A 51 B 65 writesB 1041
+    final A vs 512 32 -1.2 +- 10.6
+1024 fat rate/ 2 starts 64 A perfect 64 | finA 53.6 finB 98.4 both 2 of 63 cells A 355 overlap 0.95 epochs A 52 B 67 writesB 545
+    final A vs 512 32 3.9 +- 11.7
+2048 fat rate/ 1 starts 64 A perfect 64 | finA 53.2 finB 100.0 both 2 of 62 cells A 807 overlap 0.96 epochs A 54 B 42 writesB 1362
+    final A vs 512 32 3.1 +- 10.6
+2048 fat rate/ 4 starts 64 A perfect 64 | finA 49.6 finB 100.0 both 2 of 63 cells A 782 overlap 0.95 epochs A 35 B 73 writesB 598
+    final A vs 512 32 -0.4 +- 10.1
+MIX
+512 nofat k 2 rate/ 1 n 64 mean acc@32/256/end [51.4 58.  58.4] all perfect [0 5 6] epochs 480 writes 3981
+512 fat k 2 rate/ 1 n 64 mean acc@32/256/end [58.2 62.9 71.7] all perfect [ 2 15 26] epochs 406 writes 6614
+1024 fat k 2 rate/ 2 n 64 mean acc@32/256/end [59.8 66.6 73. ] all perfect [ 1 18 28] epochs 380 writes 6222
+    all perfect% vs 512 fat 32 3.1 +- 36.0
+1024 fat k 2 rate/ 1 n 64 mean acc@32/256/end [61.5 66.  75.4] all perfect [ 7 20 32] epochs 349 writes 11704
+    all perfect% vs 512 fat 32 9.4 +- 31.9
+2048 fat k 2 rate/ 4 n 64 mean acc@32/256/end [57.  62.9 72.7] all perfect [ 5 14 27] epochs 396 writes 6486
+    all perfect% vs 512 fat 32 1.6 +- 36.4

@@ -1,0 +1,16 @@
+HID 0 n 64 | item before 0.059 after 0.945 gain 0.89 +- 0.07 (n64) | both seqs full 51 | crit epoch med 94.0 | spont A-next before 0.05 after 0.66 0.61 +- 0.15 (n64) W 514 act 0.21
+  B same items/other order n 51 A item 0.20 A full 0 B item 0.90 B full 34 both 0 | mixed both 1 of 64 | curve [0.98, 0.87, 0.71, 0.42, 0.24, 0.2] W 473.0
+     relearn: lost 51 reached 51 first med 88.0 again med 56.0 log2(first/again) 0.91 +- 0.78 (n51)
+     B epochs: naive med 84.0 after A med 144.0 log2(after/naive) 0.72 +- 0.78 (n45) reached after A 46 naive 48
+  B new items n 51 A item 0.38 A full 0 B item 0.86 B full 26 both 0 | mixed both 2 of 64 | curve [0.98, 0.94, 0.81, 0.67, 0.47, 0.38] W 499.0
+     relearn: lost 51 reached 51 first med 88.0 again med 28.0 log2(first/again) 1.65 +- 0.93 (n51)
+     B epochs: naive med 104.0 after A med 196.0 log2(after/naive) 0.89 +- 0.69 (n39) reached after A 41 naive 45
+  new-same A item 0.18 +- 0.13 (n51)
+HID 1 n 64 | item before 0.059 after 0.996 gain 0.94 +- 0.06 (n64) | both seqs full 63 | crit epoch med 34.0 | spont A-next before 0.05 after 0.77 0.73 +- 0.15 (n64) W 6923 act 0.66
+  B same items/other order n 63 A item 0.29 A full 0 B item 0.99 B full 61 both 0 | mixed both 25 of 64 | curve [1.0, 0.98, 0.9, 0.62, 0.35, 0.29] W 4503.0
+     relearn: lost 63 reached 63 first med 32.0 again med 40.0 log2(first/again) 0.10 +- 0.73 (n63)
+     B epochs: naive med 32.0 after A med 84.0 log2(after/naive) 1.50 +- 0.52 (n63) reached after A 63 naive 63
+  B new items n 63 A item 0.13 A full 0 B item 0.99 B full 61 both 0 | mixed both 20 of 64 | curve [1.0, 0.98, 0.92, 0.48, 0.19, 0.13] W 5171.0
+     relearn: lost 63 reached 63 first med 32.0 again med 40.0 log2(first/again) -0.27 +- 0.69 (n63)
+     B epochs: naive med 36.0 after A med 96.0 log2(after/naive) 1.47 +- 0.43 (n63) reached after A 63 naive 63
+  new-same A item -0.15 +- 0.10 (n63)

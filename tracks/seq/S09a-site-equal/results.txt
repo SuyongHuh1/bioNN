@@ -1,0 +1,28 @@
+512 D 0 starts 128 skipseeds 0 Aperf 127 n 127 overlap 0.94 (IQR 0.91-0.98) cellsA 146 finA 51.8 finB 98.8 both 1 keptA 1 epB 99 wB 799
+512 D -1 starts 128 skipseeds 0 Aperf 119 n 118 overlap 0.88 (IQR 0.84-0.94) cellsA 142 finA 51.9 finB 98.5 both 3 keptA 3 epB 125 wB 752
+      A 63 0.4 +- 7.7      B 63 -0.2 +- 4.3      both%starts 63 1.6 +- 5.6
+512 16 none 64
+512 32 none 64
+512 48 none 64
+512 64 none 64
+512 80 none 64
+512 96 none 64
+512 D 112 starts 114 skipseeds 7 Aperf 111 n 109 overlap 0.23 (IQR 0.17-0.27) cellsA 187 finA 83.5 finB 97.2 both 60 keptA 60 epB 161 wB 740
+      A 55 31.6 +- 9.9      B 55 -1.4 +- 6.2      both%starts 55 54.5 +- 17.7
+2048 D 0 starts 64 skipseeds 0 Aperf 64 n 63 overlap 0.96 (IQR 0.94-0.98) cellsA 806 finA 51.6 finB 100.0 both 2 keptA 2 epB 60 wB 482
+2048 32 none 32
+2048 64 none 32
+2048 D 96 starts 60 skipseeds 2 Aperf 59 n 59 overlap 0.34 (IQR 0.30-0.38) cellsA 841 finA 82.2 finB 100.0 both 29 keptA 29 epB 43 wB 146
+      A 30 30.8 +- 14.6      B 30 0.0 +- 0.0      both%starts 30 46.7 +- 25.1
+2048 D 112 starts 64 skipseeds 0 Aperf 64 n 63 overlap 0.29 (IQR 0.26-0.31) cellsA 839 finA 74.2 finB 99.2 both 20 keptA 20 epB 90 wB 385
+      A 32 23.0 +- 14.7      B 32 -0.8 +- 2.7      both%starts 32 28.1 +- 20.7
+overlap 0 0.1 n 2 A 100.0 B 100.0 A kept 100% both 100%
+overlap 0.1 0.2 n 44 A 87.5 B 98.9 A kept 68% both 68%
+overlap 0.2 0.3 n 42 A 84.5 B 95.2 A kept 55% both 55%
+overlap 0.3 0.4 n 17 A 73.5 B 100.0 A kept 29% both 29%
+overlap 0.4 0.5 n 3 A 75.0 B 100.0 A kept 0% both 0%
+overlap 0.5 0.6 n 2 A 50.0 B 75.0 A kept 0% both 0%
+overlap 0.6 0.7 n 1 A 100.0 B 100.0 A kept 100% both 100%
+overlap 0.7 0.8 n 18 A 44.4 B 100.0 A kept 0% both 0%
+overlap 0.8 0.9 n 76 A 49.3 B 99.0 A kept 0% both 0%
+overlap 0.9 1.01 n 149 A 53.5 B 98.3 A kept 2% both 2%

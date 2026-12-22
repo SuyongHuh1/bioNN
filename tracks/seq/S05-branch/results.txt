@@ -1,0 +1,13 @@
+M starts 128 skip 0 | A128 66.0 A4096 87.3 perfect 89 const 18% act 0.150 | n 88 dmg1 19.8 dmgBundle 65.8 | A@128 51.4 B@128 70.2 finA 52.3 finB 93.5 both 0 keptA 1 never&B 0 change 825 toLoss med 2.7 Bseen 1052
+P starts 128 skip 0 | A128 66.4 A4096 78.3 perfect 65 const 34% act 0.297 | n 65 dmg1 18.2 dmgBundle 32.7 | A@128 50.4 B@128 65.4 finA 49.6 finB 88.1 both 1 keptA 1 never&B 0 change 2015 toLoss med 7.0 Bseen 1638
+Q starts 128 skip 0 | A128 57.2 A4096 70.5 perfect 48 const 52% act 0.280 | n 46 dmg1 15.7 dmgBundle 29.5 | A@128 52.7 B@128 63.0 finA 51.6 finB 85.3 both 0 keptA 0 never&B 0 change 4123 toLoss med 8.0 Bseen 1813
+P - M bundle dmg n 29 -34.6 +- 10.8
+P - M final A n 29 -4.3 +- 7.9
+P - M final B n 29 -6.9 +- 16.9
+P - M both/starts n 64 0.8 +- 2.7
+P - M A perfect n 64 -18.8 +- 26.0
+Q - M bundle dmg n 18 -35.5 +- 13.7
+Q - M final A n 18 -3.5 +- 15.7
+Q - M final B n 18 -9.7 +- 21.1
+Q - M both/starts n 64 0.0 +- 0.0
+Q - M A perfect n 64 -32.0 +- 29.0

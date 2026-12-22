@@ -1,0 +1,63 @@
+512 D 16 files 64 skip 0 starts 128 A perfect 75
+   same  n 72 overlap 0.96 event 0.70 A 53.1 B 93.4 both 5 keptA 5 epB 274 W 843 firstloss med 4 never 3
+   split n 72 overlap 0.67 event 0.21 A 59.0 B 78.8 both 7 keptA 7 epB 564 W 1471 firstloss med 12 never 3
+     split-same A 42 5.1 +- 12.2
+     split-same B 42 -12.8 +- 14.3
+     split-same both% 42 2.4 +- 15.7
+     split-same overlap 42 -29.7 +- 6.5
+512 D 32 files 64 skip 0 starts 128 A perfect 76
+   same  n 68 overlap 0.98 event 0.74 A 51.8 B 93.8 both 6 keptA 6 epB 211 W 943 firstloss med 5 never 2
+   split n 68 overlap 0.52 event 0.14 A 57.7 B 76.1 both 6 keptA 7 epB 566 W 2652 firstloss med 16 never 6
+     split-same A 41 6.1 +- 13.3
+     split-same B 41 -14.6 +- 18.3
+     split-same both% 41 0.0 +- 13.7
+     split-same overlap 41 -45.6 +- 5.4
+512 D 48 files 64 skip 0 starts 128 A perfect 51
+   same  n 46 overlap 0.98 event 0.75 A 50.5 B 92.9 both 3 keptA 3 epB 307 W 1384 firstloss med 5 never 0
+   split n 46 overlap 0.48 event 0.13 A 52.7 B 75.0 both 2 keptA 2 epB 612 W 2477 firstloss med 11 never 1
+     split-same A 26 4.3 +- 15.5
+     split-same B 26 -16.3 +- 19.1
+     split-same both% 26 -1.9 +- 11.8
+     split-same overlap 26 -50.3 +- 7.1
+512 D 64 files 64 skip 0 starts 128 A perfect 45
+   same  n 39 overlap 0.99 event 0.76 A 45.5 B 85.9 both 6 keptA 6 epB 500 W 2272 firstloss med 4 never 0
+   split n 39 overlap 0.45 event 0.14 A 51.9 B 71.2 both 0 keptA 0 epB 755 W 3149 firstloss med 6 never 0
+     split-same A 25 8.0 +- 18.5
+     split-same B 25 -15.0 +- 17.3
+     split-same both% 25 -12.0 +- 15.3
+     split-same overlap 25 -54.7 +- 6.6
+512 D 80 files 64 skip 0 starts 128 A perfect 19
+   same  n 18 overlap 0.97 event 0.72 A 51.4 B 77.8 both 1 keptA 1 epB 596 W 3705 firstloss med 4 never 0
+   split n 18 overlap 0.40 event 0.16 A 51.4 B 63.9 both 0 keptA 0 epB 860 W 3687 firstloss med 5 never 0
+     split-same A 12 -3.1 +- 23.6
+     split-same B 12 -14.6 +- 22.7
+     split-same both% 12 -8.3 +- 29.2
+     split-same overlap 12 -57.4 +- 11.9
+2048 D 32 files 32 skip 0 starts 64 A perfect 18
+   same  n 17 overlap 0.98 event 0.68 A 45.6 B 94.1 both 1 keptA 1 epB 223 W 925 firstloss med 5 never 1
+   split n 17 overlap 0.54 event 0.09 A 61.8 B 83.8 both 3 keptA 3 epB 467 W 2031 firstloss med 15 never 2
+     split-same A 10 13.8 +- 22.1
+     split-same B 10 -6.2 +- 27.1
+     split-same both% 10 10.0 +- 35.0
+     split-same overlap 10 -43.6 +- 3.7
+2048 D 48 files 32 skip 0 starts 64 A perfect 30
+   same  n 29 overlap 0.98 event 0.71 A 55.2 B 98.3 both 3 keptA 3 epB 110 W 450 firstloss med 4 never 0
+   split n 29 overlap 0.53 event 0.09 A 52.6 B 89.7 both 1 keptA 1 epB 355 W 1198 firstloss med 22 never 1
+     split-same A 17 -3.7 +- 20.5
+     split-same B 17 -8.8 +- 16.7
+     split-same both% 17 -5.9 +- 14.1
+     split-same overlap 17 -44.4 +- 4.8
+2048 D 64 files 32 skip 0 starts 64 A perfect 20
+   same  n 14 overlap 1.00 event 0.75 A 48.2 B 78.6 both 3 keptA 3 epB 480 W 1838 firstloss med 4 never 1
+   split n 14 overlap 0.50 event 0.12 A 48.2 B 71.4 both 0 keptA 0 epB 792 W 2703 firstloss med 20 never 0
+     split-same A 9 5.6 +- 31.0
+     split-same B 9 -2.8 +- 39.8
+     split-same both% 9 -16.7 +- 29.2
+     split-same overlap 9 -49.9 +- 5.7
+split overlap 0 0.3 n 7 A 57.1 B 85.7 both 0%
+split overlap 0.3 0.4 n 31 A 57.3 B 79.8 both 3%
+split overlap 0.4 0.5 n 74 A 53.4 B 72.3 both 5%
+split overlap 0.5 0.6 n 114 A 55.7 B 78.7 both 9%
+split overlap 0.6 0.7 n 45 A 55.6 B 76.1 both 4%
+split overlap 0.7 0.8 n 20 A 55.0 B 71.2 both 5%
+split overlap 0.8 1.01 n 12 A 60.4 B 83.3 both 8%

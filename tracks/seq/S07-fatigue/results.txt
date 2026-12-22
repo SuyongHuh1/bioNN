@@ -1,0 +1,54 @@
+0 starts 256 skip 0 | A128 60.5 A4096 81.1 perfect 149 const 33% act 0.239 | n 147 dmg1 24.8 dmgBundle 41.7 | A@128 52.9 B@128 69.0 finA 53.7 finB 94.6 both 5 keptA 5 never&B 1 change 1741 toLoss med 7.0 Bseen 1026
+1 starts 256 skip 0 | A128 67.8 A4096 85.2 perfect 180 const 30% act 0.253 | n 177 dmg1 31.3 dmgBundle 50.9 | A@128 51.6 B@128 76.8 finA 50.8 finB 95.1 both 2 keptA 2 never&B 0 change 4398 toLoss med 11.0 Bseen 714
+2 starts 256 skip 0 | A128 74.5 A4096 94.3 perfect 226 const 11% act 0.206 | n 217 dmg1 31.1 dmgBundle 51.0 | A@128 51.0 B@128 83.8 finA 51.3 finB 98.6 both 5 keptA 5 never&B 0 change 4164 toLoss med 15.0 Bseen 345
+3 starts 256 skip 0 | A128 70.5 A4096 90.6 perfect 207 const 18% act 0.205 | n 205 dmg1 30.4 dmgBundle 48.6 | A@128 50.2 B@128 82.7 finA 49.6 finB 97.1 both 3 keptA 3 never&B 0 change 4515 toLoss med 14.0 Bseen 459
+4 starts 256 skip 0 | A128 80.9 A4096 99.4 perfect 253 const 1% act 0.122 | n 248 dmg1 25.7 dmgBundle 43.4 | A@128 51.0 B@128 79.3 finA 50.9 finB 99.1 both 5 keptA 5 never&B 2 change 1001 toLoss med 10.0 Bseen 338
+5 starts 256 skip 0 | A128 63.8 A4096 89.5 perfect 201 const 20% act 0.147 | n 197 dmg1 27.6 dmgBundle 45.8 | A@128 54.1 B@128 76.4 finA 54.1 finB 98.9 both 13 keptA 13 never&B 6 change 744 toLoss med 6.0 Bseen 535
+== .5/4
+1 - 0 bundle dmg n 54 10.9 +- 6.4
+1 - 0 final A n 54 -3.0 +- 7.0
+1 - 0 final B n 54 1.6 +- 8.1
+1 - 0 both/starts n 64 -1.2 +- 3.6
+1 - 0 A perfect n 64 12.1 +- 17.2
+== 1/4
+2 - 0 bundle dmg n 57 9.9 +- 5.7
+2 - 0 final A n 57 -2.3 +- 6.6
+2 - 0 final B n 57 4.6 +- 7.9
+2 - 0 both/starts n 64 0.0 +- 4.4
+2 - 0 A perfect n 64 30.1 +- 16.6
+== .5/16
+3 - 0 bundle dmg n 57 7.4 +- 5.0
+3 - 0 final A n 57 -3.3 +- 7.9
+3 - 0 final B n 57 3.8 +- 6.8
+3 - 0 both/starts n 64 -0.8 +- 3.4
+3 - 0 A perfect n 64 22.7 +- 15.1
+== 1/16
+4 - 0 bundle dmg n 57 2.5 +- 4.9
+4 - 0 final A n 57 -2.6 +- 5.9
+4 - 0 final B n 57 6.0 +- 6.9
+4 - 0 both/starts n 64 0.0 +- 3.9
+4 - 0 A perfect n 64 40.6 +- 13.6
+== refr1
+5 - 0 bundle dmg n 54 4.2 +- 4.9
+5 - 0 final A n 54 0.3 +- 8.0
+5 - 0 final B n 54 4.5 +- 5.3
+5 - 0 both/starts n 64 3.1 +- 5.7
+5 - 0 A perfect n 64 20.3 +- 15.9
+none pre dead 68.1 sat 30.9 mid 1.0 part 0.307 rate 0.307
+none post dead 2.0 sat 97.7 mid 0.3 part 0.968 rate 0.967
+   overlap cell,event [0.926 0.868]
+.5/4 pre dead 68.8 sat 22.6 mid 8.6 part 0.272 rate 0.184
+.5/4 post dead 18.8 sat 62.4 mid 18.9 part 0.707 rate 0.506
+   overlap cell,event [0.929 0.792]
+1/4 pre dead 99.8 sat 0.0 mid 0.2 part 0.002 rate 0.0
+1/4 post dead 53.9 sat 38.4 mid 7.7 part 0.417 rate 0.105
+   overlap cell,event [0.964 0.697]
+.5/16 pre dead 100.0 sat 0.0 mid 0.0 part 0.0 rate 0.0
+.5/16 post dead 100.0 sat 0.0 mid 0.0 part 0.0 rate 0.0
+   overlap cell,event [0.952 0.726]
+1/16 pre dead 100.0 sat 0.0 mid 0.0 part 0.0 rate 0.0
+1/16 post dead 100.0 sat 0.0 mid 0.0 part 0.0 rate 0.0
+   overlap cell,event [0.97  0.622]
+refr1 pre dead 51.1 sat 47.6 mid 1.2 part 0.469 rate 0.234
+refr1 post dead 0.4 sat 98.9 mid 0.7 part 0.975 rate 0.487
+   overlap cell,event [0.946 0.705]
