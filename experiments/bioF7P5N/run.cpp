@@ -1,0 +1,46 @@
+// F7-P5N/P5O. P5M의 앞 무리 하나. 학습과 단서의 변형을 따로 두고(VL, 단서는 0·1·2 모두), 켜지는 수(KA), 세포가 보는 감각 수(RF), 틱별 감각의 힘(G0~G2)을 바꿀 수 있다
+#include <bits/stdc++.h>
+#include <xmmintrin.h>
+using namespace std;
+const int SN=32,D=3;typedef array<char,SN> It;typedef vector<int> VI;typedef vector<float> VF;
+int NE=32,OV=4,NX=0,MA=512,KA=8,RF=8,VL=0;double ETA=.3,DEL=.02,GA=.3,CD=.1,KD=.1,BX=.03,FZ=1,FD=.95,ED=.05,G[3]={5,5,5};long HIT=0;
+vector<It> P;
+struct Pr{int R,C;VF a,p,k;void init(int r,int c){R=r;C=c;a.assign(r*c,0);p=k=a;}
+ void hit(int r,int c){int q=r*C+c;a[q]+=ETA*(1-a[q]);k[q]=1;HIT++;}
+ void fade(const VF&h){float g=GA,d=DEL,kd=1-KD;const float*H=h.data();for(int j=0;j<R;j++){float*A=&a[j*C],*Q=&p[j*C],*K=&k[j*C];for(int i=0;i<C;i++){Q[i]+=min(1.f,g*H[i])*K[i]*(1-Q[i]);float q=1-d*(1-Q[i]);A[i]*=q;Q[i]*=q;K[i]*=kd;}}}
+ int used(){int n=0;for(float x:a)n+=x>.1;return n;}
+ VF load(){VF q(C,0);for(int j=0;j<R;j++)for(int i=0;i<C;i++)q[i]+=p[j*C+i];return q;}};
+struct Net{VF e,z,c,n,Q,d;VI on;Pr v,w;vector<VI> in;mt19937 g;
+ void init(int seed){g.seed(seed*31+106);e.assign(MA,0);z=c=n=Q=d=e;v.init(SN,MA);w.init(MA,MA);mt19937 h(seed*31+7);in.assign(MA,{});for(auto&a:in){VI o(SN);iota(o.begin(),o.end(),0);shuffle(o.begin(),o.end(),h);a.assign(o.begin(),o.begin()+RF);}}
+ void still(){fill(z.begin(),z.end(),0);on.clear();}
+ // u: 자극이 머문 틱(0~2). 켜지는 수나 보는 감각 수를 바꿔도 다 맞을 때의 힘은 같게 맞춘다
+ void tick(const It*ext,int u,bool learn){VI old=on;const float ws=8./KA,gs=ext?G[u]*8/RF:0,bx=BX*8/KA;fill(d.begin(),d.end(),0);for(int j:old){const float*a=&w.a[j*MA];for(int i=0;i<MA;i++)d[i]+=ws*a[i];}if(ext)for(int i=0;i<MA;i++)for(int s:in[i])d[i]+=gs*(*ext)[s];
+  static vector<pair<float,int>> s;s.resize(MA);for(int i=0;i<MA;i++)s[i]={d[i]+float(e[i]-z[i]+g()/4294967296.-bx*Q[i]),i};nth_element(s.begin(),s.begin()+KA,s.end(),greater<>());on.resize(KA);for(int q=0;q<KA;q++)on[q]=s[q].second;for(auto&a:z)a*=FD;for(int i:on)z[i]+=FZ;
+  if(learn){for(int i:on)n[i]++;for(int j:old)for(int i:on)if(i!=j)w.hit(j,i);if(ext)for(int i:on){for(int c=0;c<SN;c++)if((*ext)[c])v.hit(c,i);e[i]=1;}}}
+ void fade(){for(int i=0;i<MA;i++)c[i]+=CD*(n[i]-c[i]),n[i]=0;v.fade(c);w.fade(c);Q=w.load();for(auto&a:e)a*=1-ED;}
+ It out(){float s[SN]={},t[SN];It o{};if(on.empty())return o;for(int c=0;c<SN;c++)for(int i:on)s[c]+=v.a[c*MA+i];copy(s,s+SN,t);nth_element(t,t+7,t+SN,greater<>());for(int c=0;c<SN;c++)o[c]=s[c]>=t[7]&&s[c]>0;return o;}};
+It vary(It p,int k,mt19937&g){for(int q=0;q<k;q++){int a,b;do a=g()%SN;while(!p[a]);do b=g()%SN;while(p[b]);p[a]=0;p[b]=1;}return p;}
+int id(const It&o){int na=0;for(char b:o)na+=b;if(!na)return -1;double b=0;int bi=-1;for(size_t e=0;e<P.size();e++){double u=0;for(int c=0;c<SN;c++)u+=o[c]&&P[e][c];u/=sqrt(na*8.);if(u>b)b=u,bi=e;}return b<.7?-1:bi;}
+vector<VF> CP;double dot(const VF&a,const VF&b){double u=0;for(size_t i=0;i<a.size();i++)u+=a[i]*b[i];return u;}void nrm(VF&a){double l=sqrt(dot(a,a));if(l)for(float&b:a)b/=l;}
+int idc(const VI&on){double b=0;int bi=-1;for(size_t a=0;a<CP.size();a++){double u=0;for(int i:on)u+=CP[a][i];u/=sqrt(KA);if(u>b)b=u,bi=a;}return b<.35?-1:bi;}
+int main(int ac,char**av){_mm_setcsr(_mm_getcsr()|0x8040);int seed=atoi(av[1]);map<string,double*>pm{{"BX",&BX},{"G0",G},{"G1",G+1},{"G2",G+2},{"GA",&GA},{"FZ",&FZ}};map<string,int*>pi{{"NE",&NE},{"OV",&OV},{"NX",&NX},{"MA",&MA},{"KA",&KA},{"RF",&RF},{"VL",&VL}};
+ for(int a=2;a+1<ac;a+=2){string k=av[a];if(pi.count(k))*pi[k]=atoi(av[a+1]);else *pm.at(k)=atof(av[a+1]);}
+ mt19937 gen(seed+578654);while((int)P.size()<6*NE){It p;for(int i=0;i<SN;i++)p[i]=i<8;shuffle(p.begin(),p.end(),gen);bool ok=true;for(auto&q:P){int ip=0;for(int i=0;i<SN;i++)ip+=p[i]&&q[i];ok&=ip<=OV;}if(ok)P.push_back(p);}
+ Net n;n.init(seed);mt19937 g(seed+5),gr(seed+77),gv(seed+55),gc(seed+66);VI reps(NE);
+ // 단서의 변형 k로 떠올리기. 읽는 자리 0 감각, 1 무리
+ auto rec=[&](int a,int len,int k,bool grp){array<VI,2>L;n.still();It cue=vary(P[a],k,gc);for(int t=0;t<D;t++)n.tick(&cue,t,false);for(int t=0;t<12*len;t++){n.tick(0,0,false);for(int q=0;q<1+grp;q++){if((int)L[q].size()>=len)continue;int i=q?idc(n.on):id(n.out());if(i<0||i==(L[q].empty()?a:L[q].back()))continue;L[q].push_back(i);}}for(auto&l:L)l.resize(2,-9);return L;};
+ auto test=[&](int m,int k,bool grp,double*o1,double*o2){for(int q=0;q<2;q++)o1[q]=o2[q]=0;for(int h=0;h<2;h++){int b=m*6+3*h;auto L=rec(b,2,k,grp),K=rec(b+1,1,k,grp);for(int q=0;q<2;q++){o1[q]+=(L[q][0]==b+1)/4.+(K[q][0]==b+2)/4.;o2[q]+=(L[q][0]==b+1&&L[q][1]==b+2)/2.;}}};
+ printf("N,%d",seed);VF imm(NE);
+ for(int s=0;s<NE;s++){reps[s]=NX?NX:lround(exp2(1+7*(gr()/4294967296.)));printf(",%d",reps[s]);
+  for(int e=0;e<reps[s];e++){int b=s*6+3*(g()%2);n.still();for(int q=0;q<3;q++){It S=vary(P[b+q],VL,gv);for(int u=0;u<D;u++)n.tick(&S,u,true);}n.fade();}
+  auto g0=n.g;auto gc0=gc;double a[2],b[2];test(s,VL,false,a,b);n.g=g0;gc=gc0;n.still();imm[s]=a[0];}
+ printf("\nI,%d",seed);for(float a:imm)printf(",%.2f",a);puts("");
+ // 무리의 원형
+ CP.assign(6*NE,VF(MA));for(int a=0;a<6*NE;a++){n.still();for(int t=0;t<D;t++){n.tick(&P[a],t,false);for(int i:n.on)CP[a][i]++;}nrm(CP[a]);}
+ for(int k=0;k<3;k++){vector<array<double,4>>r(NE);for(int m=0;m<NE;m++){double a[2],b[2];test(m,k,true,a,b);r[m]={a[0],b[0],a[1],b[1]};}for(int q=0;q<2;q++){printf("%c%d,%d",q?'C':'S',k,seed);for(auto&x:r)printf(",%.2f/%.1f",x[2*q],x[2*q+1]);puts("");}}
+ // 변형 k에서: 틱마다 같은 자극끼리/다른 자극끼리 닮음, 세 틱을 합쳐 제 원형을 알아보는 비율과 같은 경험의 다른 자극으로 잘못 보는 비율
+ for(int k=1;k<3;k++){double sm[4]={},df[4]={},ok=0,fr=0;int c=0,cf=0;vector<VF> last(4);for(int m=0;m<NE;m++)for(int h=0;h<6;h++){int a=m*6+h;vector<VF> v[2];for(int t=0;t<2;t++){v[t].assign(4,VF(MA));It x=vary(P[a],k,gc);n.still();for(int u=0;u<D;u++){n.tick(&x,u,false);for(int i:n.on)v[t][u][i]++,v[t][3][i]++;}for(auto&q:v[t])nrm(q);}
+   double b=0;int bi=-1;for(int e=0;e<6*NE;e++){double u=dot(v[0][3],CP[e]);if(u>b)b=u,bi=e;}ok+=bi==a;if(reps[m]>=32)fr+=bi==a,cf++;for(int q=0;q<4;q++){sm[q]+=dot(v[0][q],v[1][q]);if(c)df[q]+=dot(v[0][q],last[q]);last[q]=v[0][q];}c++;}
+  printf("G%d,%d",k,seed);for(double x:sm)printf(",%.3f",x/c);for(double x:df)printf(",%.3f",x/(c-1));printf(",%.3f,%.3f\n",ok/c,cf?fr/cf:-1);}
+ printf("U,%d,%d,%d,%ld\n",seed,n.w.used(),n.v.used(),HIT);
+}
