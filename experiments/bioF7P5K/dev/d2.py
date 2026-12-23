@@ -1,0 +1,8 @@
+exec(open('/tmp/k5/h.py').read())
+for d in (0,.0001,.0003,.001,.003,.02): go('고정 %g'%d,'MO',0,'DEL',d,hist=False)
+for g in (.03,.1,.3): go('연결 혼자 %g'%g,'MO',1,'DEL',.02,'GA',g)
+for g in (.03,.1,.3): go('세포 함께 %g'%g,'MO',2,'DEL',.02,'GA',g)
+for g in (.03,.1): go('세포, 표시 없이 %g'%g,'MO',3,'DEL',.02,'GA',g);go('엉뚱한 세포 %g'%g,'MO',4,'DEL',.02,'GA',g)
+for cd in (.03,.3): go('세포 함께 .1 세포기억 %g'%cd,'MO',2,'DEL',.02,'GA',.1,'CD',cd)
+for kd in (.03,.3): go('세포 함께 .1 표시 %g'%kd,'MO',2,'DEL',.02,'GA',.1,'KD',kd)
+open('/tmp/k5/d2','w').write('1')
