@@ -63,7 +63,7 @@ int main(int c,char**a){int seed=atoi(a[1]);map<string,int*>pi{{"DIR",&DIR},{"NE
      seen+=4;}
     printf("L,%d,%d,%d,%d,%d,%d,%ld,%ld,%ld,%ld,%ld,%ld,%ld,%ld,%d\n",seed,type,rev,lim,pc(cur),4*KT,W,err,cure,gain,loss,empty,dead,rej,(int)z.valid.size());
     // 거리별: 신호가 고른 한 선이 답을 필요한 쪽으로 옮기는가
-    if(DIAG){map<int,set<vector<char>>> pt;map<int,array<double,2>> rt;for(int j=0;j<KT;j++){input(j);for(int r=0;r<4;r++){z.run(r);map<int,vector<char>> v;for(int i=0;i<N;i++)if(n.in[i]<0&&z.dout[i]<=9)for(int t=10;t<END;t++){int x=z.s.x[t+3][i];v[z.dout[i]].push_back(x);rt[z.dout[i]][0]+=x;rt[z.dout[i]][1]++;}for(auto&e:v)pt[e.first].insert(e.second);}}
+    if(DIAG){map<int,set<vector<char>>> pt;map<int,array<double,2>> rt;for(int j=0;j<KT;j++){input(j);for(int r=0;r<4;r++){z.run(r);map<int,vector<char>> v;for(int i=0;i<N;i++)if(n.in[i]<0&&z.dout[i]<=9)for(int t=4;t<END;t++){int x=z.s.x[t+3][i];v[z.dout[i]].push_back(x);rt[z.dout[i]][0]+=x;rt[z.dout[i]][1]++;}for(auto&e:v)pt[e.first].insert(e.second);}}
      for(auto&e:pt)printf("S,%d,%d,%d,%d,%d,%d,%.4f\n",seed,type,rev,lim,e.first,(int)e.second.size(),rt[e.first][0]/rt[e.first][1]);}
     if(DIAG)for(int rr=0;rr<4*KT;rr++){int j=rr/4,r=rr%4;input(j);int tg=y[j]^(r/2)^(r%2),w=tg?1:-1;if(z.run(r)==tg)continue;int s0=z.score();z.sig(w,DIR?1:2,z.up,z.dn);mt19937 dg(seed+lim*8+rr);
       map<int,vector<pair<int,int>>> C;map<int,vector<double>>P;for(int q:z.valid){float U=z.up[q],D=z.dn[q];int m=z.mag(q);if(m>=HI)U=0;if(m<=LO)D=0;float H=max(U,D);if(H>0){int d=min(z.dout[q/8],9);C[d].push_back({q,U>=D?1:-1});P[d].push_back(H);}}
