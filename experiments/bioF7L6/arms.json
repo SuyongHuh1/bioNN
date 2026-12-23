@@ -1,0 +1,44 @@
+{
+ "base": "FZ .2 G0 3 G1 3 G2 3 EI .1 EM 1 VL 1",
+ "tasks": {
+  "part64": "ZP 8 DL 2 DH 6 NE 64 OV 5",
+  "ctx64": "ZP 8 SH 1 DL 2 DH 6 NE 64 OV 5"
+ },
+ "rules": {
+  "rest": "TR 1 TD 1 CHG 3 WM 3 WD 0 LT .5 PW 0 IS .05 KU .1 RP 1 RK 4",
+  "rest-more": "TR 1 TD 1 CHG 3 WM 3 WD 0 LT .5 PW 0 IS .05 KU .1 RP 1 RK 4 XF 1",
+  "many": "TR 1 TD 1 CHG 3 WM 3 WD 0 LT .5 PW 0 IS .05 KU .1 RP 1 RK 1",
+  "soon": "TR 1 TD 1 CHG 3 WM 3 WD 0 LT .5 PW 0 IS .05 KU .1 RP 1 RK 1 SC 3 CAP 32 EX 1 GP 2",
+  "even": "TR 1 TD 1 CHG 3 WM 3 WD 0 LT .5 PW 0 IS .05 KU .1 RP 1 RK 1 SC 3 CAP 32 EX 1 GP 32",
+  "spread": "TR 1 TD 1 CHG 3 WM 3 WD 0 LT .5 PW 0 IS .05 KU .1 RP 1 RK 1 SC 3 CAP 32 EX 1.11 GP 4",
+  "soon-told": "TR 1 TD 1 CHG 3 WM 3 WD 0 LT .5 PW 0 IS .05 KU .1 RP 1 RK 1 SC 3 CAP 32 EX 1 GP 2 CK 1",
+  "soon-real": "TR 1 TD 1 CHG 3 WM 3 WD 0 LT .5 PW 0 IS .05 KU .1 RP 1 RK 3 SC 3 CAP 32 EX 1 GP 2"
+ },
+ "use": {
+  "part64": [
+   "rest",
+   "rest-more",
+   "many",
+   "soon",
+   "even",
+   "spread",
+   "soon-told",
+   "soon-real"
+  ],
+  "ctx64": [
+   "rest",
+   "rest-more",
+   "many",
+   "soon",
+   "even",
+   "spread",
+   "soon-told",
+   "soon-real"
+  ]
+ },
+ "seeds": [
+  164000,
+  164048
+ ],
+ "dump": 12
+}
