@@ -1,0 +1,57 @@
+{
+ "base": "FZ .2 G0 3 G1 3 G2 3 EI .1 EM 1 VL 1",
+ "tasks": {
+  "ctx32": "ZP 8 SH 1 DL 2 DH 6",
+  "part64": "ZP 8 DL 2 DH 6 NE 64 OV 5",
+  "ctx64": "ZP 8 SH 1 DL 2 DH 6 NE 64 OV 5"
+ },
+ "rules": {
+  "self": "TR 1 TD 1 CHG 3",
+  "inner": "TR 1 TD 1 CHG 3 WM 3 WD 0 LT .5 PW 0 IS .05",
+  "inner-keep": "TR 1 TD 1 CHG 3 WM 3 WD 0 LT .5 PW 0 IS .05 IPW 1 NR 2",
+  "inner-right": "TR 1 TD 1 CHG 3 WM 3 WD 0 LT .5 PW 0 IS .05 KU .1",
+  "rest": "TR 1 TD 1 CHG 3 WM 3 WD 0 LT .5 PW 0 IS .05 KU .1 RK 4 RP 1",
+  "want": "TR 1 TD 1 CHG 3 WM 3 WD 0 LT .5 PW 0 IS .05 KU .1 RK 1 RP 1",
+  "want-clear": "TR 1 TD 1 CHG 3 WM 3 WD 0 LT .5 PW 0 IS .05 KU .1 RK 1 SE 1 RP 1",
+  "want-told": "TR 1 TD 1 CHG 3 WM 3 WD 0 LT .5 PW 0 IS .05 KU .1 RK 1 CK 1 RP 1",
+  "any": "TR 1 TD 1 CHG 3 WM 3 WD 0 LT .5 PW 0 IS .05 KU .1 RK 2 RP 1",
+  "real": "TR 1 TD 1 CHG 3 WM 3 WD 0 LT .5 PW 0 IS .05 KU .1 RK 3 RP 1"
+ },
+ "use": {
+  "ctx32": [
+   "self",
+   "inner",
+   "inner-keep",
+   "inner-right"
+  ],
+  "part64": [
+   "self",
+   "inner",
+   "inner-keep",
+   "inner-right",
+   "rest",
+   "want",
+   "want-clear",
+   "want-told",
+   "any",
+   "real"
+  ],
+  "ctx64": [
+   "self",
+   "inner",
+   "inner-keep",
+   "inner-right",
+   "rest",
+   "want",
+   "want-clear",
+   "want-told",
+   "any",
+   "real"
+  ]
+ },
+ "seeds": [
+  163000,
+  163032
+ ],
+ "dump": 12
+}
