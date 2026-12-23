@@ -4,14 +4,14 @@
 #include <xmmintrin.h>
 using namespace std;
 const int SN=32,D=3;typedef array<char,SN> It;typedef vector<int> VI;typedef vector<float> VF;
-int NE=32,OV=4,NX=0,MA=512,KA=8,RF=8,VL=0,IW=0,PP=1,EP=0,EM=0,WM=0,VM=0,ZP=0,RC=32,NV=96,DUMP=0,ONS=1,LP=0,PW=1,REC=1,WS=1,MIX=0,SGN=0,TR=0,SH=0,TD=0;double RTT=4,IR=0,IS=0,LT=0,IU=0, WD=.1,RT=2,RS=0;double ETA=.3,DEL=.02,GA=.3,CD=.1,KD=.1,BX=.03,PC=1,EI=0,YI=0,FZ=1,FD=.95,ED=.05,G[3]={5,5,5};long HIT=0,WRONG=0;
+int NE=32,OV=4,NX=0,MA=512,KA=8,RF=8,VL=0,IW=0,PP=1,EP=0,EM=0,WM=0,VM=0,ZP=0,RC=32,NV=96,DUMP=0,ONS=1,LP=0,PW=1,REC=1,WS=1,MIX=0,SGN=0,TR=0,SH=0,TD=0;double RTT=4,IR=0,IS=0,SHF=0,LT=0,IU=0, WD=.1,RT=2,RS=0;double ETA=.3,DEL=.02,GA=.3,CD=.1,KD=.1,BX=.03,PC=1,EI=0,YI=0,FZ=1,FD=.95,ED=.05,G[3]={5,5,5};long HIT=0,WRONG=0;
 vector<It> P;
 struct Pr{int R,C;VF a,p,k;void init(int r,int c){R=r;C=c;a.assign(r*c,0);p=k=a;}
  void hit(int r,int c){int q=r*C+c;a[q]+=ETA*(1-a[q]);k[q]=1;HIT++;}
  void fade(const VF&h){float g=GA,d=DEL,kd=1-KD;const float*H=h.data();for(int j=0;j<R;j++){float*A=&a[j*C],*Q=&p[j*C],*K=&k[j*C];for(int i=0;i<C;i++){Q[i]+=min(1.f,g*H[i])*K[i]*(1-Q[i]);float q=1-d*(1-Q[i]);A[i]*=q;Q[i]*=q;K[i]*=kd;}}}
  int used(){int n=0;for(float x:a)n+=x>.1;return n;}
  VF load(){VF q(C,0);for(int j=0;j<R;j++)for(int i=0;i<C;i++)q[i]+=p[j*C+i];return q;}};
-struct Net{VF e,z,c,n,Q,d;VI on,pre,pp,tr;It px{},lx{};Pr v,w,si;vector<VI> in;vector<char> mk;VI z0;bool reach(int i,int c){return RC>=32||((c/8-z0[i]+4)%4)<RC/8;}mt19937 g;
+struct Net{VF e,z,c,n,Q,d;VI on,pre,pp,tr;It px{},lx{};Pr v,w,si;vector<VI> in;vector<char> mk;VI z0;bool reach(int i,int c){return RC>=32||((c/8-z0[i]+4)%4)<RC/8;}mt19937 g,gs{99};
  void init(int seed){g.seed(seed*31+106);e.assign(MA,0);z=c=n=Q=d=e;v.init(SN,MA);w.init(MA,MA);mt19937 h(seed*31+7);in.assign(MA,{});z0.assign(MA,0);if(RC<32)for(auto&a:z0)a=h()%4;for(int i=0;i<MA;i++){VI o;for(int c=0;c<SN;c++)if(reach(i,c))o.push_back(c);shuffle(o.begin(),o.end(),h);in[i].assign(o.begin(),o.begin()+RF);}
   // 입구의 세기. 처음에는 고른 1(IW 0) 또는 합이 RF인 무작위(IW 1)
   if(EI>0||IW){si.init(SN,MA);for(int i=0;i<MA;i++){float t=0;for(int c:in[i])t+=si.a[c*MA+i]=IW?h()/4294967296.:1;for(int c:in[i])si.a[c*MA+i]*=RF/t;}}
@@ -29,8 +29,10 @@ struct Net{VF e,z,c,n,Q,d;VI on,pre,pp,tr;It px{},lx{};Pr v,w,si;vector<VI> in;v
    bool L3=WM==3&&old.size()&&ext&&(!ONS||u==0);
    if(L3){vector<float> wr(MA,0);for(int i=0;i<MA;i++)if(rc[i]>0&&!(REC&&z[i]>.12f)){bool f=false;for(int o:on)f|=o==i;if(f)continue;float m=0;if(WS)for(int c=0;c<SN;c++)if((*ext)[c])m+=si.a[c*MA+i]/RF;wr[i]=min(1.f,rc[i]/float(RTT))*(WS?min(1.f,max(0.f,1.5f-2*m)):1.f);}
     if(IU>0&&pp.size()){static vector<pair<float,int>> cd;cd.clear();vector<char> ip(MA,0);for(int j:pre)ip[j]=1;for(int j=0;j<MA;j++)if(!ip[j]){float good=0;const float*A=&w.a[j*MA];for(int i:on)good+=A[i];if(good<1)continue;float bad=0;for(int i=0;i<MA;i++)bad+=wr[i]*A[i];float m=0;for(int c=0;c<SN;c++)if(px[c])m+=si.a[c*MA+j]/RF;float v=(good-bad)/(good+bad)*max(0.f,2*m-1);if(v>0)cd.push_back({v,j});}
-     int kk=min<int>(cd.size(),KA);partial_sort(cd.begin(),cd.begin()+kk,cd.end(),greater<>());for(int t=0;t<kk;t++)for(int k:pp){int q=k*MA+cd[t].second;w.a[q]+=IU*cd[t].first*(1-w.a[q]);w.k[q]=1;}}
-    if(IR>0||IS>0)for(int j:pre){float bad=0,good=0;const float*A=&w.a[j*MA];for(int i=0;i<MA;i++)bad+=wr[i]*A[i];for(int i:on)good+=A[i];float l=bad+good>.5?max(0.,(bad/(bad+good)-LT)/(1-LT)):0;if(l<=0)continue;for(int k:pp){int q=k*MA+j;w.a[q]*=1-IR*l*(PW?1-w.p[q]:1);}if(IS>0&&EI>0)for(int c=0;c<SN;c++)if(px[c]){int q=c*MA+j;si.a[q]*=1-IS*l*(PW?1-si.p[q]:1);}}
+     int kk=min<int>(cd.size(),KA);partial_sort(cd.begin(),cd.begin()+kk,cd.end(),greater<>());if(SHF>0){static vector<int> al;al.clear();for(int j=0;j<MA;j++)if(!ip[j]){float m=0;for(int c=0;c<SN;c++)if(px[c])m+=si.a[c*MA+j]/RF;if(m>.5f)al.push_back(j);}shuffle(al.begin(),al.end(),gs);for(int t=0;t<kk&&t<(int)al.size();t++)cd[t].second=al[t];}
+     for(int t=0;t<kk;t++)for(int k:pp){int q=k*MA+cd[t].second;w.a[q]+=IU*cd[t].first*(1-w.a[q]);w.k[q]=1;}}
+    VI to=pre;if(SHF>0)shuffle(to.begin(),to.end(),gs);int tq=0;
+    if(IR>0||IS>0)for(int j:pre){int j2=to[tq++];float bad=0,good=0;const float*A=&w.a[j*MA];for(int i=0;i<MA;i++)bad+=wr[i]*A[i];for(int i:on)good+=A[i];float l=bad+good>.5?max(0.,(bad/(bad+good)-LT)/(1-LT)):0;if(l<=0)continue;for(int k:pp){int q=k*MA+j2;w.a[q]*=1-IR*l*(PW?1-w.p[q]:1);}if(IS>0&&EI>0)for(int c=0;c<SN;c++)if(px[c]){int q=c*MA+j2;si.a[q]*=1-IS*l*(PW?1-si.p[q]:1);}}
     for(int j:old){float*a=&w.a[j*MA],*p=&w.p[j*MA];for(int i=0;i<MA;i++)if(wr[i]>0){if(SGN)a[i]=max(-1.f,a[i]-float(WD)*wr[i]*(PW?1-p[i]:1));else a[i]*=1-WD*wr[i]*(PW?1-p[i]:1);}}}
    for(int j:old)for(int i:on)if(i!=j&&(PC>=1||mk[j*MA+i])){if(L3&&LP){int q=j*MA+i;w.a[q]+=ETA*(1-w.a[q])*max(0.f,1-rc[i]/float(RTT*1.5));w.k[q]=1;HIT++;}else if(WM==2&&pd.size()&&pd[i])w.k[j*MA+i]=1;else w.hit(j,i);}
    // 예상했는데 켜지지 않은 세포로 가는 연결은 약해진다. 오래가는 연결은 덜
@@ -45,7 +47,7 @@ It vary(It p,int k,mt19937&g){for(int q=0;q<k;q++){int a,b;do a=g()%SN;while(!p[
 int id(const It&o){int na=0;for(char b:o)na+=b;if(!na)return -1;double b=0;int bi=-1;for(size_t e=0;e<P.size();e++){double u=0;for(int c=0;c<SN;c++)u+=o[c]&&P[e][c];u/=sqrt(na*8.);if(u>b)b=u,bi=e;}return b<.7?-1:bi;}
 vector<VF> CP;double dot(const VF&a,const VF&b){double u=0;for(size_t i=0;i<a.size();i++)u+=a[i]*b[i];return u;}void nrm(VF&a){double l=sqrt(dot(a,a));if(l)for(float&b:a)b/=l;}
 int idc(const VI&on){double b=0;int bi=-1;for(size_t a=0;a<CP.size();a++){double u=0;for(int i:on)u+=CP[a][i];u/=sqrt(KA);if(u>b)b=u,bi=a;}return b<.35?-1:bi;}
-int main(int ac,char**av){_mm_setcsr(_mm_getcsr()|0x8040);int seed=atoi(av[1]);map<string,double*>pm{{"BX",&BX},{"G0",G},{"G1",G+1},{"G2",G+2},{"GA",&GA},{"FZ",&FZ},{"PC",&PC},{"EI",&EI},{"YI",&YI},{"WD",&WD},{"RT",&RT},{"RS",&RS},{"RTT",&RTT},{"IR",&IR},{"IS",&IS},{"LT",&LT},{"IU",&IU}};map<string,int*>pi{{"NE",&NE},{"OV",&OV},{"NX",&NX},{"MA",&MA},{"KA",&KA},{"RF",&RF},{"VL",&VL},{"IW",&IW},{"PP",&PP},{"EP",&EP},{"EM",&EM},{"WM",&WM},{"VM",&VM},{"ZP",&ZP},{"RC",&RC},{"NV",&NV},{"DUMP",&DUMP},{"ONS",&ONS},{"LP",&LP},{"PW",&PW},{"REC",&REC},{"WS",&WS},{"MIX",&MIX},{"SGN",&SGN},{"TR",&TR},{"SH",&SH},{"TD",&TD}};
+int main(int ac,char**av){_mm_setcsr(_mm_getcsr()|0x8040);int seed=atoi(av[1]);map<string,double*>pm{{"BX",&BX},{"G0",G},{"G1",G+1},{"G2",G+2},{"GA",&GA},{"FZ",&FZ},{"PC",&PC},{"EI",&EI},{"YI",&YI},{"WD",&WD},{"RT",&RT},{"RS",&RS},{"RTT",&RTT},{"IR",&IR},{"IS",&IS},{"SHF",&SHF},{"LT",&LT},{"IU",&IU}};map<string,int*>pi{{"NE",&NE},{"OV",&OV},{"NX",&NX},{"MA",&MA},{"KA",&KA},{"RF",&RF},{"VL",&VL},{"IW",&IW},{"PP",&PP},{"EP",&EP},{"EM",&EM},{"WM",&WM},{"VM",&VM},{"ZP",&ZP},{"RC",&RC},{"NV",&NV},{"DUMP",&DUMP},{"ONS",&ONS},{"LP",&LP},{"PW",&PW},{"REC",&REC},{"WS",&WS},{"MIX",&MIX},{"SGN",&SGN},{"TR",&TR},{"SH",&SH},{"TD",&TD}};
  for(int a=2;a+1<ac;a+=2){string k=av[a];if(pi.count(k))*pi[k]=atoi(av[a+1]);else *pm.at(k)=atof(av[a+1]);}
  vector<array<int,4>> PZ;vector<It> NP;mt19937 gen(seed+578654);
  if(!ZP){while((int)P.size()<6*NE){It p;for(int i=0;i<SN;i++)p[i]=i<8;shuffle(p.begin(),p.end(),gen);bool ok=true;for(auto&q:P){int ip=0;for(int i=0;i<SN;i++)ip+=p[i]&&q[i];ok&=ip<=OV;}if(ok)P.push_back(p);}}

@@ -1,0 +1,19 @@
+{
+ "base": "FZ .2 G0 3 G1 3 G2 3 EI .1 EM 1 VL 1",
+ "tasks": {
+  "rand-ctx": "SH 1",
+  "part-ctx": "ZP 8 SH 1"
+ },
+ "rules": {
+  "both": "TR 1 TD 1",
+  "inner": "TR 1 TD 1 WM 3 WD 0 LT .5 PW 0 IU .3 IS .05",
+  "inner-shuffled": "TR 1 TD 1 WM 3 WD 0 LT .5 PW 0 IU .3 IS .05 SHF 1",
+  "inner-raise": "TR 1 TD 1 WM 3 WD 0 LT .5 PW 0 IU .3",
+  "inner-lower": "TR 1 TD 1 WM 3 WD 0 LT .5 PW 0 IS .05"
+ },
+ "seeds": [
+  161000,
+  161064
+ ],
+ "dump": 12
+}
