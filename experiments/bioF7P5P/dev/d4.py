@@ -1,0 +1,6 @@
+s=open('/tmp/p5/h.py').read().replace("/tmp/p5/n'","/tmp/p5/q'").replace("range(80900,80912)","range(80912,80920)")
+s=s.replace("    for i in (1,2):","    D=A('D').mean(0);print('      자극 %.0f개: 세포 하나가 켜지는 자극 %.2f, 켜진 세포 %.0f, 전용 비율 %.2f, 자극당 세포 %.1f'%tuple(D))\n    for i in (1,2):")
+exec(s)
+B=('MA',2048)
+go('512');go('512 입구 .1','EI',.1);go('2048',*B);go('2048 입구 .1',*B,'EI',.1)
+Q=('NE',64,'OV',5);go('64경험 2048',*B,*Q);go('64경험 2048 입구 .1',*B,'EI',.1,*Q)
