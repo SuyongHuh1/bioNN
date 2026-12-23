@@ -1,0 +1,22 @@
+                         ctx_stored  ctx_linear  ctx_group  ctx_sense  ctx_other  stored1  recognized  just_after    links  links_all
+task     rule                                                                                                                        
+part-ctx both                  12.7        78.2       57.7       39.5       19.9      5.1        72.4        33.2  11080.7    27260.7
+         inner                 15.9        79.7       57.6       48.6       17.1      4.6        71.7        37.1  12602.5    32457.0
+         inner-lower           15.7        79.4       57.9       48.2       16.0      4.5        71.0        37.0  12184.5    31972.3
+         inner-raise           13.1        79.0       60.6       40.4       19.6      5.0        73.1        33.9  11371.9    27674.0
+         inner-shuffled        14.6        78.9       58.3       44.9       15.9      4.2        70.2        36.1  14080.5    34189.9
+rand-ctx both                  17.1        77.3       67.8       50.9       21.0      7.2        79.7        40.7  10957.2    30570.3
+         inner                 19.1        82.0       72.8       57.0       17.6      6.7        79.4        41.9  11927.2    33093.8
+         inner-lower           19.2        82.5       72.6       57.5       17.7      6.8        79.8        41.7  11527.6    32643.6
+         inner-raise           17.7        79.5       70.0       52.8       20.2      7.3        80.3        40.7  11347.1    31080.2
+         inner-shuffled        17.9        81.2       70.5       53.8       18.6      6.3        78.8        41.0  13282.5    34563.4
+rand-ctx inner-both ctx_stored +1.98 [+0.91, +3.05] | rand-ctx inner-both ctx_linear +4.66 [+1.50, +7.83] | rand-ctx inner-both stored1 -0.58 [-0.98, -0.17]
+rand-ctx inner-inner-shuffled ctx_stored +1.17 [+0.24, +2.10] | rand-ctx inner-inner-shuffled ctx_linear +0.78 [-1.76, +3.31] | rand-ctx inner-inner-shuffled stored1 +0.38 [-0.03, +0.79]
+rand-ctx inner-shuffled-both ctx_stored +0.81 [-0.13, +1.74] | rand-ctx inner-shuffled-both ctx_linear +3.89 [+1.08, +6.70] | rand-ctx inner-shuffled-both stored1 -0.96 [-1.35, -0.56]
+rand-ctx inner-raise-both ctx_stored +0.54 [-0.24, +1.32] | rand-ctx inner-raise-both ctx_linear +2.18 [-0.35, +4.71] | rand-ctx inner-raise-both stored1 +0.06 [-0.32, +0.45]
+rand-ctx inner-lower-both ctx_stored +2.05 [+1.01, +3.08] | rand-ctx inner-lower-both ctx_linear +5.19 [+2.46, +7.91] | rand-ctx inner-lower-both stored1 -0.43 [-0.81, -0.06]
+part-ctx inner-both ctx_stored +3.27 [+2.38, +4.15] | part-ctx inner-both ctx_linear +1.47 [-0.84, +3.77] | part-ctx inner-both stored1 -0.51 [-0.97, -0.04]
+part-ctx inner-inner-shuffled ctx_stored +1.30 [+0.47, +2.13] | part-ctx inner-inner-shuffled ctx_linear +0.71 [-1.75, +3.17] | part-ctx inner-inner-shuffled stored1 +0.42 [+0.02, +0.82]
+part-ctx inner-shuffled-both ctx_stored +1.97 [+1.02, +2.92] | part-ctx inner-shuffled-both ctx_linear +0.76 [-2.20, +3.72] | part-ctx inner-shuffled-both stored1 -0.93 [-1.43, -0.43]
+part-ctx inner-raise-both ctx_stored +0.47 [-0.51, +1.45] | part-ctx inner-raise-both ctx_linear +0.80 [-1.96, +3.55] | part-ctx inner-raise-both stored1 -0.04 [-0.37, +0.30]
+part-ctx inner-lower-both ctx_stored +3.00 [+2.03, +3.98] | part-ctx inner-lower-both ctx_linear +1.20 [-1.67, +4.08] | part-ctx inner-lower-both stored1 -0.59 [-1.12, -0.05]
