@@ -1,0 +1,64 @@
+{
+ "base": "FZ .2 G0 3 G1 3 G2 3 EI .1 EM 1 VL 1",
+ "tasks": {
+  "even": "ZP 8",
+  "len": "ZP 8 DL 2 DH 6",
+  "flick": "ZP 8 DL 2 DH 6 FL 1",
+  "ctx32": "ZP 8 SH 1 DL 2 DH 6",
+  "part64": "ZP 8 DL 2 DH 6 NE 64 OV 5",
+  "ctx64": "ZP 8 SH 1 DL 2 DH 6 NE 64 OV 5",
+  "ctx64mix": "ZP 8 SH 1 DL 2 DH 6 NE 64 OV 5 MIX 1"
+ },
+ "rules": {
+  "P5R": "",
+  "told": "TR 1 TD 1",
+  "self": "TR 1 TD 1 CHG 3",
+  "inner": "TR 1 TD 1 CHG 3 WM 3 WD 0 LT .5 PW 0 IS .05",
+  "inner-keep": "TR 1 TD 1 CHG 3 WM 3 WD 0 LT .5 PW 0 IS .05 IPW 1 NR 2"
+ },
+ "use": {
+  "even": [
+   "told",
+   "self"
+  ],
+  "len": [
+   "P5R",
+   "told",
+   "self"
+  ],
+  "flick": [
+   "P5R",
+   "told",
+   "self"
+  ],
+  "ctx32": [
+   "P5R",
+   "told",
+   "self",
+   "inner",
+   "inner-keep"
+  ],
+  "part64": [
+   "P5R",
+   "self",
+   "inner",
+   "inner-keep"
+  ],
+  "ctx64": [
+   "P5R",
+   "self",
+   "inner",
+   "inner-keep"
+  ],
+  "ctx64mix": [
+   "self",
+   "inner",
+   "inner-keep"
+  ]
+ },
+ "seeds": [
+  162000,
+  162048
+ ],
+ "dump": 12
+}
