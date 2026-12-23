@@ -1,0 +1,45 @@
+                    stored1  two_step1  recognized  just_after  ctx_stored  ctx_marked  ctx_rest  cue_marked  cue_rest    links  links_all
+task   rule                                                                                                                               
+ctx32  self             4.1        2.0        71.7        31.1        11.3        16.4      18.0        12.6      13.0  12839.8    29083.4
+       inner            3.6        2.7        69.0        35.1        13.0        18.0      21.2        10.8      11.5  15234.7    36568.8
+       inner-keep       4.1        1.7        72.9        31.3        10.9        14.8      17.8        11.0      13.6  12896.8    29175.7
+       inner-right      4.1        3.0        71.0        34.9        14.2        20.7      22.8        11.7      13.3  14404.4    33875.8
+part64 self             5.8        4.0        73.3        49.8        21.5        13.0      18.0         7.5       9.7  21376.2    41533.4
+       inner            2.1        2.1        58.4        49.8        16.8         9.7      14.3         2.3       3.5  29960.4    56467.6
+       inner-keep       5.8        4.3        73.0        49.5        22.2        13.9      18.5         7.4       9.6  21427.9    41603.2
+       inner-right      7.0        7.5        70.7        54.5        33.9        22.8      27.7         8.3      11.8  23509.6    47404.5
+       rest            10.9       12.6        74.5        59.6        41.1        27.0      33.8        13.7      18.1  13890.8    32317.1
+       want             7.6        7.7        71.7        47.6        33.9        28.1      26.0        15.8      10.7  19929.2    39642.2
+       want-clear       9.4       10.5        72.6        53.1        38.6        29.2      30.5        17.1      13.8  15529.1    34555.5
+       want-told        9.6       10.8        72.2        52.2        39.9        36.1      29.5        20.0      13.4  15848.1    34979.8
+       any              6.6        5.6        69.2        42.5        30.6        21.6      24.7         8.6      10.8  21416.9    41677.8
+       real             8.9        8.4        72.2        46.9        40.0        46.5      26.2        23.1      10.9  19907.8    40987.8
+ctx64  self             3.2        0.8        63.5        24.5        10.1         6.8       8.2         3.9       5.4  24338.5    44817.8
+       inner            0.7        0.1        40.6        22.5         3.3         2.5       2.6         1.1       1.1  38271.2    64987.2
+       inner-keep       3.4        1.2        62.8        24.7        10.6         7.7       8.5         4.2       5.7  24629.6    45167.3
+       inner-right      3.3        1.6        59.2        25.9        13.0         9.1      10.5         4.3       5.4  30232.7    55585.1
+       rest             5.2        3.7        62.3        28.1        21.7        15.5      17.4         7.1       8.6  17385.2    37860.7
+       want             3.5        1.6        58.8        22.4        14.6        12.9      10.9         6.9       4.9  23845.8    45137.5
+       want-clear       4.1        2.9        60.4        24.6        19.0        16.4      14.3         7.6       6.1  18815.0    39545.0
+       want-told        4.7        3.0        60.8        24.1        19.8        20.8      13.7        10.8       6.1  19053.7    39757.7
+       any              3.4        1.3        58.1        19.2        12.6         9.0      10.1         4.1       5.7  24874.2    46270.2
+       real             3.9        2.0        58.6        21.6        17.9        22.0      11.3        10.6       4.7  23953.7    46280.0
+                   replays  replay_ok1  replay_ok2  passed  passed_ok
+task   rule                                                          
+part64 want         3536.2        54.6        46.4     0.0        0.0
+       want-clear   3536.2        44.4        28.5  2608.8       75.2
+       want-told    3536.2        59.1        47.2     0.0        0.0
+       any          3536.2        38.7        32.7     0.0        0.0
+ctx64  want         3536.2        41.3        23.3     0.0        0.0
+       want-clear   3536.2        38.0        15.8  2294.5       58.3
+       want-told    3536.2        54.2        29.9     0.0        0.0
+       any          3536.2        33.0        17.0     0.0        0.0
+1 part64 inner-right-inner recognized +12.31 [+6.58, +18.04] | ctx64 inner-right-inner recognized +18.61 [+11.77, +25.44]
+2 part64 inner-right-self recognized -2.63 [-4.22, -1.05] | ctx64 inner-right-self recognized -4.25 [-6.25, -2.26]
+3 ctx32 inner-right-self ctx_stored +2.98 [+1.45, +4.52] | part64 inner-right-self ctx_stored +12.39 [+9.84, +14.94] | ctx64 inner-right-self ctx_stored +2.97 [+1.29, +4.65]
+4 ctx32 inner-right-inner-keep ctx_stored +3.31 [+1.66, +4.97] | part64 inner-right-inner-keep ctx_stored +11.66 [+9.22, +14.09] | ctx64 inner-right-inner-keep ctx_stored +2.41 [+0.83, +3.99]
+5 part64 +8.95 [+3.38, +14.53] | ctx64 +3.90 [-0.61, +8.41]
+6 part64 want-rest ctx_marked +1.11 [-3.80, +6.03] | ctx64 want-rest ctx_marked -2.60 [-6.33, +1.12]
+7 part64 want-told-rest ctx_marked +9.17 [+4.48, +13.87] | ctx64 want-told-rest ctx_marked +5.39 [+0.85, +9.92] | part64 real-rest ctx_marked +19.58 [+13.89, +25.27] | ctx64 real-rest ctx_marked +6.53 [+1.50, +11.57]
+8 part64 want-clear-want ctx_stored +4.72 [+2.65, +6.78] | ctx64 want-clear-want ctx_stored +4.41 [+2.09, +6.73]
+보조 part64 rest-inner-right ctx_stored +7.23 [+4.55, +9.90] | ctx64 rest-inner-right ctx_stored +8.65 [+6.54, +10.77] | part64 want-inner-right ctx_marked +5.28 [+1.76, +8.80] | ctx64 want-inner-right ctx_marked +3.73 [+0.91, +6.54] | part64 want-any ctx_marked +6.49 [+2.53, +10.44] | ctx64 want-any ctx_marked +3.85 [+0.58, +7.12] | part64 want-rest ctx_rest -7.84 [-10.05, -5.63] | ctx64 want-rest ctx_rest -6.50 [-8.47, -4.53] | part64 want-clear-rest ctx_marked +2.21 [-0.72, +5.13] | ctx64 want-clear-rest ctx_marked +0.96 [-2.60, +4.52] | part64 want-clear-rest ctx_rest -3.29 [-5.00, -1.58] | ctx64 want-clear-rest ctx_rest -3.10 [-4.92, -1.28] | part64 want-told-rest ctx_rest -4.29 [-5.92, -2.67] | ctx64 want-told-rest ctx_rest -3.75 [-5.44, -2.07] | part64 real-rest ctx_rest -7.61 [-9.91, -5.31] | ctx64 real-rest ctx_rest -6.12 [-7.85, -4.39] | part64 any-rest ctx_stored -10.48 [-13.72, -7.25] | ctx64 any-rest ctx_stored -9.10 [-11.11, -7.09] | part64 real-want-told ctx_marked +10.41 [+5.31, +15.51] | ctx64 real-want-told ctx_marked +1.15 [-3.10, +5.40] | ctx32 inner-right-inner ctx_stored +1.21 [-0.47, +2.88] | ctx32 inner-right-self stored1 +0.00 [-0.51, +0.51] | part64 inner-right-self stored1 +1.14 [+0.34, +1.94] | ctx64 inner-right-self stored1 +0.05 [-0.62, +0.71] | part64 inner-right-self links +2133.34 [+1701.02, +2565.67] | ctx64 inner-right-self links +5894.25 [+4817.25, +6971.25]
