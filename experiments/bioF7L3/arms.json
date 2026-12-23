@@ -1,0 +1,22 @@
+{
+ "base": "FZ .2 G0 3 G1 3 G2 3 EI .1 EM 1 VL 1",
+ "tasks": {
+  "rand": "",
+  "part": "ZP 8",
+  "rand-ctx": "SH 1",
+  "part-ctx": "ZP 8 SH 1"
+ },
+ "rules": {
+  "P5R": "",
+  "change": "TR 1",
+  "trace": "TR 2 TD 1",
+  "both": "TR 1 TD 1",
+  "both-link": "TR 1 TD 1 WM 3 WD .1",
+  "both-inner": "TR 1 TD 1 WM 3 WD 0 IU .3 IS .05 LT .5 PW 0"
+ },
+ "seeds": [
+  160000,
+  160064
+ ],
+ "dump": 12
+}
