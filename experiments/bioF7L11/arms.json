@@ -1,0 +1,17 @@
+{
+ "base": "FZ .2 G0 3 G1 3 G2 3 EI .1 EM 1 VL 1 TR 1 TD 1 CHG 3 WM 3 WD 0 LT .5 PW 0 IS .05 KU .1 PD .1 SG 1 KA 4 MA 1024",
+ "tasks": {
+  "16/full": "NP 8 RX 64 JT 1 GENR 4 FRT .15 RU 1 ET .4 ER .1 LEN 16",
+  "16/share": "NP 8 RX 64 JT 1 GENR 4 FRT .15 RU 1 ET .4 ER .1 LEN 16 VR .01",
+  "16/share-same": "NP 8 RX 64 JT 1 GENR 4 FRT .15 RU 1 ET .4 ER .1 LEN 16 VR .01 NOIS 0",
+  "16/fixed": "NP 8 RX 64 JT 1 GENR 4 FRT .15 RU 1 ET .4 ER .1 LEN 16 SNAP 1",
+  "12/full": "NP 8 RX 64 JT 1 GENR 4 FRT .15 RU 1 ET .4 ER .1 LEN 12",
+  "12/share": "NP 8 RX 64 JT 1 GENR 4 FRT .15 RU 1 ET .4 ER .1 LEN 12 VR .01",
+  "12/share-same": "NP 8 RX 64 JT 1 GENR 4 FRT .15 RU 1 ET .4 ER .1 LEN 12 VR .01 NOIS 0",
+  "12/fixed": "NP 8 RX 64 JT 1 GENR 4 FRT .15 RU 1 ET .4 ER .1 LEN 12 SNAP 1"
+ },
+ "seeds": [
+  169000,
+  169031
+ ]
+}
