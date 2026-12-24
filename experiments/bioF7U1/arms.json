@@ -1,0 +1,16 @@
+{
+ "base": "DIR 1 WIDE 1 LO 0 HI 4 KEEP 0 RACE 1 RF .1 FAST 1 KT 8 MD 5 NB 16 PG .001 TL 128",
+ "arms": {
+  "d4/merged": "DEP 4 END 22 RD 32 CAP 16384",
+  "d4/fixed": "DEP 4 END 22 RD 32 CAP 16384 NOIN 1",
+  "d4/random": "DEP 4 END 22 RD 32 CAP 16384 RND 2",
+  "d4/lines": "DEP 4 END 22 OR 1 CAP 4096",
+  "d8/merged": "DEP 8 END 34 RD 32 CAP 4096",
+  "d8/fixed": "DEP 8 END 34 RD 32 CAP 4096 NOIN 1",
+  "d8/random": "DEP 8 END 34 RD 32 CAP 4096 RND 2"
+ },
+ "seeds": [
+  180000,
+  180009
+ ]
+}
