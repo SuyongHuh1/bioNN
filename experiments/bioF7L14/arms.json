@@ -1,0 +1,6 @@
+{"base":"DIR 1 WIDE 1 LO 0 HI 4 KEEP 0 RACE 1 RF .1 FAST 1 KT 8 CAP 16384 TL 128",
+ "arms":{
+  "d4/L13":"DEP 4 END 22 MD 4","d4/one":"DEP 4 END 22 MD 5 NB 1","d4/four":"DEP 4 END 22 MD 5 NB 4","d4/always":"DEP 4 END 22 MD 5 NB 4 LE 0",
+  "d4/local":"DEP 4 END 22 MD 5 NB 16 PG .001","d4/crowd":"DEP 4 END 22 MD 5 NB 16",
+  "d8/L13":"DEP 8 END 34 MD 4","d8/four":"DEP 8 END 34 MD 5 NB 4","d8/local":"DEP 8 END 34 MD 5 NB 16 PG .001"},
+ "seeds":[172000,172009]}
