@@ -1,0 +1,15 @@
+{
+ "base": "FZ .2 G0 3 G1 3 G2 3 EI .1 EM 1 VL 1 TR 1 TD 1 CHG 3 WM 3 WD 0 LT .5 PW 0 IS .05 KU .1 PD .1 SG 1 KA 4 MA 1024 RX 64 JT 1 GENR 1 FRT .15 RU 1 ET .4 ER .1 VR .01 LEN 16 AE 100 AG 3",
+ "tasks": {"8": "NP 8", "same2": "NP 8 SHR 2", "same4": "NP 8 SHR 4", "same7": "NP 8 SHR 7", "24": "NP 24"},
+ "arms": {
+  "L12": "",
+  "long": "LM .95 WR .1",
+  "strong": "GT 1 LM .95 WR 4",
+  "short": "LM 0 WR .1",
+  "wrong": "LM .95 WR .1 LSH 1",
+  "long-noinner": "LM .95 WR .1 IS 0",
+  "long-noprotect": "LM .95 WR .1 KU 0",
+  "long-nohard": "LM .95 WR .1 AE 0 AG 0"
+ },
+ "seeds": [175000, 175015]
+}
