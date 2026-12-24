@@ -1,0 +1,4 @@
+{"base":"DIR 1 WIDE 1 LO 0 HI 4 KEEP 0 RACE 1 RF .1 FAST 1 KT 8 CAP 4096 TL 128 DEP 4 MD 5 NB 16 PG .001",
+ "gaps":{"24":"GP 24 END 46","0":"GP 0 END 22"},
+ "arms":{"24":{"L14":"","flow":"FW 2","still":"PRT 1 CH 2","sham":"PRT 3 CH 2"},"0":{"L14":"","still":"PRT 1 CH 2"}},
+ "seeds":[183000,183019]}
