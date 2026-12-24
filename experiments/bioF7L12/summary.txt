@@ -1,0 +1,78 @@
+8
+  now    all    steps 85.4 full 71.7 ends 70.9 near 92.0 stable 0.86 cells 383.8 links 8828.8 kept 103 links/kept 86
+  now    trace  steps 75.9 full 54.7 ends 54.7 near 94.8 stable 0.86 cells 383.8 links 8828.8
+  entry  all    steps 86.5 full 76.4 ends 76.2 near 91.7 stable 0.87 cells 399.4 links 8196.9 kept 104 links/kept 79
+  entry  trace  steps 83.0 full 72.7 ends 72.7 near 94.4 stable 0.87 cells 399.4 links 8196.9
+  cut    all    steps 76.5 full 58.6 ends 58.0 near 89.0 stable 0.83 cells 361.5 links 8015.1 kept 92 links/kept 87
+  cut    trace  steps 68.3 full 48.8 ends 48.0 near 91.1 stable 0.83 cells 361.5 links 8015.1
+  both   all    steps 84.7 full 69.7 ends 69.7 near 89.5 stable 0.85 cells 379.9 links 7422.7 kept 102 links/kept 73
+  both   trace  steps 76.3 full 56.2 ends 56.2 near 91.5 stable 0.85 cells 379.9 links 7422.7
+24
+  now    all    steps 25.6 full 9.8 ends 9.3 near 82.9 stable 0.72 cells 876.0 links 21531.1 kept 92 links/kept 234
+  now    trace  steps 23.8 full 8.2 ends 7.5 near 82.9 stable 0.72 cells 876.0 links 21531.1
+  entry  all    steps 47.1 full 29.2 ends 28.1 near 89.7 stable 0.84 cells 935.7 links 15818.1 kept 170 links/kept 93
+  entry  trace  steps 45.4 full 27.1 ends 25.4 near 90.6 stable 0.84 cells 935.7 links 15818.1
+  cut    all    steps 42.0 full 22.7 ends 22.0 near 92.7 stable 0.82 cells 873.4 links 17263.7 kept 151 links/kept 114
+  cut    trace  steps 39.5 full 19.8 ends 19.3 near 92.4 stable 0.82 cells 873.4 links 17263.7
+  both   all    steps 52.4 full 34.3 ends 33.2 near 90.0 stable 0.85 cells 922.9 links 15089.5 kept 189 links/kept 80
+  both   trace  steps 48.8 full 28.8 ends 27.2 near 90.5 stable 0.85 cells 922.9 links 15089.5
+32
+  now    all    steps 0.4 full 0.1 ends 0.1 near 29.6 stable 0.15 cells 669.7 links 64012.6 kept 2 links/kept 32330
+  now    trace  steps 0.3 full 0.0 ends 0.0 near 28.7 stable 0.15 cells 669.7 links 64012.6
+  entry  all    steps 20.8 full 7.6 ends 4.6 near 69.2 stable 0.71 cells 969.4 links 20499.7 kept 100 links/kept 205
+  entry  trace  steps 18.6 full 5.2 ends 3.6 near 69.9 stable 0.71 cells 969.4 links 20499.7
+  cut    all    steps 26.2 full 10.1 ends 8.7 near 86.1 stable 0.82 cells 948.5 links 19380.2 kept 126 links/kept 154
+  cut    trace  steps 25.8 full 8.9 ends 7.8 near 86.1 stable 0.82 cells 948.5 links 19380.2
+  both   all    steps 37.8 full 20.7 ends 17.4 near 88.2 stable 0.84 cells 991.8 links 16742.9 kept 181 links/kept 92
+  both   trace  steps 37.8 full 18.8 ends 16.7 near 88.2 stable 0.84 cells 991.8 links 16742.9
+40
+  now    all    steps 0.0 full 0.0 ends 0.0 near 25.6 stable 0.11 cells 612.9 links 70017.1 kept 0 links/kept 933561
+  now    trace  steps 0.0 full 0.0 ends 0.0 near 25.6 stable 0.11 cells 612.9 links 70017.1
+  entry  all    steps 2.4 full 0.6 ends 0.1 near 32.5 stable 0.20 cells 798.1 links 27080.2 kept 14 links/kept 1876
+  entry  trace  steps 2.6 full 0.7 ends 0.2 near 32.7 stable 0.20 cells 798.1 links 27080.2
+  cut    all    steps 19.7 full 6.0 ends 4.1 near 81.3 stable 0.81 cells 989.4 links 21867.8 kept 118 links/kept 185
+  cut    trace  steps 18.4 full 4.7 ends 3.2 near 80.3 stable 0.81 cells 989.4 links 21867.8
+  both   all    steps 28.9 full 11.8 ends 10.0 near 82.9 stable 0.85 cells 1012.4 links 18383.9 kept 173 links/kept 106
+  both   trace  steps 28.5 full 11.4 ends 9.8 near 83.6 stable 0.85 cells 1012.4 links 18383.9
+later24
+  now    all    steps 31.5 full 15.7 ends 14.1 near 84.6 stable 0.76 cells 830.9 links 23232.8 kept 114 links/kept 205
+  now    old    steps 10.3 full 3.3 ends 1.6 near 70.7 stable 0.76 cells 830.9 links 23232.8
+  now    new    steps 49.4 full 27.2 ends 26.4 near 87.7 stable 0.76 cells 830.9 links 23232.8
+  now    trace  steps 30.2 full 15.6 ends 13.7 near 86.0 stable 0.76 cells 830.9 links 23232.8
+  entry  all    steps 39.4 full 24.5 ends 18.8 near 82.3 stable 0.80 cells 865.7 links 22060.1 kept 142 links/kept 155
+  entry  old    steps 28.9 full 14.2 ends 3.6 near 78.8 stable 0.80 cells 865.7 links 22060.1
+  entry  new    steps 49.1 full 33.6 ends 32.3 near 83.8 stable 0.80 cells 865.7 links 22060.1
+  entry  trace  steps 38.9 full 24.0 ends 19.7 near 83.7 stable 0.80 cells 865.7 links 22060.1
+  cut    all    steps 34.6 full 14.7 ends 12.1 near 83.9 stable 0.78 cells 774.7 links 20077.1 kept 124 links/kept 161
+  cut    old    steps 22.6 full 8.6 ends 3.9 near 80.3 stable 0.78 cells 774.7 links 20077.1
+  cut    new    steps 47.4 full 21.5 ends 20.7 near 85.8 stable 0.78 cells 774.7 links 20077.1
+  cut    trace  steps 31.3 full 13.0 ends 10.6 near 84.4 stable 0.78 cells 774.7 links 20077.1
+  both   all    steps 48.9 full 28.0 ends 20.8 near 83.8 stable 0.81 cells 859.1 links 19582.0 kept 176 links/kept 111
+  both   old    steps 43.4 full 24.0 ends 11.8 near 83.3 stable 0.81 cells 859.1 links 19582.0
+  both   new    steps 50.9 full 30.6 ends 29.3 near 83.6 stable 0.81 cells 859.1 links 19582.0
+  both   trace  steps 45.7 full 25.7 ends 17.8 near 85.2 stable 0.81 cells 859.1 links 19582.0
+shared8
+  now    all    steps 82.7 full 69.3 ends 65.8 near 91.0 stable 0.84 cells 378.8 links 8983.2 kept 99 links/kept 91
+  now    trace  steps 77.7 full 61.1 ends 60.4 near 93.8 stable 0.84 cells 378.8 links 8983.2
+  entry  all    steps 87.6 full 77.2 ends 76.4 near 89.5 stable 0.87 cells 397.0 links 8267.9 kept 105 links/kept 79
+  entry  trace  steps 85.7 full 75.4 ends 75.4 near 93.2 stable 0.87 cells 397.0 links 8267.9
+  cut    all    steps 74.3 full 54.7 ends 48.6 near 87.2 stable 0.84 cells 358.7 links 8041.2 kept 89 links/kept 90
+  cut    trace  steps 71.7 full 48.4 ends 43.2 near 89.4 stable 0.84 cells 358.7 links 8041.2
+  both   all    steps 83.7 full 68.4 ends 67.6 near 87.9 stable 0.84 cells 376.9 links 7538.5 kept 100 links/kept 75
+  both   trace  steps 78.2 full 63.1 ends 62.3 near 90.6 stable 0.84 cells 376.9 links 7538.5
+판정 (steps, %p)
+1 24개 both-now: +26.82 [+18.45, +35.20] 지지
+1 32개 both-now: +37.39 [+32.14, +42.64] 지지
+1 40개 both-now: +28.84 [+23.63, +34.05] 지지
+2 8 both-now (>-8): -0.73 [-13.20, +11.75] 미결
+2 shared8 both-now (>-8): +0.99 [-10.73, +12.71] 미결
+3 32개 both-entry: +17.00 [+9.65, +24.35] 지지
+3 32개 both-cut: +11.64 [+5.19, +18.10] 지지
+4 남은 총량 40개 - 24개의 70%: +11.38 [+3.54, +19.21] 지지
+5 먼저 배운 것 both-now: +33.14 [+21.60, +44.67] 지지
+6 나중 것 both-now (>-8): +1.54 [-12.41, +15.49] 미결
+7 8개 now 방금 꺼진 무리 밀기-없음 (<+5): -9.57 [-18.61, -0.53] 지지
+7 8개 both 방금 꺼진 무리 밀기-없음 (<+5): -8.40 [-17.21, +0.41] 지지
+7 24개 now 방금 꺼진 무리 밀기-없음 (<+5): -1.77 [-6.20, +2.66] 지지
+7 24개 both 방금 꺼진 무리 밀기-없음 (<+5): -3.65 [-7.71, +0.41] 지지
+8 32개 묶음의 안정 both-now: +0.69 [+0.61, +0.77] 지지
