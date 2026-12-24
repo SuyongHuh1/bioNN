@@ -1,0 +1,63 @@
+8
+  L12            steps 84.1 near 89.0 one 96.9 stable 0.85 links 7298.3
+  long           steps 83.3 near 89.4 one 96.0 stable 0.85 links 7298.3
+  strong         steps 63.0 near 88.5 one 93.2 stable 0.85 links 7298.3
+  short          steps 83.5 near 90.7 one 95.6 stable 0.85 links 7298.3
+  wrong          steps 82.5 near 88.4 one 96.1 stable 0.85 links 7298.3
+  long-noinner   steps 65.1 near 82.8 one 93.9 stable 0.82 links 6976.8
+  long-noprotect steps 78.9 near 90.0 one 96.3 stable 0.86 links 7352.9
+  long-nohard    steps 82.9 near 93.9 one 94.7 stable 0.86 links 8418.2
+same2
+  L12            steps 68.0 near 82.8 own 46.3 partner 37.7 split 29.5 one 95.1 stable 0.84 links 7216.8
+  long           steps 77.9 near 85.3 own 86.3 partner 7.2 own_cleared 51.8 partner_cleared 34.8 split 30.6 one 95.1 stable 0.84 links 7216.8
+  strong         steps 58.7 near 86.5 own 93.4 partner 0.8 own_cleared 50.8 partner_cleared 32.8 split 27.2 one 92.4 stable 0.84 links 7216.8
+  short          steps 66.4 near 84.1 own 49.8 partner 41.6 own_cleared 48.6 partner_cleared 42.0 split 28.8 one 95.0 stable 0.83 links 7216.8
+  wrong          steps 63.3 near 82.8 own 42.8 partner 44.3 own_cleared 48.2 partner_cleared 41.6 split 26.9 one 94.2 stable 0.84 links 7216.8
+  long-noinner   steps 68.7 near 80.3 own 80.5 partner 11.9 own_cleared 46.7 partner_cleared 37.7 split 23.2 one 94.1 stable 0.82 links 6815.9
+  long-noprotect steps 76.6 near 85.1 own 86.3 partner 8.2 own_cleared 54.5 partner_cleared 30.7 split 29.3 one 95.6 stable 0.84 links 7351.3
+  long-nohard    steps 77.1 near 88.3 own 66.2 partner 24.4 own_cleared 52.3 partner_cleared 36.9 split 28.5 one 94.9 stable 0.84 links 8861.1
+same4
+  L12            steps 72.7 near 81.3 own 43.4 partner 41.0 split 25.3 one 95.2 stable 0.85 links 6618.2
+  long           steps 74.3 near 83.0 own 70.1 partner 13.1 own_cleared 43.0 partner_cleared 38.1 split 23.9 one 94.5 stable 0.86 links 6618.2
+  strong         steps 62.7 near 83.4 own 84.8 partner 3.5 own_cleared 43.9 partner_cleared 36.7 split 27.1 one 93.8 stable 0.85 links 6618.2
+  short          steps 72.6 near 82.3 own 40.0 partner 42.0 own_cleared 40.2 partner_cleared 42.2 split 23.6 one 95.0 stable 0.86 links 6618.2
+  wrong          steps 70.7 near 80.6 own 40.0 partner 43.4 own_cleared 42.4 partner_cleared 44.5 split 23.9 one 95.3 stable 0.85 links 6618.2
+  long-noinner   steps 64.9 near 78.7 own 61.1 partner 18.4 own_cleared 37.7 partner_cleared 32.4 split 20.7 one 94.0 stable 0.82 links 6208.2
+  long-noprotect steps 77.7 near 83.1 own 76.2 partner 13.7 own_cleared 44.5 partner_cleared 40.8 split 23.1 one 95.0 stable 0.85 links 6757.2
+  long-nohard    steps 75.4 near 85.7 own 59.8 partner 23.8 own_cleared 40.2 partner_cleared 38.3 split 28.0 one 94.9 stable 0.85 links 8304.1
+same7
+  L12            steps 81.3 near 76.4 own 40.4 partner 45.9 split 22.1 one 95.4 stable 0.85 links 5962.2
+  long           steps 77.8 near 78.1 own 59.0 partner 25.0 own_cleared 42.8 partner_cleared 38.7 split 22.5 one 95.8 stable 0.85 links 5962.2
+  strong         steps 59.2 near 81.7 own 62.5 partner 20.9 own_cleared 40.6 partner_cleared 38.3 split 22.7 one 93.8 stable 0.85 links 5962.2
+  short          steps 84.0 near 78.0 own 40.8 partner 41.6 own_cleared 40.8 partner_cleared 41.0 split 22.0 one 95.5 stable 0.86 links 5962.2
+  wrong          steps 77.1 near 76.0 own 42.6 partner 41.4 own_cleared 45.3 partner_cleared 43.4 split 22.0 one 95.4 stable 0.86 links 5962.2
+  long-noinner   steps 66.5 near 75.7 own 50.8 partner 26.0 own_cleared 39.6 partner_cleared 35.9 split 18.7 one 94.1 stable 0.83 links 5534.6
+  long-noprotect steps 79.0 near 78.7 own 59.2 partner 26.8 own_cleared 45.5 partner_cleared 41.8 split 21.2 one 95.4 stable 0.85 links 5990.1
+  long-nohard    steps 75.6 near 79.3 own 47.1 partner 36.5 own_cleared 41.6 partner_cleared 43.8 split 19.4 one 93.9 stable 0.86 links 7120.8
+24
+  L12            steps 55.6 near 90.0 one 88.6 stable 0.85 links 15112.1
+  long           steps 50.3 near 89.7 one 87.5 stable 0.84 links 15112.1
+  strong         steps 42.3 near 88.8 one 85.7 stable 0.85 links 15112.1
+  short          steps 54.4 near 90.2 one 88.4 stable 0.85 links 15112.1
+  wrong          steps 51.5 near 89.2 one 88.0 stable 0.85 links 15112.1
+  long-noinner   steps 52.1 near 83.4 one 89.2 stable 0.81 links 17263.3
+  long-noprotect steps 52.3 near 90.2 one 89.1 stable 0.85 links 14920.4
+  long-nohard    steps 27.2 near 85.4 one 73.2 stable 0.78 links 20033.2
+판정 (%p, 시드 짝차 평균 ±4 표준오차)
+1 same2 제 길: long-L12: +40.0 [+27.9, +52.1] 지지
+1 same4 제 길: long-L12: +26.8 [+10.4, +43.1] 지지
+1 same7 제 길: long-L12: +18.5 [+4.9, +32.2] 지지
+2 8 순서: long-L12 (>-8): -0.8 [-7.3, +5.7] 지지
+2 same7 순서: long-L12 (>-8): -3.5 [-14.2, +7.3] 미결
+2 24 순서: long-L12 (>-8): -5.3 [-8.7, -1.9] 미결
+3 same4 제 길: long-short: +30.1 [+14.3, +45.9] 지지
+4 same4 제 길: long-wrong: +30.1 [+13.7, +46.5] 지지
+5 same4 제 길: 남은 활동을 지운 long-L12 (<+10): -0.4 [-11.5, +10.8] 미결
+6 8 순서: strong-long: -20.3 [-33.8, -6.7] 지지
+6 same4 제 길: strong-long: +14.6 [+4.0, +25.3] 지지
+7 same4 제 길: long-noinner-long (>-10): -9.0 [-25.9, +8.0] 미결
+7 24 순서: long-noinner-long (>-8): +1.8 [-5.4, +9.1] 지지
+8 same4 제 길: long-noprotect-long (>-10): +6.0 [-6.4, +18.5] 지지
+8 24 순서: long-noprotect-long (>-8): +2.0 [-4.6, +8.6] 지지
+9 same4 제 길: long-nohard-long (>-10): -10.4 [-27.4, +6.7] 미결
+9 24 순서: long-nohard-long (>-8): -23.1 [-31.6, -14.6] 기각
