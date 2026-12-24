@@ -1,0 +1,3 @@
+{"base":"DIR 1 WIDE 1 LO 0 HI 4 KEEP 0 RACE 1 RF .1 FAST 1 KT 8 TL 128 DEP 4 MD 5 NB 16 PG .001 GP 24 END 46",
+ "arms":{"L14":"CAP 16384","flow":"CAP 16384 FW 2","random":"CAP 16384 FW 2 FM 1","during":"CAP 4096 HE 3e-6"},
+ "seeds":[177000,177011]}
