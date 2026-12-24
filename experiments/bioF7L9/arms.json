@@ -1,0 +1,32 @@
+{
+ "base": "FZ .2 G0 3 G1 3 G2 3 EI .1 EM 1 VL 1 TR 1 TD 1 CHG 3 WM 3 WD 0 LT .5 PW 0 IS .05 KU .1 PD .1 SG 1 KA 4 MA 1024 DL 2 DH 6",
+ "task": "NC 40 NTE 8 NB 8 NLT 32 RX 64 RF2 16 MT 2048 REP 4",
+ "signals": [
+  "answer",
+  "cells",
+  "next-cells",
+  "next-mixed",
+  "next-in-turn",
+  "shuffled",
+  "answer-twice"
+ ],
+ "rates": [
+  0.1,
+  0.3,
+  1,
+  3
+ ],
+ "use": {
+  "answer": 0.3,
+  "cells": 3,
+  "next-cells": 1,
+  "next-mixed": 1,
+  "next-in-turn": 0.3,
+  "shuffled": 0.3,
+  "answer-twice": 0.3
+ },
+ "seeds": [
+  167000,
+  167032
+ ]
+}
