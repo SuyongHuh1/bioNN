@@ -1,0 +1,17 @@
+{
+ "base": "DIR 1 WIDE 1 LO 0 HI 4 KEEP 0 RACE 1 RF .1 FAST 1 KT 8 MD 5 NB 16 TL 128 RD 32 CAP 4096 DEP 4 END 22 DIAG 9 WA 8 WB 4 HO 1",
+ "world": {
+  "xor": "WD 1",
+  "halves": "WD 3"
+ },
+ "arms": {
+  "quiet": "PG .003 QP 4",
+  "flipped": "PG .003 QP 4 QC 2",
+  "random": "PG .003 RND 2",
+  "read": "NOIN 1"
+ },
+ "seeds": [
+  182000,
+  182011
+ ]
+}
