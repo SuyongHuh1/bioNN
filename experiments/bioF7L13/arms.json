@@ -1,0 +1,7 @@
+{"base":"DIR 1 WIDE 1 LO 0 HI 4 KEEP 0 RACE 1 RF .1 FAST 1 KT 8 CAP 16384",
+ "arms":{
+  "d4/flick":"DEP 4 END 22 MD 4 TL 128","d4/any":"DEP 4 END 22 MD 4 TL 128 RND 1","d4/out":"DEP 4 END 22 MD 4 TL 128 WIDE 2",
+  "d4/harden":"DEP 4 END 22 KEEP 1 KA .5 KF .02 RT .2 HL 1 CAP 4096",
+  "d8/flick":"DEP 8 END 34 MD 4 TL 128","d8/any":"DEP 8 END 34 MD 4 TL 128 RND 1","d8/out":"DEP 8 END 34 MD 4 TL 128 WIDE 2",
+  "d8/harden":"DEP 8 END 34 KEEP 1 KA .5 KF .02 RT .2 HL 1 CAP 4096"},
+ "seeds":[171000,171009]}
