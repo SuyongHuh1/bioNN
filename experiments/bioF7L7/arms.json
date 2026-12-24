@@ -1,0 +1,39 @@
+{
+ "base": "FZ .2 G0 3 G1 3 G2 3 EI .1 EM 1 VL 1 TR 1 TD 1 CHG 3 WM 3 WD 0 LT .5 PW 0 IS .05 KU .1",
+ "tasks": {
+  "part64": "ZP 8 DL 2 DH 6 NE 64 OV 5",
+  "ctx64": "ZP 8 SH 1 DL 2 DH 6 NE 64 OV 5"
+ },
+ "rules": {
+  "old": "",
+  "slow": "PD .1 SG 1",
+  "gap": "RE .99",
+  "both": "PD .1 SG 1 RE .99"
+ },
+ "human": "HM 8 R0 16 RV 2 SS 4",
+ "review": {
+  "told": "RK 3",
+  "self": "RK 1"
+ },
+ "gaps": [
+  0,
+  16,
+  32,
+  64,
+  128
+ ],
+ "seeds": [
+  165000,
+  165032
+ ],
+ "store_rules": [
+  "old",
+  "slow",
+  "both"
+ ],
+ "store_seeds": [
+  165000,
+  165024
+ ],
+ "dump": 12
+}
