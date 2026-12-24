@@ -1,0 +1,23 @@
+{
+ "base": "DIR 1 WIDE 1 LO 0 HI 4 KEEP 0 RACE 1 RF .1 FAST 1 KT 8 MD 5 NB 16 TL 128 RD 32 CAP 4096",
+ "depth": {
+  "d4": "DEP 4 END 22",
+  "d8": "DEP 8 END 34"
+ },
+ "arms": {
+  "loud": "PG .001",
+  "quiet": "PG .003 QP 4",
+  "flipped": "PG .003 QP 4 QC 2",
+  "nosignal": "PG .003 QP 4 QC 1",
+  "random": "PG .003 RND 2"
+ },
+ "seeds": [
+  181000,
+  181011
+ ],
+ "probe": "PG .001 DIAG 3 PN 2",
+ "probe_seeds": [
+  181100,
+  181109
+ ]
+}
