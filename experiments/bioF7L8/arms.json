@@ -1,0 +1,33 @@
+{
+ "base": "FZ .2 G0 3 G1 3 G2 3 EI .1 EM 1 VL 1 TR 1 TD 1 CHG 3 WM 3 WD 0 LT .5 PW 0 IS .05 KU .1 PD .1 SG 1",
+ "tasks": {
+  "part64": "ZP 8 DL 2 DH 6 NE 64 OV 5",
+  "ctx64": "ZP 8 SH 1 DL 2 DH 6 NE 64 OV 5"
+ },
+ "human": "HM 8 R0 16 RV 2 SS 4 GAP 0 RK 3",
+ "rules": {
+  "base": "",
+  "yield": "BX .06",
+  "guard": "PI .1",
+  "few6": "KA 6",
+  "few4": "KA 4",
+  "few4-mild": "KA 4 ML 1",
+  "cells1024": "MA 1024"
+ },
+ "delay_rules": [
+  "base",
+  "yield",
+  "guard",
+  "few4",
+  "cells1024"
+ ],
+ "seeds": [
+  166000,
+  166032
+ ],
+ "store_seeds": [
+  166000,
+  166020
+ ],
+ "dump": 12
+}
