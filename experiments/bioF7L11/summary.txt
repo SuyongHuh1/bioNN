@@ -1,0 +1,64 @@
+길이 16
+  full       pass       0 steps 87.9 full 76.4 ends 73.5 near 92.8 extra 22.0 exact 76.0
+  full       stop-alone 0 steps 87.5 full 76.1 ends 54.3 near 92.9
+  full       pass       1 steps 61.6 full 32.8 ends 30.9 near 86.9 extra 31.8 exact 64.7
+  full       pass       2 steps 43.4 full 11.1 ends 10.4 near 81.2 extra 34.5 exact 59.2
+  full       pass       3 steps 28.9 full 3.6 ends 3.6 near 68.8 extra 29.9 exact 56.6
+  share      pass       0 steps 84.9 full 70.3 ends 68.2 near 92.8 extra 0.0 exact 94.1
+  share      stop-alone 0 steps 84.0 full 69.7 ends 50.5 near 93.0
+  share      pass       1 steps 73.8 full 51.8 ends 47.5 near 88.6 extra 0.0 exact 91.5
+  share      pass       2 steps 65.2 full 39.1 ends 33.4 near 84.3 extra 0.0 exact 90.4
+  share      pass       3 steps 58.5 full 30.2 ends 25.7 near 80.6 extra 0.0 exact 89.9
+  share-same pass       0 steps 84.9 full 70.3 ends 68.2 near 92.8 extra 0.0 exact 94.1
+  share-same stop-alone 0 steps 84.0 full 69.7 ends 50.5 near 93.0
+  share-same pass       1 steps 35.7 full 9.7 ends 6.2 near 73.8 extra 0.3 exact 76.9
+  share-same pass       2 steps 22.0 full 2.0 ends 1.1 near 60.5 extra 0.2 exact 71.2
+  share-same pass       3 steps 14.4 full 0.5 ends 0.4 near 53.3 extra 0.0 exact 67.8
+  fixed      pass       0 steps 87.9 full 76.4 ends 73.5 near 92.8 extra 22.0 exact 76.0
+  fixed      stop-alone 0 steps 87.5 full 76.1 ends 54.3 near 92.9
+  fixed      pass       1 steps 79.1 full 61.0 ends 56.5 near 88.7 extra 18.9 exact 79.2
+  fixed      pass       2 steps 73.4 full 51.3 ends 46.1 near 84.4 extra 16.6 exact 81.7
+  fixed      pass       3 steps 66.9 full 42.1 ends 36.5 near 80.7 extra 12.7 exact 85.6
+1 덤이 붙은 장면 full-share: +22.01 [+19.28, +24.73] 지지
+2 혼자 떠올린 순서 share-full (>-5): -2.98 [-6.22, +0.25] 미결
+3 1번 넘긴 순서 share-full: +12.22 [+4.55, +19.88] 지지
+4 3번 넘긴 순서 share-full: +29.66 [+18.38, +40.94] 지지
+5 3번 넘긴 시간 share-full (>-5): +11.80 [-2.33, +25.93] 지지
+6 스스로 멈춤 견줌-홀로: +17.67 [+9.69, +25.65] 지지
+6 다 맞고도 못 멈춘 몫 (<10): +2.15 [-0.73, +5.03] 지지
+7 1번 넘긴 순서 바꿔가며-똑같이: +38.11 [+28.88, +47.33] 지지
+8 순서 1번 넘김-원래: -11.07 [-16.40, -5.74] 지지
+보조 3번 넘긴 순서 share-fixed: -8.35 [-17.04, +0.34] 
+보조 순서 3번-1번: -15.31 [-21.10, -9.51] 
+길이 12
+  full       pass       0 steps 91.1 full 80.6 ends 78.9 near 92.6 extra 21.4 exact 76.7
+  full       stop-alone 0 steps 91.5 full 80.4 ends 65.4 near 92.7
+  full       pass       1 steps 68.9 full 43.2 ends 39.8 near 87.0 extra 30.0 exact 66.8
+  full       pass       2 steps 44.4 full 17.9 ends 16.3 near 77.8 extra 30.3 exact 63.2
+  full       pass       3 steps 23.5 full 4.9 ends 4.6 near 59.5 extra 19.9 exact 60.7
+  share      pass       0 steps 89.3 full 77.1 ends 75.2 near 92.9 extra 0.0 exact 94.4
+  share      stop-alone 0 steps 89.8 full 76.8 ends 63.0 near 92.9
+  share      pass       1 steps 78.3 full 56.6 ends 52.7 near 87.7 extra 0.0 exact 92.0
+  share      pass       2 steps 70.5 full 45.5 ends 41.0 near 84.4 extra 0.0 exact 90.7
+  share      pass       3 steps 63.3 full 34.3 ends 30.3 near 80.9 extra 0.0 exact 90.0
+  share-same pass       0 steps 89.3 full 77.1 ends 75.2 near 92.9 extra 0.0 exact 94.4
+  share-same stop-alone 0 steps 89.8 full 76.8 ends 63.0 near 92.9
+  share-same pass       1 steps 47.3 full 18.0 ends 9.5 near 76.3 extra 0.3 exact 77.5
+  share-same pass       2 steps 30.9 full 4.3 ends 2.1 near 62.6 extra 0.3 exact 70.7
+  share-same pass       3 steps 20.7 full 0.9 ends 0.1 near 53.3 extra 0.2 exact 67.0
+  fixed      pass       0 steps 91.1 full 80.6 ends 78.9 near 92.6 extra 21.4 exact 76.7
+  fixed      stop-alone 0 steps 91.5 full 80.4 ends 65.4 near 92.7
+  fixed      pass       1 steps 84.9 full 67.6 ends 62.5 near 88.0 extra 17.3 exact 80.9
+  fixed      pass       2 steps 78.3 full 57.2 ends 49.9 near 83.8 extra 15.7 exact 82.4
+  fixed      pass       3 steps 75.4 full 53.1 ends 46.0 near 80.9 extra 14.6 exact 83.7
+1 덤이 붙은 장면 full-share: +21.44 [+18.53, +24.36] 지지
+2 혼자 떠올린 순서 share-full (>-5): -1.74 [-4.55, +1.07] 지지
+3 1번 넘긴 순서 share-full: +9.45 [+1.35, +17.55] 지지
+4 3번 넘긴 순서 share-full: +39.88 [+26.67, +53.10] 지지
+5 3번 넘긴 시간 share-full (>-5): +21.46 [+5.30, +37.62] 지지
+6 스스로 멈춤 견줌-홀로: +12.21 [+4.76, +19.67] 지지
+6 다 맞고도 못 멈춘 몫 (<10): +1.85 [-0.87, +4.58] 지지
+7 1번 넘긴 순서 바꿔가며-똑같이: +31.08 [+23.13, +39.03] 지지
+8 순서 1번 넘김-원래: -10.98 [-16.29, -5.67] 지지
+보조 3번 넘긴 순서 share-fixed: -12.06 [-21.39, -2.73] 
+보조 순서 3번-1번: -15.00 [-21.25, -8.74] 
