@@ -33,3 +33,5 @@
 |P1, P3|새 세포가 자극 하나, 셋을 고를 확률. hidden에서만 P3 .4(세 자극을 함께 보아야 해서)|
 
 **cases.csv.** part는 all, block1~4(차례로), real·none·own·wrong(중간 자리), proc. a는 겪은 조합(proc은 다음 한 장면), b는 처음 보는 조합(proc은 혼자 끝까지). 같은 줄의 나머지는 알아보는 세포와 연결, 만남 세포와 연결, 믿을 만한 만남 세포의 수다.
+
+**u6/.** U6의 두 세계를 더한 보조 비교. `cd u6`, `g++ -std=c++17 -O3 -march=native -w run.cpp -o run`, `python3 measure.py ./run`, `python3 analysis.py`. 등록한 run.cpp는 바꾸지 않았다.
