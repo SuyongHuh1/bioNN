@@ -1,0 +1,2 @@
+{"arms":{"r2":"","slow_loss":"DP .35 GL .2","loss_.25":"DP .25 GL .2","loss_.5":"DP .5 GL .2"},
+"worlds":{"time":"1","chain":"2","xor":"3","both":"4","halves":"5","mem":"6","seq":"6 SEQ 1"},"few":["chain","halves"]}
