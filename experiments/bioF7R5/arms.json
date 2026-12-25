@@ -1,0 +1,2 @@
+{"arms":{"new":"","sensitive":"HM 3 LO -5 HR .02 TGT .0005","floor":"FL 1 W0 .02 KS 30 WS .8","both":"FL 1 W0 .02 KS 30 WS .8 HM 3 LO -5 HR .02 TGT .0005","pair3":"ORA 3"},
+"all":"PRE 1 DP .8 GL .2 NE 1000","worlds":{"mem":"6","seq":"6 SEQ 1","chain":"2"},"chain_arms":["new","both"]}
