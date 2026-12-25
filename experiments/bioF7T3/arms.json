@@ -1,0 +1,4 @@
+{"seeds": [199000, 199007],
+ "circuits": {"give": "KO 1 WIN 8 GB .3 AD .5", "no_far": "KO 1 WIN 8 GB .000001 AD .5", "no_fade": "KO 1 WIN 8 GB .3", "no_wait": "WIN 8 GB .3 AD .5"},
+ "worlds": {"mem": "WD 5", "xor": "WD 44", "both": "WD 45", "seq": "WD 5 SEQ 2", "proc8": "WD 8", "proc24": "WD 8 PRC 24 LEN 16", "order4": "WD 9 XW 5 XM 4", "order8": "WD 9 XW 5 XM 8", "recent6": "WD 9 XW 6 XM 6", "vary6": "WD 9 XW 7 XM 6", "wait26": "WD 9 XW 1 XG 26"},
+ "ablation_worlds": ["mem", "order4", "wait26", "proc8"]}
