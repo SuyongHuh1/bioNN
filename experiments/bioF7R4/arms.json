@@ -1,0 +1,2 @@
+{"arms":{"old":"DP .35","old_sparse":"DP .35 KS 30 WS .8 W0 .02","old_pair":"DP .35 ORA 12","new":"PRE 1 DP .8","new_sparse":"PRE 1 DP .8 KS 30 WS .8 W0 .02","new_pair":"PRE 1 DP .8 ORA 12"},
+"all":"NE 1000 GL .2","worlds":{"xor":"3","halves":"5","mem":"6","seq":"6 SEQ 1","time":"1","chain":"2"},"few":["time","chain"],"few_arms":["old","new"]}
