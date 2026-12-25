@@ -1,0 +1,89 @@
+{
+ "arms": {
+  "split": "DUO 1",
+  "memo": "EXT 0",
+  "wide": "DUO 1 W 100"
+ },
+ "worlds": {
+  "xor": [
+   "XW 1 CAP 256",
+   [
+    "split",
+    "memo"
+   ]
+  ],
+  "both": [
+   "XW 2 CAP 256",
+   [
+    "split"
+   ]
+  ],
+  "two": [
+   "XW 3 CAP 256",
+   [
+    "split"
+   ]
+  ],
+  "three": [
+   "XW 4 CAP 256",
+   [
+    "split"
+   ]
+  ],
+  "order4": [
+   "XW 5 XM 4 CAP 1024",
+   [
+    "split",
+    "memo"
+   ]
+  ],
+  "order8": [
+   "XW 5 XM 8 CAP 1024",
+   [
+    "split"
+   ]
+  ],
+  "order12": [
+   "XW 5 XM 12 CAP 4096",
+   [
+    "split"
+   ]
+  ],
+  "recent6": [
+   "XW 6 XM 6 CAP 1024",
+   [
+    "split"
+   ]
+  ],
+  "vary6": [
+   "XW 7 XM 6 CAP 1024",
+   [
+    "split"
+   ]
+  ],
+  "wait26": [
+   "XW 1 XG 26 CAP 1024",
+   [
+    "split"
+   ]
+  ],
+  "wait40": [
+   "XW 1 XG 40 CAP 1024",
+   [
+    "split",
+    "wide"
+   ]
+  ],
+  "slow8": [
+   "XW 5 XM 8 XD 6 CAP 1024",
+   [
+    "split",
+    "wide"
+   ]
+  ]
+ },
+ "seeds": [
+  192000,
+  192011
+ ]
+}
