@@ -1,0 +1,3 @@
+{"slow":"TH 1 GL .1 TS 100","r1":"","layer":"HM 2 HR 3 TGT .0035","slow_only":"TH 1 GL .1 TS 100 INH 0","mixed_test":"TH 1 GL .1 TS 100 SCR 2",
+"slow_x.7":"TH 1 GL .07 TS 100","slow_x1.4":"TH 1 GL .14 TS 100","layer_x.7":"HM 2 HR 3 TGT .00245","layer_x1.4":"HM 2 HR 3 TGT .0049",
+"GL_half":"TH 1 GL .05 TS 100","GL_double":"TH 1 GL .2 TS 100","TS_half":"TH 1 GL .1 TS 50","TS_double":"TH 1 GL .1 TS 200","TH_half":"TH .5 GL .1 TS 100","TH_double":"TH 2 GL .1 TS 100","W0_half":"TH 1 GL .1 TS 100 W0 .05","W0_double":"TH 1 GL .1 TS 100 W0 .2"}
