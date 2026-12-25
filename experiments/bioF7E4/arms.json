@@ -1,0 +1,4 @@
+{"seeds": [199000, 199007],
+ "circuits": {"N1": "", "N2": "W0 .5", "time": "W0 .5 KO 1 GATE 1 WIN 8", "no_wait": "W0 .5 GATE 1 WIN 8", "no_gate": "W0 .5 KO 1 WIN 8", "narrow": "W0 .5 KO 1 GATE 1", "blind": "W0 .5 KO 1 GATE 1 WIN 8 BLIND 1"},
+ "worlds": {"mem": "WD 5", "xor": "WD 44", "both": "WD 45", "seq": "WD 5 SEQ 2", "proc8": "WD 8", "proc24": "WD 8 PRC 24 LEN 16", "order4": "WD 9 XW 5 XM 4", "order8": "WD 9 XW 5 XM 8", "recent6": "WD 9 XW 6 XM 6", "vary6": "WD 9 XW 7 XM 6", "wait26": "WD 9 XW 1 XG 26"},
+ "ablation_worlds": ["mem", "seq", "order4", "wait26"]}

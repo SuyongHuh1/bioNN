@@ -1,0 +1,14 @@
+개발 시드 95000, 95001 (겪은 조합 / 처음 보는 조합 %. proc은 다음 한 장면 / 혼자 끝까지)
+                                            | mem 79/0  xor 99/31  order4 57/44  wait26 53/27
+KO 1                                        | mem 96/0  xor 100/31  order4 65/43  wait26 53/28
+GATE 1                                      | mem 99/0  xor 100/39  order4 70/45  wait26 53/41
+KO 1 GATE 1                                 | mem 99/0  xor 100/55  order4 76/41  wait26 53/44
+KO 1 GATE 1 WIN 8                           | mem 100/0  xor 100/33  order4 81/41  wait26 84/34
+                                            | both 98/20  seqblock1 52/0  seqblock4 40/0  proc8 96/75  order8 50/44  recent6 48/45  vary6 41/41
+KO 1 GATE 1 WIN 8                           | both 100/11  seqblock1 99/0  seqblock4 100/0  proc8 100/100  order8 52/45  recent6 55/46  vary6 68/45
+KO 2 GATE 1 WIN 8                           | mem 99/0  order4 86/43  wait26 84/39
+KO .5 GATE 1 WIN 8                          | mem 100/0  order4 78/43  wait26 82/33
+GATE 1 WIN 8                                | mem 98/0  order4 78/44  wait26 75/28
+KO 1 WIN 8                                  | mem 100/0  order4 68/45  wait26 83/44
+KO 1 GATE 1 WIN 8 BLIND 1                   | mem 99/0  order4 86/37  wait26 83/39
+긴 과정 24개(16장면), 시드 95000: 다음 한 장면이 N2 71, 두 연결을 더한 회로 52, N1 54%. 때를 가리면 쉬는 틈이 없는 과정에서는 이웃 하나둘만 말한다.
