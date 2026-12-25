@@ -1,0 +1,21 @@
+{
+ "base": "DIR 1 WIDE 1 LO 0 HI 4 KEEP 0 RACE 1 RF .1 FAST 1 KT 8 MD 5 NB 16 TL 128 RD 32 CAP 4096 DEP 3 END 22 DIAG 9 WA 8 WB 4 HO 1",
+ "arms": {
+  "halves": {
+   "apart": "WD 3 SP 1 PG .003 QP 4",
+   "lines": "WD 3 SP 2 PG .003 QP 4",
+   "together": "WD 3 SP 3 PG .003 QP 4",
+   "apart_read": "WD 3 SP 1 NOIN 1",
+   "apart_meet": "WD 3 SP 1 RG 1 PG .003 QP 4"
+  },
+  "xor": {
+   "apart": "WD 1 SP 1 PG .003 QP 4",
+   "lines": "WD 1 SP 2 PG .003 QP 4",
+   "together": "WD 1 SP 3 PG .003 QP 4"
+  }
+ },
+ "seeds": [
+  185000,
+  185011
+ ]
+}
