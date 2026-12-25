@@ -1,0 +1,12 @@
+{
+ "arms": {
+  "n3": "LAT 8",
+  "compete": "LAT 8 MUL 1 WAV 1",
+  "wide": "LAT 8 LN 1 WIN 6 W0 .3 HF .5 LTH .01",
+  "wide_none": "WIN 6 W0 .3",
+  "wide_shuffled": "LAT 8 LN 1 WIN 6 W0 .3 HF .5 LTH .01 SHF 3"
+ },
+ "worlds": {"xor": "WD 44", "both": "WD 45", "mem": "WD 5", "seq": "WD 5 SEQ 2", "proc8": "WD 8"},
+ "all_worlds": ["n3", "wide"],
+ "seeds": [197000, 197011]
+}

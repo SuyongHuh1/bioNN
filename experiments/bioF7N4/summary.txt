@@ -1,0 +1,62 @@
+256회, 통째로 맞힌 %. 시드 평균 ±4.5 표준오차. a 겪은 것(proc8은 다음 한 장면), b 처음 보는 조합(proc8은 혼자 끝까지)
+xor   a n3             79.9 [59.8, 100.1]
+xor   a compete        43.3 [31.5, 55.1]
+xor   a wide           77.3 [57.7, 97.0]
+xor   a wide_none      80.8 [69.8, 91.9]
+xor   a wide_shuffled  60.9 [51.5, 70.4]
+xor   b n3             65.9 [44.1, 87.7]
+xor   b compete        35.2 [20.3, 50.1]
+xor   b wide           75.5 [59.0, 92.0]
+xor   b wide_none      33.1 [20.7, 45.5]
+xor   b wide_shuffled  30.2 [19.8, 40.6]
+both  a n3             96.6 [93.2, 100.0]
+both  a compete        46.6 [30.5, 62.8]
+both  a wide           77.8 [65.6, 89.9]
+both  a wide_none      96.4 [92.5, 100.2]
+both  a wide_shuffled  73.7 [63.7, 83.7]
+both  b n3             85.4 [71.8, 99.1]
+both  b compete        35.4 [19.2, 51.6]
+both  b wide           66.7 [47.1, 86.3]
+both  b wide_none      12.2 [3.0, 21.5]
+both  b wide_shuffled   8.3 [1.6, 15.1]
+mem   a n3             71.3 [65.3, 77.2]
+mem   a wide           71.7 [63.0, 80.4]
+seq1  a n3             51.3 [26.5, 76.1]
+seq1  a wide           53.4 [27.1, 79.7]
+seq4  a n3             50.9 [39.5, 62.3]
+seq4  a wide           51.2 [42.7, 59.6]
+proc8 a n3             94.8 [92.0, 97.6]
+proc8 a wide           90.7 [87.1, 94.3]
+proc8 b n3             74.5 [60.8, 88.2]
+proc8 b wide           61.2 [46.5, 76.0]
+시드 짝차
+xor   a compete - n3            -36.6 [-66.3, -7.0]
+xor   b compete - n3            -30.7 [-60.8, -0.7]
+both  a compete - n3            -50.0 [-66.6, -33.4]
+both  b compete - n3            -50.0 [-71.4, -28.6]
+xor   a wide - n3             -2.6 [-16.2, 11.0]
+xor   b wide - n3              9.6 [-9.2, 28.5]
+both  a wide - n3            -18.8 [-32.9, -4.8]
+both  b wide - n3            -18.8 [-44.0, 6.5]
+mem   a wide - n3              0.5 [-9.7, 10.6]
+seq1  a wide - n3              2.1 [-15.3, 19.5]
+seq4  a wide - n3              0.3 [-14.7, 15.2]
+proc8 a wide - n3             -4.1 [-6.6, -1.6]
+proc8 b wide - n3            -13.3 [-26.6, -0.0]
+xor   a wide - wide_none      -3.5 [-14.9, 8.0]
+xor   b wide - wide_none      42.4 [18.1, 66.8]
+both  a wide - wide_none     -18.6 [-33.4, -3.8]
+both  b wide - wide_none      54.4 [33.0, 75.9]
+xor   a wide - wide_shuffled  16.4 [3.8, 29.1]
+xor   b wide - wide_shuffled  45.3 [24.8, 65.8]
+both  a wide - wide_shuffled   4.1 [-14.5, 22.7]
+both  b wide - wide_shuffled  58.3 [37.3, 79.4]
+첫 자극끼리 이어진 세기: 같은 무리, 다른 무리, 같은 무리 쪽이 더 센 회로
+n3            xor  0.0868 0.0160 48/48
+n3            both 0.0335 0.0016 48/48
+compete       xor  0.1109 0.0610 48/48
+compete       both 0.0791 0.0301 48/48
+wide          xor  0.0483 0.0076 48/48
+wide          both 0.0334 0.0007 48/48
+wide_shuffled xor  0.0483 0.0076 48/48
+wide_shuffled both 0.0334 0.0007 48/48
