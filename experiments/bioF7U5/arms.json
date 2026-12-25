@@ -1,0 +1,20 @@
+{
+ "base": "DIR 1 WIDE 1 LO 0 HI 4 KEEP 0 RACE 1 RF .1 FAST 1 KT 8 MD 5 NB 16 TL 128 RD 32 CAP 4096 DEP 3 END 22 DIAG 9 SP 4 DN .2 DE .05",
+ "world": {
+  "two": "WD 3 WA 8 WB 4 HO 1 NS 2",
+  "three": "WD 5 WA 16 WB 4 HO 0 NS 3"
+ },
+ "arms": {
+  "given": "DR 0 PG .003 QP 4",
+  "self": "DR 1 PG .003 QP 4",
+  "lottery": "DR 2 PG .003 QP 4",
+  "open": "DR 3 PG .003 QP 4",
+  "self_read": "DR 1 NOIN 1",
+  "self_random": "DR 1 PG .003 RND 2",
+  "self_vary": "DR 1 DV 1 PG .003 QP 4"
+ },
+ "seeds": [
+  186000,
+  186011
+ ]
+}
