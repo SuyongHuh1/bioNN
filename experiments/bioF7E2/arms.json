@@ -1,0 +1,18 @@
+{
+ "circuits": {
+  "N1": ["n1", ""], "N2": ["e2", "W0 .5"], "N3": ["e2", "LAT 8"], "N1x": ["e1", "DUO 1"],
+  "argmax_off": ["e2", "W0 .5 ARG 0"], "fine_race": ["e2", "W0 .5 ARG 0 DTK .001"], "one_race": ["e2", "W0 .5 ONE 1"], "real_inh": ["e2", "W0 .5 INHG 10"],
+  "linear_time": ["e2", "W0 .5 LIN 1"], "tap_group": ["e2", "W0 .5 TAPR 1"], "tap_cell": ["e2", "W0 .5 TAPR 2"], "tap_any": ["e2", "W0 .5 TAPR 3"],
+  "bare": ["e2", "W0 .5 ARG 0 DTK .001 ONE 1 INHG 10 PICK 0"], "cut": ["e2", "W0 .5 CUT .6"],
+  "N3_hf3": ["e2", "LAT 8 HF .3"], "N3_hf5": ["e2", "LAT 8 HF .5"], "N3_gain1": ["e2", "LAT 1 HF .4"]
+ },
+ "worlds": {"mem": "WD 5", "xor": "WD 44", "both": "WD 45", "seq": "WD 5 SEQ 2", "proc8": "WD 8",
+  "e_xor": "WD 9 XW 1", "e_both": "WD 9 XW 2", "e_two": "WD 9 XW 3", "e_three": "WD 9 XW 4", "e_order4": "WD 9 XW 5 XM 4", "e_order8": "WD 9 XW 5 XM 8", "e_recent6": "WD 9 XW 6 XM 6", "e_vary6": "WD 9 XW 7 XM 6", "e_wait26": "WD 9 XW 1 XG 26", "e_wait40": "WD 9 XW 1 XG 40"},
+ "sets": [
+  {"seeds": [195000, 195007], "circuits": ["N1", "N2", "N3"], "worlds": ["mem", "xor", "both", "seq", "proc8"]},
+  {"seeds": [195000, 195007], "circuits": ["bare", "fine_race", "argmax_off", "one_race", "real_inh", "linear_time", "tap_group", "tap_cell", "tap_any", "cut"], "worlds": ["mem", "xor", "seq"]},
+  {"seeds": [195000, 195007], "circuits": ["bare"], "worlds": ["both", "proc8"]},
+  {"seeds": [195000, 195007], "circuits": ["N3_hf3", "N3_hf5", "N3_gain1"], "worlds": ["xor", "both"]},
+  {"seeds": [192000, 192007], "circuits": ["N1x", "N2", "N3"], "worlds": ["e_xor", "e_both", "e_two", "e_three", "e_wait26", "e_wait40", "e_order4", "e_recent6", "e_vary6", "e_order8"]}
+ ]
+}
