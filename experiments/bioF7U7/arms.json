@@ -1,0 +1,23 @@
+{
+ "base": "DIR 1 WIDE 1 LO 0 HI 4 KEEP 0 RACE 1 RF .1 FAST 1 KT 8 MD 5 NB 16 TL 128 RD 32 CAP 4096 DEP 3 DIAG 0 SP 4 DN .2 DE .05 WA 8 WB 4 HO 1 NZ .5 GE .2 TB .05 TE .1 HB .1 NOIN 1 NT 1000",
+ "arms": {
+  "xor": {
+   "keep4": "WD 1 NS 4 END 20 SN 4 KP 1 TG 4",
+   "keep6": "WD 1 NS 6 END 26 SN 4 KP 1 TG 4",
+   "keep8": "WD 1 NS 8 END 32 SN 4 KP 1 TG 4",
+   "keep12": "WD 1 NS 12 END 44 SN 4 KP 1 TG 4",
+   "drop6": "WD 1 NS 6 END 26 SN 4 KP 0 TG 4",
+   "drop8": "WD 1 NS 8 END 32 SN 4 KP 0 TG 4",
+   "drop12": "WD 1 NS 12 END 44 SN 4 KP 0 TG 4",
+   "split6": "WD 1 NS 6 END 26 SN 6 KP 1 TG 4 DEP 2"
+  },
+  "recent": {
+   "keep8": "WD 7 NS 8 END 32 SN 4 KP 1 TG 4",
+   "drop8": "WD 7 NS 8 END 32 SN 4 KP 0 TG 4"
+  }
+ },
+ "seeds": [
+  188000,
+  188015
+ ]
+}
