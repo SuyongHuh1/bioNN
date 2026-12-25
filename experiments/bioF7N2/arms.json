@@ -1,0 +1,17 @@
+{
+ "arms": {
+  "base": "",
+  "noinh": "INH 0",
+  "narrow": "NS 32",
+  "hearall": "WIN 16 W0 .12",
+  "nofb": "BETA 0",
+  "oldsame": "REC 0",
+  "ten": "TB 10 WIN 3 NM 1024",
+  "pred5": "GAM 1 RT 5",
+  "pred4": "GAM 1 RT 4",
+  "nopick": "PICK 0"
+ },
+ "worlds": {"mem": "WD 5", "xor": "WD 44", "both": "WD 45", "seq": "WD 5 SEQ 2", "proc8": "WD 8"},
+ "skip_proc8": ["noinh", "narrow", "hearall", "nofb", "nopick"],
+ "seeds": [195000, 195007]
+}

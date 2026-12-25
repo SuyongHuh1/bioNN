@@ -1,0 +1,6 @@
+{
+ "arms": {"none": "", "side": "LAT 8", "shuffled": "LAT 8 SHF 3"},
+ "worlds": {"mem": "WD 5", "xor": "WD 44", "both": "WD 45", "seq": "WD 5 SEQ 2", "proc8": "WD 8"},
+ "skip_proc8": ["shuffled"],
+ "seeds": [196000, 196007]
+}
