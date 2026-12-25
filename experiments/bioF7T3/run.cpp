@@ -3,7 +3,7 @@
 #include <array>
 #include "../bioF7E1/exam.h"
 map<string,double> P{{"WD",1},{"CAP",256},{"SEQ",0},{"GL",0},{"SIL",12},{"JIT",0},{"FLIP",0},{"JUNK",0},{"PRC",8},{"LEN",8},{"NH",4},{"ID",64},{"W",50},
- {"NM",1664},{"NS",128},{"TB",16},{"WIN",4},{"W0",.35},{"ETA",.1},{"BETA",.1},{"INH",1},{"REC",1},{"GAM",0},{"RT",5},{"PICK",1},{"LAT",0},{"HF",.4},{"SHF",0},{"XW",1},{"XM",2},{"XD",3},{"XG",0},{"ARG",1},{"ONE",0},{"INHG",0},{"LIN",0},{"TAPR",0},{"CUT",0},{"DTK",.01},{"FIXD",0},{"ORA",0},{"VOTE",0},{"DIAG",0},{"ONLY",0},{"CLR",0},{"KO",0},{"GATE",0},{"BLIND",0},{"GB",0},{"AD",0},{"CW",0},{"TT",60}};
+ {"NM",1664},{"NS",128},{"TB",16},{"WIN",4},{"W0",.35},{"ETA",.1},{"BETA",.1},{"INH",1},{"REC",1},{"GAM",0},{"RT",5},{"PICK",1},{"LAT",0},{"HF",.4},{"SHF",0},{"XW",1},{"XM",2},{"XD",3},{"XG",0},{"ARG",1},{"ONE",0},{"INHG",0},{"LIN",0},{"TAPR",0},{"CUT",0},{"DTK",.01},{"FIXD",0},{"ORA",0},{"VOTE",0},{"DIAG",0},{"ONLY",0},{"CLR",0},{"KO",0},{"GATE",0},{"BLIND",0},{"GB",0},{"AD",0},{"CW",0},{"TT",60},{"FULL",0}};
 typedef array<int,8> Pat;
 struct Same{int on=0,m=0,c=0,j[32];float w[32],ww=0,A0=1,life=0,use=0;};                       // 알아보는 세포: 자극 하나
 int main(int argc,char**a){
@@ -11,7 +11,7 @@ int main(int argc,char**a){
  const int WD=P["WD"],CAP=P["CAP"],SEQ=P["SEQ"],GL=P["GL"],SIL=P["SIL"],PRC=P["PRC"],LEN=P["LEN"],NH=P["NH"],ID=P["ID"],NM=P["NM"],NS=P["NS"],TB=P["TB"],WIN=P["WIN"],INH=P["INH"],REC=P["REC"],PICK=P["PICK"];
  const float JIT=P["JIT"],FLIP=P["FLIP"],JUNK=P["JUNK"],W=P["W"],W0=P["W0"],ETA=P["ETA"],BETA=P["BETA"],GAM=P["GAM"],RT=P["RT"],LAT=P["LAT"],HF=P["HF"];const int SHF=P["SHF"];
  // 모든 실험에서 그대로 둔 값
- const int ARG=P["ARG"],ONE=P["ONE"],LIN=P["LIN"],TAPR=P["TAPR"];const float INHG=P["INHG"],CUT=P["CUT"],DTK=P["DTK"];const int FIXD=P["FIXD"],ORA=P["ORA"],VOTE=P["VOTE"],DIAG=P["DIAG"],ONLY=P["ONLY"],CLR=P["CLR"],GATE=P["GATE"],BLIND=P["BLIND"];const float KO=P["KO"],GB=P["GB"],AD=P["AD"];const int CW=P["CW"],TT=P["TT"];
+ const int ARG=P["ARG"],ONE=P["ONE"],LIN=P["LIN"],TAPR=P["TAPR"];const float INHG=P["INHG"],CUT=P["CUT"],DTK=P["DTK"];const int FIXD=P["FIXD"],ORA=P["ORA"],VOTE=P["VOTE"],DIAG=P["DIAG"],ONLY=P["ONLY"],CLR=P["CLR"],GATE=P["GATE"],BLIND=P["BLIND"];const float KO=P["KO"],GB=P["GB"],AD=P["AD"];const int CW=P["CW"],TT=P["TT"],FULL=P["FULL"];
  const float LA=.3,BM=.8,IL=600,T0=4,DT=.01,LTH=.04,LE=.05,NOI=.02,GI=20,WR=.85;const int POOL=32,K=3,CAN=128,REACH=128,KS=32;
  for(int type:{0,5}){
   static Net*np;np=new Net(seed,N,16);Net&n=*np;wire(n,seed,type);if(!ports(n,seed,4))continue;fill(n.out,n.out+N,-1);
@@ -77,7 +77,7 @@ int main(int argc,char**a){
    // 켜지기: 들어온 것이 쌓여 문턱 1을 넘으면 켜진다. 누가 켜지면 억제 세포가 다음 틱에 이웃을 누른다(INH). l이 있으면 결과가 되돌아온다
    // GAM: 예상(pre)이 결과 줄을 미리 누른다. 남은 줄(ev)만 되돌아오고, 남은 합이 RT보다 작을수록 억제가 덜 풀린다
    auto run=[&](const int*l){float ev[16],gate=0;if(l){float res=0;for(int k=0;k<16;k++){ev[k]=max(0.f,(k<8?l[k]>0:l[k-8]==0)-GAM*pre[k]);res+=ev[k];}if(GAM>0&&won.size())gate=GI*max(0.f,1-res/RT);}won.clear();
-    vector<float> d(NM);for(auto&a:x){const float*w=&wi[(size_t)a.first*NM],v=a.second;for(int m=0;m<NM;m++)d[m]+=w[m]*v;}if(KO>0){static vector<float> on;on.assign(NM,0);if(BLIND){vector<int> zs;for(auto&a:x)zs.push_back(a.first/TB);for(int z:zs)for(int b=0;b<TB;b++){const float*u=&eu[(size_t)(z*TB+b)*NM];for(int m=0;m<NM;m++)on[m]+=u[m];}}else for(auto&a:x){const float*u=&eu[(size_t)a.first*NM],v=a.second;for(int m=0;m<NM;m++)on[m]+=u[m]*v;}for(int m=0;m<NM;m++)d[m]-=KO*(et[m]-on[m]);}
+    vector<float> d(NM);for(auto&a:x){const float*w=&wi[(size_t)a.first*NM],v=a.second;for(int m=0;m<NM;m++)d[m]+=w[m]*v;}if(KO>0){static vector<float> on;on.assign(NM,0);if(BLIND){vector<int> zs;for(auto&a:x)zs.push_back(a.first/TB);for(int z:zs)for(int b=0;b<TB;b++){const float*u=&eu[(size_t)(z*TB+b)*NM];for(int m=0;m<NM;m++)on[m]+=u[m];}}else for(auto&a:x){const float*u=&eu[(size_t)a.first*NM],v=FULL?1.f:a.second;for(int m=0;m<NM;m++)on[m]+=u[m]*v;}for(int m=0;m<NM;m++)d[m]-=KO*(et[m]-on[m]);}
     unsigned hb=0;if(GATE)for(auto&a:x)hb|=1u<<(a.first%TB);
     for(int m=0;m<NM;m++){if(l){float f=0;for(int k=0;k<8;k++)f+=(wo[m*16+k]-wo[m*16+8+k])*(ev[k]-ev[8+k]);d[m]+=BETA*f-gate;}d[m]+=NOI*W0*50*GN(g);if(GATE&&(hb&((mk[m]&-mk[m])-1)))d[m]=0;}
     cnt.assign(NM,0);if(GB>0){static float V[8192],dd[8192];const int G=NM/NS;for(int m=0;m<NM;m++)V[m]=0,dd[m]=DT*max(0.f,d[m]);
