@@ -1,0 +1,5 @@
+{"base":"PRE 1 DP .1 GL .2 HS .3 HT 50 H0 30 HG 2 EP .8 ETA .05 GI 1",
+"main":{"r3":["","DP .35 GL .2"],"r4":["","PRE 1 DP .8 GL .2"],"full":["base",""],"no_linger":["base","HS 0"],"no_expect":["base","EP 0"],"wipe":["base","ZAP 1"]},
+"forks":[2,3,4,6],
+"vary":{"HS_.2":"HS .2","HS_.4":"HS .4","HG_1.5":"HG 1.5","HG_2.7":"HG 2.7","EP_.6":"EP .6","EP_1":"EP 1","GL_.15":"GL .15","GL_.27":"GL .27","T_x.7":"H0 21 HT 35","T_x1.4":"H0 42 HT 70"},
+"old":["r3","r4","full"],"seeds":[220000,220015]}
