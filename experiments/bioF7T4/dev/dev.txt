@@ -1,0 +1,71 @@
+개발 시드 95000, 95001(겪은 조합 / 처음 보는 조합 %. proc은 다음 한 장면 / 혼자 끝까지). W0 .5
+
+(1) 기다림을 실제로 온 만큼만(MAG), 굳은 기다림만 힘을 냄(SQ), 이웃마다 두 때(TAPR 5)와 이웃별 답. ::가 있는 줄은 시드 95000 하나, order8
+KO 1 WIN 8 GB .3 AD .5 MAG 1                | order8 48/41  order4 79/38  vary6 63/38  proc8 84/22
+KO 1 WIN 8 GB .3 AD .5 MAG 2                | order8 27/18  order4 83/45  vary6 54/26  proc8 93/95
+KO 1 WIN 8 GB .3 AD .5 MAG 1 BETA .3        | order8 44/33  order4 88/38
+KO 1 WIN 8 GB .3 AD .5 MAG 1 BETA 1         | order8 15/3  order4 69/36
+KO 1 WIN 8 GB .3 SQ 1 MAG 1 AD .5           | order8 55/39  order4 73/46
+KO 1 WIN 8 GB .3 SQ 1                       | order8 48/44  order4 77/46
+KO 1 WIN 8 GB .3 SQ 1 W0 .4                 | order8 54/46  order4 69/45
+KO 1 WIN 8 GB .3 SQ 1 W0 .3                 | order8 52/42  order4 60/49
+KO 1 WIN 8 GB .3 SQ 2 W0 .4                 | order8 54/51  order4 59/49
+KO 1 WIN 8 GB .3 SQ 1 W0 .4 MAG 1 AD .5     | order8 57/49  order4 65/51
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 GB .03      | order8 54/40  order4 66/13
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 GB .003     | order8 50/39  order4 55/31
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 GB .03 :: 겪음 51 처음 38 | 못: 켜짐 2499 맞는쪽 49% 첫: 켜짐 527 맞는쪽 54% 끝: 켜짐 818 맞는쪽 48% 둘: 켜짐 128 맞는쪽 61%
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 GB .003 :: 겪음 46 처음 39 | 못: 켜짐 4382 맞는쪽 49% 첫: 켜짐 817 맞는쪽 55% 끝: 켜짐 1570 맞는쪽 49% 둘: 켜짐 115 맞는쪽 44%
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 GB .003 OP 2 :: 겪음 52 처음 34 | 못: 켜짐 4382 맞는쪽 49% 첫: 켜짐 817 맞는쪽 55% 끝: 켜짐 1570 맞는쪽 49% 둘: 켜짐 115 맞는쪽 44%
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 GB .03 OP 2 :: 겪음 56 처음 36 | 못: 켜짐 2499 맞는쪽 49% 첫: 켜짐 527 맞는쪽 54% 끝: 켜짐 818 맞는쪽 48% 둘: 켜짐 128 맞는쪽 61%
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 GB .003 OP 3 :: 겪음 53 처음 34 | 못: 켜짐 4382 맞는쪽 49% 첫: 켜짐 817 맞는쪽 55% 끝: 켜짐 1570 맞는쪽 49% 둘: 켜짐 115 맞는쪽 44%
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 GB .0003 OP 3 :: 겪음 49 처음 41 | 못: 켜짐 4958 맞는쪽 49% 첫: 켜짐 960 맞는쪽 52% 끝: 켜짐 1710 맞는쪽 50% 둘: 켜짐 116 맞는쪽 48%
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 GB .03 OP 2 GATE 1 :: 겪음 83 처음 27 | 못: 켜짐 2715 맞는쪽 49% 첫: 켜짐 1239 맞는쪽 61% 끝: 켜짐 761 맞는쪽 50% 둘: 켜짐 185 맞는쪽 91%
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 GB .003 OP 2 GATE 1 :: 겪음 70 처음 31 | 못: 켜짐 5473 맞는쪽 50% 첫: 켜짐 1314 맞는쪽 61% 끝: 켜짐 2531 맞는쪽 50% 둘: 켜짐 187 맞는쪽 88%
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 GB .03 OP 2 AD .8 :: 겪음 33 처음 41 | 못: 켜짐 72 맞는쪽 37% 첫: 켜짐 5 맞는쪽 40% 끝: 켜짐 146 맞는쪽 49% 둘: 켜짐 0 맞는쪽 0%
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 GB .1 OP 2 AD .8 :: 겪음 43 처음 39 | 못: 켜짐 103 맞는쪽 48% 첫: 켜짐 18 맞는쪽 17% 끝: 켜짐 152 맞는쪽 40% 둘: 켜짐 2 맞는쪽 100%
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 GB .003 OP 2 GATE 1 NS 64 NM 7680 :: 겪음 77 처음 38 | 못: 켜짐 5695 맞는쪽 51% 첫: 켜짐 1374 맞는쪽 63% 끝: 켜짐 2568 맞는쪽 52% 둘: 켜짐 192 맞는쪽 99%
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 GB .1 OP 2 AD .5 :: 겪음 60 처음 55 | 못: 켜짐 800 맞는쪽 46% 첫: 켜짐 30 맞는쪽 60% 끝: 켜짐 457 맞는쪽 50% 둘: 켜짐 41 맞는쪽 100%
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .1 FR 3 :: 겪음 80 처음 27 | 못: 켜짐 1749 맞는쪽 49% 첫: 켜짐 619 맞는쪽 59% 끝: 켜짐 474 맞는쪽 53% 둘: 켜짐 122 맞는쪽 99%
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .03 FR 3 :: 겪음 59 처음 28 | 못: 켜짐 3069 맞는쪽 49% 첫: 켜짐 1059 맞는쪽 58% 끝: 켜짐 711 맞는쪽 48% 둘: 켜짐 129 맞는쪽 71%
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .3 FR 3 :: 겪음 79 처음 34 | 못: 켜짐 338 맞는쪽 50% 첫: 켜짐 249 맞는쪽 59% 끝: 켜짐 163 맞는쪽 52% 둘: 켜짐 111 맞는쪽 99%
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .1 FR 6 :: 겪음 80 처음 31 | 못: 켜짐 1660 맞는쪽 50% 첫: 켜짐 655 맞는쪽 56% 끝: 켜짐 483 맞는쪽 50% 둘: 켜짐 131 맞는쪽 97%
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .03 FR 6 :: 겪음 73 처음 23 | 못: 켜짐 3567 맞는쪽 50% 첫: 켜짐 1371 맞는쪽 59% 끝: 켜짐 747 맞는쪽 51% 둘: 켜짐 164 맞는쪽 88%
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .3 FR 1.5 :: 겪음 71 처음 41 | 못: 켜짐 339 맞는쪽 52% 첫: 켜짐 187 맞는쪽 52% 끝: 켜짐 190 맞는쪽 55% 둘: 켜짐 70 맞는쪽 100%
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .1 FR 3| order8 78/29
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .3 FR 6| order8 81/36
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .1 FR 3| order4 75/12
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .3 FR 6| order4 73/25
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .1 FR 3| proc8 80/52
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .3 FR 6| proc8 75/46
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .1 FR 3| proc24 39/2
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .3 FR 6| proc24 18/1
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .1 FR 3| mem 94/0
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .3 FR 6| mem 88/0
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .1 FR 3| vary6 66/24
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .3 FR 6| vary6 67/36
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .1 FR 3| wait26 97/34
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .3 FR 6| wait26 88/23
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .1 FR 3| recent6 67/30
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .3 FR 6| recent6 61/32
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .1 FR 3| seqblock1 52/0  seqblock4 37/0
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .3 FR 6| seqblock1 61/0  seqblock4 25/0
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .1 FR 3| xor 98/12
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .3 FR 6| xor 93/22
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .1 FR 3| both 98/19
+TAPR 5 WIN 2 NS 32 NM 3840 KO 1 OP 2 FULL 1 GB .3 FR 6| both 96/16
+NS 32 KO 1 OP 2 FULL 1 FR 3 TAPR 0 WIN 8 NM 1664 GB .1| order8 50/45  proc8 93/71  mem 100/0  seqblock1 98/0  seqblock4 96/0
+NS 32 KO 1 OP 2 FULL 1 FR 3 TAPR 5 WIN 2 NM 5504 NW 52 GB .1 GW .5| order8 79/27  proc8 77/39  mem 93/0  seqblock1 53/0  seqblock4 48/0
+NS 32 KO 1 OP 2 FULL 1 FR 3 TAPR 5 WIN 2 NM 5504 NW 52 GB .1 GW .3| order8 85/33  proc8 71/39  mem 93/0  seqblock1 58/0  seqblock4 47/0
+NS 32 KO 1 OP 2 FULL 1 FR 3 TAPR 5 WIN 2 NM 5504 NW 52 GB .1 GW 1| order8 81/27  proc8 95/97  mem 98/0  seqblock1 75/0  seqblock4 100/0
+NS 32 KO 1 OP 2 FULL 1 FR 3 TAPR 5 WIN 2 NM 5504 NW 52 GB .1 GW .75| order8 85/22  proc8 98/91  mem 100/0  seqblock1 59/0  seqblock4 92/0
+NS 32 KO 1 OP 2 FULL 1 FR 3 TAPR 5 WIN 2 NM 5504 NW 52 GB .03 GW .75| order8 69/30  proc8 96/73  mem 96/0  seqblock1 86/0  seqblock4 66/0
+NS 32 KO 1 OP 2 FULL 1 FR 3 TAPR 5 WIN 2 NM 5504 NW 52 GB .3 GW .75| order8 68/39  proc8 97/97  mem 85/0  seqblock1 58/0  seqblock4 72/0
+
+(2) 넓게 듣는 이웃만, 그리고 섞기(뒤의 셋과 GW .3은 시드 95000 하나)
+NS 32 KO 1 OP 2 FULL 1 FR 3 TAPR 0 WIN 8 NM 1664 GB .1| order8 50/45  proc8 93/71  mem 100/0  seqblock1 98/0  seqblock4 96/0
+NS 32 KO 1 OP 2 FULL 1 FR 3 TAPR 5 WIN 2 NM 5504 NW 52 GB .1 GW .5| order8 79/27  proc8 77/39  mem 93/0  seqblock1 53/0  seqblock4 48/0
+NS 32 KO 1 OP 2 FULL 1 FR 3 TAPR 5 WIN 2 NM 5504 NW 52 GB .1 GW .3| order8 85/33  proc8 71/39  mem 93/0  seqblock1 58/0  seqblock4 47/0
+NS 32 KO 1 OP 2 FULL 1 FR 3 TAPR 5 WIN 2 NM 5504 NW 52 GB .1 GW 1| order8 81/27  proc8 95/97  mem 98/0  seqblock1 75/0  seqblock4 100/0
+NS 32 KO 1 OP 2 FULL 1 FR 3 TAPR 5 WIN 2 NM 5504 NW 52 GB .1 GW .75| order8 85/22  proc8 98/91  mem 100/0  seqblock1 59/0  seqblock4 92/0
+NS 32 KO 1 OP 2 FULL 1 FR 3 TAPR 5 WIN 2 NM 5504 NW 52 GB .03 GW .75| order8 69/30  proc8 96/73  mem 96/0  seqblock1 86/0  seqblock4 66/0
+NS 32 KO 1 OP 2 FULL 1 FR 3 TAPR 5 WIN 2 NM 5504 NW 52 GB .3 GW .75| order8 68/39  proc8 97/97  mem 85/0  seqblock1 58/0  seqblock4 72/0

@@ -1,0 +1,5 @@
+{"seeds": [199000, 199007],
+ "common": "W0 .5 NS 32 KO 1 FULL 1",
+ "circuits": {"mix": "TAPR 5 WIN 2 NM 5504 NW 52 GB .1 FR 3 OP 2", "no_pair": "TAPR 0 WIN 8 NM 1664 GB .1 FR 3 OP 2", "no_wide": "TAPR 5 WIN 2 NM 3840 GB .1 FR 3 OP 2", "no_fresh": "TAPR 5 WIN 2 NM 5504 NW 52 GB .1 OP 2", "no_give": "TAPR 5 WIN 2 NM 5504 NW 52 GB .000001 FR 3 OP 2", "no_sure": "TAPR 5 WIN 2 NM 5504 NW 52 GB .1 FR 3"},
+ "worlds": {"order8": "WD 9 XW 5 XM 8", "proc8": "WD 8", "seq": "WD 5 SEQ 2", "mem": "WD 5", "proc24": "WD 8 PRC 24 LEN 16", "order4": "WD 9 XW 5 XM 4", "wait26": "WD 9 XW 1 XG 26", "vary6": "WD 9 XW 7 XM 6", "recent6": "WD 9 XW 6 XM 6", "xor": "WD 44", "both": "WD 45"},
+ "ablation_worlds": ["order8", "proc8", "seq"]}
