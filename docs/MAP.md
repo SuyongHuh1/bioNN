@@ -1,0 +1,150 @@
+# 실험 지도 · 무엇이 최신이고, 무엇을 합치고, 무엇이 끝났나
+
+2026-12-26, 커밋 519a1d0 기준. 처음 보는 사람은 1절과 2절만 읽으면 된다. 실험의 목적과 수치는 [05 종합](05-LOCAL-LEARNING.md)과 각 폴더의 README가 기준이다.
+
+**폴더 이름의 알파벳은 모델의 이름이 아니다.** L에는 서로 다른 회로 둘이 섞여 있고, E는 모델이 아니라 N 계열을 재는 테스트다. 그래서 여기서는 회로로 나누고 E는 따로 둔다.
+
+## 1. 지금 어디까지 왔나
+
+|회로|하는 일|기준|최신|상태|
+|---|---|---|---|---|
+|**가. 만남 세포**|되짚는 신호 없이, 세포끼리 겨루며 배움|[N1](../experiments/bioF7N1/)|[N5](../experiments/bioF7N5/) (결과 없음)|**본줄기**|
+|**나. 깊은 학습**|신호를 거꾸로 되짚어 안쪽을 고침|[L14](../experiments/bioF7L14/)|[U7](../experiments/bioF7U7/), K와 U2의 규칙을 함께 켠 [L18](../experiments/bioF7L18/)|보관|
+|**다. 과정 기억**|한 층에서 다음 장면을 잇고 순서와 시간을 담음|[L12](../experiments/bioF7L12/)|[L12](../experiments/bioF7L12/)|원리를 가에 옮길 것|
+
+F7-L 이전의 폴더는 5절에 있다. 회로마다 과제와 크기가 달라, 다른 회로의 정확도끼리 바로 견줄 수 없다.
+
+## 2. 다음에 할 것 (차례대로)
+
+모델은 N 하나로 이어 간다. E는 합치는 대상이 아니다. E에서 효과가 확인된 것만 N의 다음 버전에 옮긴다.
+
+1. **N5의 결과를 보고 N의 바탕을 정한다.** 그다음 E4의 테스트에서 살아남은 연결만 N으로 옮긴다. E4가 재는 후보는 셋이다. 안 온 자극을 기다리기(KO), 때 가리기(GATE), 시간 칸 여덟(WIN 8). 옮길 때 확인할 것:
+   - 새 연결의 처음 세기가 N3와 N5는 .35, E4의 테스트 조건은 .5다. N3의 개발에서 .5는 both의 처음 보는 조합을 75~78%에서 50~59%로 낮췄다. E3에서는 낮은 세기가 사이에 낀 자극에 불리했다.
+   - 듣는 시간 칸이 N3와 N5는 넷, E4의 테스트 조건은 여덟이다.
+   - E4는 옆 연결을 끈 N2에서 잰다. 옆 연결이 있는 N3, N5에서도 같은 효과가 나는지는 따로 재야 한다.
+2. **다의 원리를 가로.** 코드가 아니라 원리를 옮긴다. 회로가 다르다. 후보는 넘어갈 때의 지친 정도 새기기(L10), 본 만큼만 남는 읽기와 끝 알기(L11), 겪을수록 굳기(L12)다. 까닭: N1은 16장면 과정 24개를 혼자 끝까지 잇는 비율이 5.0%이고, E4의 개발에서는 후보 연결을 켜자 긴 과정의 다음 한 장면이 71%에서 52%로 떨어졌다(시드 하나).
+3. **회로 축소(seq S18b)를 가에서 다시 시험.** 가벼움을 다룰 때 한다. 4절에 있다.
+
+**합치지 않는다.** N4(xor를 올리면 both가 떨어짐), L15(연결이 세 배쯤 더 듦), L16과 L17(L18에서 K와 U2를 함께 켠 것보다 나아지지 않음), U7과 N1의 결합([U7](../experiments/bioF7U7/) 6절에서 거둠).
+
+## 3. 회로별 계보
+
+표시: **기준** 견줄 때 쓰는 것 · **진행** 결과를 기다림 · **부품** 뒤 버전에 들어 있음 · **보관** 끝났지만 다시 쓸 수 있음 · **곁가지** 이어 가지 않음 · **진단** 모델이 아니라 원인을 가린 것
+
+### 가. 만남 세포
+
+    N1 ─ (줄임) ─ N2 ─ N3 ─ N4 ─ N5
+
+|번호|무엇|표시|
+|---|---|---|
+|[N1](../experiments/bioF7N1/)|태어나기, 겨루기, 팔 뻗기로 처음 보는 조합까지. xor 97.2%|**기준**|
+|[N2](../experiments/bioF7N2/)|세포 한 종류와 규칙 하나로 줄인 바탕. 처음 보는 조합은 못 맞힘|부품|
+|[N3](../experiments/bioF7N3/)|N2에 자극 세포끼리의 옆 연결을 더함. both 91.4, xor 66.8%|부품|
+|[N4](../experiments/bioF7N4/)|떠올리기를 겨루기에 맡기면 무너짐. 고른 판은 xor 75.5%, both 66.7%|곁가지|
+|[N5](../experiments/bioF7N5/)|떠올리는 문턱이 스스로 움직이게|**진행** (사전등록만)|
+
+N5의 코드는 N4에서 왔지만, 스위치의 기본값은 N3의 것이다.
+
+#### E. 가를 재는 테스트
+
+모델의 버전이 아니다. 같은 N 회로를 다시 쓰므로 N과 겹치는 것이 많다. 번호가 커도 더 나은 모델이라는 뜻이 아니다.
+
+|번호|재는 대상|무엇을 재나|N과 겹치는 곳|
+|---|---|---|---|
+|[E1](../experiments/bioF7E1/)|N1|U3~U7의 과제를 묶은 시험지로 N1의 성적을 적음|회로는 N1 그대로|
+|[E2](../experiments/bioF7E2/)|N1, N2, N3|같은 시드로 견주고, N2에 남은 계산을 하나씩 뺌|N2, N3를 다시 잼. 떠올리는 문턱은 N4와 같은 물음|
+|[E3](../experiments/bioF7E3/)|N2|사이에 낀 자극에 무너지는 까닭|회로는 N2에 진단용 손질. 그대로 쓸 수 없음|
+|[E4](../experiments/bioF7E4/)|N2|시간을 함께 듣는 연결이 E3의 약점을 고치나 (사전등록만)|회로는 N2에 후보 연결. 살아남으면 N으로 옮김|
+
+### 나. 깊은 학습
+
+    L1 ─ L2 ─ L13 ─ L14 ┬ L16 ┬ L17
+                        │     └ K1 ┐
+                        └ U1 ┬─────┴ K2
+                             └ U2 ─ U3 ─ U4 ─ U5 ─ U6 ─ U7
+    L18 = K, U2, 먼저 흐르기를 나란히
+
+|번호|무엇|표시|
+|---|---|---|
+|[L1](../experiments/bioF7L1/) [L2](../experiments/bioF7L2/) [L13](../experiments/bioF7L13/)|국소 규칙 합치기, 이웃끼리의 경주, 있을 때와 없을 때를 견주어 정하기|부품|
+|[L14](../experiments/bioF7L14/)|전체에서 하나를 뽑지 않고 이웃마다 시험. 8단계, 경험 여덟에서 99.4%|**기준** (정답을 받음)|
+|[L16](../experiments/bioF7L16/) [L17](../experiments/bioF7L17/)|배우기 전에 먼저 흐르기|곁가지|
+|[K1](../experiments/bioF7K1/) [K2](../experiments/bioF7K2/)|자극이 그대로인 동안의 흐름 지키기. K2는 U1의 회로에 K1의 규칙을 넣음|보관|
+|[U1](../experiments/bioF7U1/) [U2](../experiments/bioF7U2/)|정답 없이 다음 장면으로 배우기, 평소에 조용한 연결 고르기|부품|
+|[L18](../experiments/bioF7L18/)|K와 U2가 함께 든 유일한 코드. 개발 시드 넷의 탐색이라 다시 쓰려면 새 시드로 확인해야 함|보관|
+|[U3](../experiments/bioF7U3/) [U4](../experiments/bioF7U4/)|처음 보는 조합의 실패와 까닭(섞임)|진단|
+|[U5](../experiments/bioF7U5/) [U6](../experiments/bioF7U6/)|자리 스스로 맡기, 공통 표시 더하기|부품|
+|[U7](../experiments/bioF7U7/)|무늬는 비우고 표시만 남겨 자리 되쓰기. K는 들어 있지 않음|보관 (U의 끝)|
+
+### 다. 과정 기억
+
+    seq S15 ─ P1 ─ … ─ P5I ┊ P5J ─ … ─ P5R ─ L3 ─ … ─ L12 ─ L15
+                           └ 여기서 새 회로로 바뀜
+
+|번호|무엇|표시|
+|---|---|---|
+|[P1](../experiments/bioF7P1/) [P2](../experiments/bioF7P2/) [P2C](../experiments/bioF7P2C/) [P3](../experiments/bioF7P3/) [P4](../experiments/bioF7P4/)|다음 자극의 예측으로 순서를 배움. 맥락이 얼마나 가나, 언제 잃나|진단|
+|[P5AB](../experiments/bioF7P5AB/) [P5B2](../experiments/bioF7P5B2/) [P5B3](../experiments/bioF7P5B3/) [P5C](../experiments/bioF7P5C/) [P5D](../experiments/bioF7P5D/)|유지와 전환. 바뀐 순간에만 배우기(P5B3)|진단|
+|[P5E](../experiments/bioF7P5E/) [P5F](../experiments/bioF7P5F/) [P5G](../experiments/bioF7P5G/) [P5H](../experiments/bioF7P5H/) [P5I](../experiments/bioF7P5I/)|스스로 이어 떠올리기, 굳는 시간, 되켜기, 버팀|진단|
+|[P5J](../experiments/bioF7P5J/) [P5K](../experiments/bioF7P5K/) [P5L](../experiments/bioF7P5L/)|이어 켜진 횟수로 쌓기, 겪을수록 느려지는 풀림, 세포의 양보|부품|
+|[P5M](../experiments/bioF7P5M/) [P5N](../experiments/bioF7P5N/) [P5O](../experiments/bioF7P5O/)|뒤 무리, 새기기와 불러오기, 시간과 넓이|진단|
+|[P5P](../experiments/bioF7P5P/) [P5Q](../experiments/bioF7P5Q/) [P5R](../experiments/bioF7P5R/)|입구도 배우기, 어긋남 규칙|부품|
+|[L3](../experiments/bioF7L3/) [L4](../experiments/bioF7L4/) [L5](../experiments/bioF7L5/)|바뀔 때만 잇기, 바뀐 순간 알아채기, 맞은 것 지키기|부품|
+|[L6](../experiments/bioF7L6/) [L7](../experiments/bioF7L7/)|직후에 되뇌기, 띄워 외우기|진단|
+|[L8](../experiments/bioF7L8/)|한 자극이 쓰는 세포를 줄이면 덜 덮어씀|부품|
+|[L9](../experiments/bioF7L9/)|무엇을 내보내야 받는 쪽이 바로 쓰나|부품 (내보내기)|
+|[L10](../experiments/bioF7L10/) [L11](../experiments/bioF7L11/)|시간 새기기, 본 만큼만 남는 읽기, 끝 알기|부품|
+|[L12](../experiments/bioF7L12/)|겪을수록 굳기. 과정 32개에서 순서 0.4→37.8%|**기준**|
+|[L15](../experiments/bioF7L15/)|L12에 오래 남는 활동에서 오는 연결을 더함|곁가지|
+
+## 4. 이어지지 않았지만 다시 볼 것
+
+대체됐다는 근거가 없는 것들이다.
+
+|무엇|왜 다시 보나|주의|
+|---|---|---|
+|**회로 축소** seq [S16~S18b](https://github.com/SuyongHuh1/bioNN/tree/claude/seq-memory/tracks/seq)|연결을 14~15%만 남겨도 회상을 잃지 않음(새 시드 256개). N2는 연결을 약 173만 개 깔아 둠|S15 회로의 결과다. 가에서 되는지는 모른다. 두 기억의 공존은 풀지 못했다. main이 아니라 브랜치에 있다|
+|**초기 H-B** ([01 기원](01-ORIGINS.md))|순서 800개를 98~99% 회상했다는 기록|**원본 코드가 저장소에 없다.** 합류와 복제 절차를 사람이 넣었다. 지금 회로와 같은 과제로 견준 적이 없다|
+|**[bioX](../experiments/bioX/)**|판단부를 Verilog로 쓰고 합성과 논리 검증까지 함. 저장소에서 유일하다|전력을 잰 것이 아니다. 하드웨어 단계에서 본다|
+|**세포마다 받는 연결의 수** ([P5J](../experiments/bioF7P5J/))|네 경험을 3.99개 담지만 앞 회로처럼 세포마다 24개로 묶으면 약 0.8개|묶은 값은 탐색이다. 최신이 늘 낫지는 않다는 보기다|
+
+## 5. 예전 폴더
+
+|폴더|무엇|표시|
+|---|---|---|
+|[E0](../experiments/bioE0/)|512세포 회로의 배선 코드(net.h). 기억의 흔적과 복원|**사용 중. 지우면 가와 나가 모두 깨진다**|
+|[E05](../experiments/bioE05/)|어떤 관계가 남았나|진단|
+|[E1](../experiments/bioE1/) [E2](../experiments/bioE2/) [E3](../experiments/bioE3/)|과거 성공에 따른 보호, 상황별 보호, 출력 나누기. F7-E1~E4와 다른 실험이다. E3은 여러 옛 실험의 코드가 불러 쓴다|보호 규칙은 채택 안 함|
+|[F1base](../experiments/bioF1base/) [Fbridge](../experiments/bioFbridge/) [F2A](../experiments/bioF2A/) [F3A](../experiments/bioF3A/)|배우지 않는 배선에 과거가 남나|진단|
+|[F4A](../experiments/bioF4A/) [F413A](../experiments/bioF413A/) [F44A](../experiments/bioF44A/) [F45A](../experiments/bioF45A/) [F45B](../experiments/bioF45B/) [F46A](../experiments/bioF46A/)|정보는 있는데 왜 정답 쪽으로 가지 않나|진단|
+|[F5start](../experiments/bioF5start/) [F52](../experiments/bioF52/) [F530](../experiments/bioF530/) [F53A](../experiments/bioF53A/) [F54A](../experiments/bioF54A/) [F54A2](../experiments/bioF54A2/) [F54A3](../experiments/bioF54A3/) [F54B](../experiments/bioF54B/) [F54C](../experiments/bioF54C/) [F54D](../experiments/bioF54D/)|틀린 답에서 거꾸로 되짚어 고칠 곳 찾기. L1의 출발점|L1로 대체됨|
+|[F60](../experiments/bioF60/) [F61](../experiments/bioF61/) [F61F](../experiments/bioF61F/)|두 과제의 답이 한 회로에 담길 수 있나|진단|
+|[0](../experiments/bioF70/) [1A](../experiments/bioF71A/) [1B0](../experiments/bioF71B0/) [1B1](../experiments/bioF71B1/) [1B2](../experiments/bioF71B2/) [1B3](../experiments/bioF71B3/) [2A](../experiments/bioF72A/) [2B](../experiments/bioF72B/) [2C](../experiments/bioF72C/) [2D](../experiments/bioF72D/)|무엇이 앞의 기능을 지키나, 어디를 고치면 좋나|진단|
+|[3](../experiments/bioF73/) [4](../experiments/bioF74/) [5](../experiments/bioF75/)|임시 수정과 조건부 유지|채택 안 함|
+|[6A](../experiments/bioF76A/) [6B](../experiments/bioF76B/) [6C](../experiments/bioF76C/) [6D](../experiments/bioF76D/) [6E](../experiments/bioF76E/) [6F](../experiments/bioF76F/) [6G](../experiments/bioF76G/) [6H](../experiments/bioF76H/) [6I](../experiments/bioF76I/) [6J](../experiments/bioF76J/) [6K](../experiments/bioF76K/) [6L](../experiments/bioF76L/) [6M](../experiments/bioF76M/) [6N](../experiments/bioF76N/) [6O](../experiments/bioF76O/) [6P](../experiments/bioF76P/) [6Q](../experiments/bioF76Q/)|수정 하나가 다른 답과 다음 배움에 주는 영향|진단|
+|[Review1](../experiments/bioF7Review1/)|중간점검 1|진단|
+|[C1](../experiments/bioF7C1/) [C2](../experiments/bioF7C2/) [C3](../experiments/bioF7C3/) [C4](../experiments/bioF7C4/) [C5](../experiments/bioF7C5/) [C6](../experiments/bioF7C6/) [C7](../experiments/bioF7C7/)|손상을 미리 알아 막기|채택 안 함|
+|[D5](../experiments/bioF7D5/) [D6](../experiments/bioF7D6/) [D10](../experiments/bioF7D10/) [D11](../experiments/bioF7D11/) [D12](../experiments/bioF7D12/) [D13](../experiments/bioF7D13/) [D14](../experiments/bioF7D14/)|나뉜 회로, 경로의 갈라짐, 교란이 사라지는 까닭. D7~D9는 D6 폴더에 있다|진단|
+|[M](../experiments/bioF7M/) [M1](../experiments/bioF7M1/) [M2](../experiments/bioF7M2/) [M3](../experiments/bioF7M3/)|논문 모델과의 비교, 충분히 익힌 뒤의 보호|채택 안 함|
+|[M4](../experiments/bioF7M4/) [M5](../experiments/bioF7M5/) [M6](../experiments/bioF7M6/) [M7](../experiments/bioF7M7/)|두 과제를 섞어 배우기. M7의 규칙과 과제가 L1의 비교 기준|L1로 대체됨 (만점 16/64 → 64/64)|
+|[T1](../experiments/bioF7T1/) [T2](../experiments/bioF7T2/)|시간 분리와 지연 배우기|우위 미결, 채택 안 함|
+|[bio_next](../experiments/bio_next/) [U](../experiments/bioU/) [X](../experiments/bioX/) [Z](../experiments/bioZ/) [AB](../experiments/bioAB/) [AC](../experiments/bioAC/) [AF](../experiments/bioAF/) [AH](../experiments/bioAH/) [AP](../experiments/bioAP/) [AR](../experiments/bioAR/) [AU](../experiments/bioAU/)|기억 할당, 회상과 새 연결의 충돌, 연결 하나씩 고치기|이어지지 않음|
+|[AW](../experiments/bioAW/) [AX1](../experiments/bioAX1/) [AY](../experiments/bioAY/) [AZ](../experiments/bioAZ/) [BA](../experiments/bioBA/) [BC](../experiments/bioBC/) [BG](../experiments/bioBG/) [BH](../experiments/bioBH/) [BI](../experiments/bioBI/) [BJ](../experiments/bioBJ/) [BL](../experiments/bioBL/) [BO](../experiments/bioBO/) [BP](../experiments/bioBP/)|손상 복구, 임시 변화와 확정|이어지지 않음|
+|[BQ](../experiments/bioBQ/) [BR](../experiments/bioBR/) [BR2](../experiments/bioBR2/) [BS](../experiments/bioBS/) [BT](../experiments/bioBT/) [BU](../experiments/bioBU/) [Xbranch](../experiments/bioXbranch/) [Y1](../experiments/bioY1/) [Zcombo](../experiments/bioZcombo/) [AAcombo](../experiments/bioAAcombo/) [ABcombo](../experiments/bioABcombo/) [ACcombo](../experiments/bioACcombo/) [ADcombo](../experiments/bioADcombo/) [AEcombo](../experiments/bioAEcombo/)|시간에 걸친 읽기, 분기, 여러 단계의 조합|이어지지 않음|
+
+"이어지지 않음"은 지금 코드가 불러 쓰거나 물려받은 흔적을 찾지 못했다는 뜻이다. 틀렸거나 뒤떨어진다는 뜻이 아니다.
+
+## 6. 지킬 것
+
+- **폴더를 옮기거나 지우지 않는다.** 코드가 `../bioE0/net.h`, `../bioF7L1/common.h`, `../bioF7E1/exam.h`처럼 서로를 불러 쓴다. 분류는 이 문서에서만 바꾼다.
+- **새 실험은 "어느 회로에서, 무엇을 바탕으로"를 첫 줄에 적는다.** 보기: "가. 만남 세포 · 바탕 N5". 실험을 마치면 1~3절의 표시를 고친다.
+- **E는 테스트로만 쓴다.** 모델은 N의 번호로만 올린다. E에서 확인된 것을 N으로 옮기면 그 N의 README에 어느 E에서 왔는지 적는다.
+
+## 7. 2026-12-26에 고친 문서
+
+- README, NEXT, HANDOFF, PROMPT의 맨 위에 이 지도를 걸고, 여러 곳에 남아 있던 "최신"을 "이전"으로 바꿨다. INDEX와 SESSION의 "현재 기준"은 F7-C7 때의 기준이라고 적었다.
+- N2~N4의 README가 "16장면 과정"이라고 적은 값은 과정 8개 × 8장면이라 이름을 바로잡았다. N2의 70.5%는 N1의 5.0%(24개 × 16장면)가 아니라 100%([E2](../experiments/bioF7E2/), 같은 시드)와 견주어야 한다.
+
+## 8. 이 지도를 만든 방법
+
+L, U, K, N, E는 코드끼리 겹치는 줄과 스위치를 견주어 계보를 정했다. L1~L11과 P 계열은 주로 종합 문서와 README로, F7 이전은 종합 문서와 README의 앞부분, 코드가 불러 쓰는 파일로 분류했다. 원자료를 다시 계산하지는 않았다.
