@@ -1,0 +1,56 @@
+c8
+  L12        own 19.55 other 60.36 inside 97.54 unique 95.18 steps 36.48 near_links 5676 long_links 0 links 5676 share 0.6159 spread 6.496 weight 130
+  branch     own 75.19 other 11.72 inside 94.47 unique 94.25 steps 57.69 near_links 5676 long_links 7232 links 1.291e+04 share 0.6524 spread 6.514 weight 186
+  cell       own 62.32 other 16.81 inside 91.54 unique 94.01 steps 43.27 near_links 5676 long_links 9696 links 1.537e+04 share 0.6256 spread 6.589 weight 296
+  stim-only  own 16.8 other 63.1 inside 97.74 unique 92.64 steps 37.87 near_links 3.188e+04 long_links 0 links 3.188e+04 share 0.1901 spread 12.51 weight 702
+  no-yield   own 56.24 other 17.58 inside 94.34 unique 86.28 steps 35.34 near_links 5289 long_links 9659 links 1.495e+04 share 0.6961 spread 5.929 weight 353
+  one        own 48.26 other 31.63 inside 86.26 unique 87.34 steps 42.01 near_links 0 long_links 1.031e+04 links 1.031e+04 share 0.901 spread 5.676 weight 204
+c24
+  L12        own 4.094 other 50.77 inside 98.37 unique 90.45 steps 30.71 near_links 1.65e+04 long_links 0 links 1.65e+04 share 0.5207 spread 13.18 weight 149
+  branch     own 51.7 other 18.76 inside 98.04 unique 90.1 steps 58.14 near_links 1.65e+04 long_links 3.123e+04 links 4.773e+04 share 0.5165 spread 13.4 weight 228
+  cell       own 47.91 other 21.16 inside 97.91 unique 90.4 steps 44.3 near_links 1.65e+04 long_links 3.218e+04 links 4.868e+04 share 0.5225 spread 13.24 weight 305
+  stim-only  own 3.381 other 46.22 inside 99.07 unique 58.12 steps 18.36 near_links 4.375e+04 long_links 0 links 4.375e+04 share 0.1771 spread 26.18 weight 662
+  no-yield   own 17.84 other 30.59 inside 92.14 unique 73.22 steps 25.21 near_links 1.538e+04 long_links 2.463e+04 links 4.001e+04 share 0.5289 spread 8.957 weight 441
+  one        own 29.95 other 21.03 inside 87.44 unique 81.16 steps 35.31 near_links 0 long_links 2.771e+04 links 2.771e+04 share 0.7965 spread 12.68 weight 218
+n16
+  L12        own 93.76 inside 92.55 unique 93.97 steps 77.24 near_links 1.34e+04 long_links 0 links 1.34e+04 weight 72
+  branch     own 91.71 inside 90.67 unique 92.61 steps 67.39 near_links 1.34e+04 long_links 9149 links 2.255e+04 weight 139
+  cell       own 90.93 inside 91.12 unique 92.23 steps 65.58 near_links 1.34e+04 long_links 2.277e+04 links 3.618e+04 weight 230
+  stim-only  own 70.51 inside 68.96 unique 70.2 steps 55.31 near_links 3.95e+04 long_links 0 links 3.95e+04 weight 298
+  no-yield   own 88.77 inside 87.14 unique 85.85 steps 44.5 near_links 1.493e+04 long_links 2.955e+04 links 4.448e+04 weight 417
+  one        own 78.32 inside 77.73 unique 81.59 steps 37.56 near_links 0 long_links 3.678e+04 links 3.678e+04 weight 408
+
+1 spread stim-only-branch: 12.77 [11.51, 14.04] 기준 > 0 지지
+2 own branch-no-yield: 33.86 [24.07, 43.64] 기준 > 20 지지
+3 own cell-L12: 43.82 [36.06, 51.58] 기준 > 30 지지
+4 own cell-branch: -3.79 [-10.82, 3.24] 기준 > -10 미결
+5 steps cell-branch: -13.84 [-22.54, -5.14] 기준 < 0 지지
+6 links one/branch: 0.58 [0.53, 0.63] 기준 < 0.6 미결
+7a own one-L12: 25.86 [19.19, 32.52] 기준 > 10 지지
+7b own one-branch: -21.75 [-30.72, -12.78] 기준 < 0 지지
+8 steps one-L12: 4.60 [-3.92, 13.12] 기준 > 0 미결
+9 weight one c24-c8: 7.63 [-48.63, 63.89] 기준 < 0 미결
+
+등록하지 않은 비교
+own c8 cell-branch: -12.88 [-25.36, -0.39] 기준 > 0 기각
+steps c8 cell-branch: -14.43 [-22.84, -6.01] 기준 > 0 기각
+links c8 cell-branch: 2463.69 [1905.78, 3021.59] 기준 > 0 지지
+own c8 one-branch: -26.94 [-41.59, -12.28] 기준 > 0 기각
+steps c8 one-branch: -15.69 [-26.67, -4.71] 기준 > 0 기각
+links c8 one-branch: -2600.50 [-4101.99, -1099.01] 기준 > 0 기각
+steps c8 one-L12: 5.53 [-6.18, 17.24] 기준 > 0 미결
+own c24 cell-branch: -3.79 [-10.82, 3.24] 기준 > 0 미결
+steps c24 cell-branch: -13.84 [-22.54, -5.14] 기준 > 0 기각
+links c24 cell-branch: 958.00 [127.42, 1788.58] 기준 > 0 지지
+own c24 one-branch: -21.75 [-30.72, -12.78] 기준 > 0 기각
+steps c24 one-branch: -22.82 [-32.80, -12.85] 기준 > 0 기각
+links c24 one-branch: -20020.38 [-23364.80, -16675.95] 기준 > 0 기각
+steps c24 one-L12: 4.60 [-3.92, 13.12] 기준 > 0 미결
+own n16 cell-branch: -0.77 [-4.61, 3.06] 기준 > 0 미결
+steps n16 cell-branch: -1.81 [-8.01, 4.38] 기준 > 0 미결
+links n16 cell-branch: 13624.00 [12678.37, 14569.63] 기준 > 0 지지
+own n16 one-branch: -13.39 [-19.67, -7.10] 기준 > 0 기각
+steps n16 one-branch: -29.82 [-37.16, -22.49] 기준 > 0 기각
+links n16 one-branch: 14232.25 [11642.27, 16822.23] 기준 > 0 지지
+steps n16 one-L12: -39.67 [-47.34, -32.01] 기준 > 0 기각
+spread c24 one-branch: -0.72 [-2.63, 1.19] 기준 < 0 미결
