@@ -82,7 +82,8 @@ int main(int argc,char**a){
     for(int m=0;m<NM;m++){if(l){float f=0;for(int k=0;k<8;k++)f+=(wo[m*16+k]-wo[m*16+8+k])*(ev[k]-ev[8+k]);d[m]+=BETA*f-gate;}if(m<NW*NS)d[m]*=GW;d[m]+=NOI*W0*50*GN(g);if(GATE&&(hb&((mk[m]&-mk[m])-1)))d[m]=0;}
     cnt.assign(NM,0);if(GB>0){static float V[8192],dd[8192];const int G=NM/NS;for(int m=0;m<NM;m++)V[m]=0,dd[m]=DT*max(0.f,d[m]);
      for(int t=0;t<TT;t++){int tot=0;static int sp[512];for(int h=0;h<G;h++){int c=0;for(int i=h*NS;i<(h+1)*NS;i++){V[i]+=dd[i];c+=V[i]>=1;}sp[h]=c;tot+=c;}
-      if(tot)for(int h=0;h<G;h++){const float far=GB*(tot-sp[h]);const bool me=sp[h]>0;for(int i=h*NS;i<(h+1)*NS;i++){if(V[i]>=1){if(!cnt[i]++)won.push_back(i);V[i]=0;}else V[i]=max(0.f,V[i]-far-(me?1.f:0.f));}}}return;}
+      if(tot)for(int h=0;h<G;h++){const float far=GB*(tot-sp[h]);const bool me=sp[h]>0;const float cut=far+(me?1.f:0.f);float*v=V+h*NS;if(me)for(int i=0;i<NS;i++)if(v[i]>=1){if(!cnt[h*NS+i]++)won.push_back(h*NS+i);v[i]=0;}
+       if(me)fill(v,v+NS,0.f);else for(int i=0;i<NS;i++){float z=v[i]-far;v[i]=z>0?z:0;}}}return;}
     for(int m=0;m<NM;m++)cnt[m]=1;if(INH&&INHG==0){static float V[4096],dd[4096];for(int m=0;m<NM;m++)dd[m]=DT*max(0.f,d[m]); // 같은 계산을 빠르게
      for(int b=0;b<NM;b+=NS){float mx=0;for(int i=0;i<NS;i++)mx=max(mx,dd[b+i]);if(mx*60<.99f)continue;fill(V,V+NS,0.f);bool any=false;for(int t=0;t<60&&!any;t++){int c=0;for(int i=0;i<NS;i++){V[i]+=dd[b+i];c+=V[i]>=1;}any=c>0;}if(any)for(int i=0;i<NS;i++)if(V[i]>=1)won.push_back(b+i);}return;}
     for(int b=0;b<NM;b+=NS){vector<float> V(NS,0);vector<char> on(NS,0);bool held=false,fired=false;for(int t=0;t<60&&!held;t++){bool any=false;for(int i=0;i<NS;i++)if(!on[i]&&(V[i]+=DT*max(0.f,d[b+i]-(INHG>0&&fired?INHG:0)))>=1)on[i]=1,won.push_back(b+i),any=true;held=any&&INH&&INHG==0;fired|=any&&INH;}}};
@@ -92,7 +93,8 @@ int main(int argc,char**a){
    bool isS=false;double st[2][3]={}; // 답 장면에서 맞혔을 때와 틀렸을 때: 사건 수, 바뀐 양, 켜진 세포
    // 규칙: 켜진 세포의 연결은 상대가 켜졌으면 1 쪽으로, 아니면 0 쪽으로 ETA만큼 간다. 들어오는 연결과 나가는 연결에 똑같다
    double dr[4]={};auto learn=[&](const int*s){say();Pat u=top();const bool bad=!equal(u.begin(),u.end(),s);x=xb;if(!ONE)run(s);if(LAT>0)recall(s);static vector<float> xv;xv.assign(NX,0);static vector<float> xu;xu.assign(NX,0);for(auto&a:xb)xu[a.first]=MAG?a.second:1,xv[a.first]=MAG==2?a.second:1;double dw=0;
-    for(int m:won){used[m]++;float*o=&wo[m*16];for(int z=0;z<NH*ID;z++)for(int r=0;r<TW&&tl[m*TW+r]>=0;r++){const int i=z*TB+tl[m*TW+r];float&w=wi[(size_t)i*NM+m];float e=ETA*(xv[i]-w);w+=e;dw+=fabs(e);if(KO>0){float&u=eu[(size_t)i*NM+m],c=EU*(xu[i]-u);u+=c;float&p=ep[(size_t)i*NM+m],p1=pw(u);et[m]+=SQ?p1-p:c;p=p1;}}own[m].clear();for(int z=0;z<NH*ID;z++)for(int r=0,i;r<TW&&tl[m*TW+r]>=0;r++)if(i=z*TB+tl[m*TW+r],wi[(size_t)i*NM+m]>.3f)own[m].push_back(i);for(int k=0;k<8;k++)o[k]+=ETA*((s[k]>0)-o[k]),o[8+k]+=ETA*((s[k]==0)-o[8+k]);}
+    for(int z=0;z<NH*ID;z++)for(int b=0;b<TB;b++){const int i=z*TB+b;for(int m:won)if(mk[m]>>b&1){float&w=wi[(size_t)i*NM+m];float e=ETA*(xv[i]-w);w+=e;dw+=fabs(e);if(KO>0){float&u=eu[(size_t)i*NM+m],c=EU*(xu[i]-u);u+=c;float&p=ep[(size_t)i*NM+m],p1=pw(u);et[m]+=SQ?p1-p:c;p=p1;}}}
+    for(int m:won){used[m]++;float*o=&wo[m*16];own[m].clear();if(LAT>0)for(int z=0;z<NH*ID;z++)for(int r=0,i;r<TW&&tl[m*TW+r]>=0;r++)if(i=z*TB+tl[m*TW+r],wi[(size_t)i*NM+m]>.3f)own[m].push_back(i);for(int k=0;k<8;k++)o[k]+=ETA*((s[k]>0)-o[k]),o[8+k]+=ETA*((s[k]==0)-o[8+k]);}
     if(DIAG==2){unsigned hb=0;for(auto&a:xb)hb|=1u<<(a.first%TB);if(hb){vector<char> sp(NM/NS,0);for(int m:won)sp[m/NS]=1;for(int h=0;h<NM/NS;h++){const bool nw=mk[h*NS]&(hb&-hb);dr[0]++,dr[1]+=nw;if(sp[h])dr[2]++,dr[3]+=nw;}}}
     if(isS)st[bad][0]++,st[bad][1]+=dw,st[bad][2]+=won.size();};
    // ---------- 겪기 ----------
