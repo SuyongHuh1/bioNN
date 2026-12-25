@@ -1,0 +1,2 @@
+{"ref":"","mixed_test":"SCR 2","same_delay":"DLY 0 TH 3.6 W0 .05","no_order":"ORD 0 TH 6.5 W0 .05","no_inh":"INH 0 TH 10 W0 .05","untaught":"LEARN 0",
+"TH_half":"TH .8","TH_double":"TH 3.2","W0_half":"W0 .05","W0_double":"W0 .2","GI_half":"GI .15","GI_double":"GI .6","TX_half":"TX 2","TX_double":"TX 8","ETA_half":"ETA .05","ETA_double":"ETA .2","FA_half":"FA .5","FA_double":"FA 2","leak_half":"TA 1.5 TB 6","leak_double":"TA 6 TB 24"}
