@@ -1,0 +1,18 @@
+{
+ "base": "DIR 1 WIDE 1 LO 0 HI 4 KEEP 0 RACE 1 RF .1 FAST 1 KT 8 MD 5 NB 16 TL 128 RD 32 CAP 4096 DEP 3 END 22 DIAG 0 SP 4 DR 1 DN .2 DE .05 WA 8 WB 4 HO 1 NS 2 NZ .5 NT 1000 GE .2 TB .05 TE .1 HB .1",
+ "world": {
+  "xor": "WD 1",
+  "both": "WD 6"
+ },
+ "arms": {
+  "none": "PG .003 QP 4",
+  "add": "TG 4 TM 1 PG .003 QP 4",
+  "merge": "TG 4 TM 2 PG .003 QP 4",
+  "anypair": "TG 4 TM 5 PG .003 QP 4",
+  "given": "TG 4 TM 6 PG .003 QP 4"
+ },
+ "seeds": [
+  187000,
+  187011
+ ]
+}
