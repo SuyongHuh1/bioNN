@@ -1,0 +1,84 @@
+c8
+  L12          own 21.1 other 55.67 inside 98.24 unique 94.37 steps 36.62 kept 43.95 near_links 5922 long_links 0 share 0.6373 spread 6.438 gate 0 weight 135
+  L15          own 49.61 other 33.99 inside 97.53 unique 94.64 steps 56.44 kept 67.73 near_links 5922 long_links 1.803e+04 share 0.6451 spread 6.423 gate 1 weight 354
+  every        own 64.26 other 20.32 inside 96.18 unique 93.54 steps 50.74 kept 60.89 near_links 5922 long_links 1.803e+04 share 0.6374 spread 6.473 gate 1 weight 393
+  branch       own 74.42 other 11.71 inside 95.58 unique 94.36 steps 58.41 kept 70.09 near_links 5922 long_links 7474 share 0.6179 spread 6.476 gate 0.1123 weight 191
+  random       own 44.14 other 31.64 inside 95.98 unique 93.82 steps 40.51 kept 48.61 near_links 5922 long_links 9695 share 0.642 spread 6.445 gate 0.1043 weight 321
+  branch-thin  own 71.88 other 12.88 inside 94.34 unique 94.36 steps 54.99 kept 65.98 near_links 5922 long_links 3832 share 0.6224 spread 6.531 gate 0.1123 weight 148
+  branch-miss  own 72.06 other 15.62 inside 95.58 unique 94.63 steps 59.53 kept 71.44 near_links 5922 long_links 5842 share 0.6315 spread 6.458 gate 0.1123 weight 165
+c16
+  L12          own 7.694 other 52.94 inside 98.25 unique 91.78 steps 33.63 kept 80.72 near_links 1.207e+04 long_links 0 share 0.5724 spread 9.747 gate 0 weight 150
+  L15          own 26.86 other 39.76 inside 98.38 unique 91.6 steps 48.95 kept 117.5 near_links 1.207e+04 long_links 3.412e+04 share 0.5395 spread 9.871 gate 1 weight 393
+  every        own 55.06 other 20.91 inside 97.06 unique 92.44 steps 58.46 kept 140.3 near_links 1.207e+04 long_links 3.412e+04 share 0.5551 spread 9.855 gate 1 weight 329
+  branch       own 62.71 other 17.09 inside 97.44 unique 92.26 steps 62.72 kept 150.5 near_links 1.207e+04 long_links 1.936e+04 share 0.5741 spread 9.56 gate 0.1855 weight 209
+  random       own 30.08 other 36.14 inside 97.04 unique 91.87 steps 44.81 kept 107.5 near_links 1.207e+04 long_links 2.288e+04 share 0.5701 spread 9.812 gate 0.1824 weight 325
+  branch-thin  own 57.02 other 21.29 inside 97.26 unique 91.47 steps 61.99 kept 148.8 near_links 1.207e+04 long_links 9234 share 0.5555 spread 9.981 gate 0.1855 weight 143
+  branch-miss  own 55.48 other 21.87 inside 97.66 unique 92.6 steps 62.13 kept 149.1 near_links 1.207e+04 long_links 1.442e+04 share 0.5796 spread 9.636 gate 0.1855 weight 178
+c24
+  L12          own 3.713 other 40.49 inside 97.77 unique 88.66 steps 30.12 kept 108.4 near_links 1.652e+04 long_links 0 share 0.5279 spread 13.51 gate 0 weight 152
+  L15          own 18.31 other 32.36 inside 98.28 unique 89.02 steps 39.94 kept 143.8 near_links 1.652e+04 long_links 4.899e+04 share 0.5409 spread 13.32 gate 1 weight 456
+  every        own 41.94 other 21.92 inside 97.59 unique 90.26 steps 47.99 kept 172.8 near_links 1.652e+04 long_links 4.899e+04 share 0.5417 spread 13.67 gate 1 weight 379
+  branch       own 48.57 other 18.76 inside 97.39 unique 89.24 steps 55.32 kept 199.1 near_links 1.652e+04 long_links 3.116e+04 share 0.5272 spread 13.6 gate 0.2251 weight 239
+  random       own 23.43 other 27.8 inside 97.74 unique 90.46 steps 39.91 kept 143.7 near_links 1.652e+04 long_links 3.536e+04 share 0.5159 spread 13.72 gate 0.2278 weight 361
+  branch-thin  own 42.91 other 20.44 inside 97.64 unique 89.97 steps 51.69 kept 186.1 near_links 1.652e+04 long_links 1.412e+04 share 0.5257 spread 13.61 gate 0.2251 weight 165
+  branch-miss  own 44.74 other 20.18 inside 97.88 unique 89.83 steps 53.55 kept 192.8 near_links 1.652e+04 long_links 2.301e+04 share 0.515 spread 13.79 gate 0.2251 weight 205
+n16
+  L12          own 91.51 inside 92.2 unique 93.56 steps 74.43 kept 178.6 near_links 1.327e+04 long_links 0 gate 0 weight 74
+  L15          own 93.37 inside 91.84 unique 93.14 steps 70.72 kept 169.7 near_links 1.327e+04 long_links 4.109e+04 gate 1 weight 320
+  every        own 91.11 inside 89.07 unique 91.93 steps 54.8 kept 131.5 near_links 1.327e+04 long_links 4.109e+04 gate 1 weight 413
+  branch       own 91.6 inside 91.06 unique 92.18 steps 63.5 kept 152.4 near_links 1.327e+04 long_links 8785 gate 0.09984 weight 145
+  random       own 91.79 inside 90.17 unique 92.28 steps 64.53 kept 154.9 near_links 1.327e+04 long_links 2.796e+04 gate 0.1732 weight 266
+  branch-thin  own 92.09 inside 90.46 unique 92.02 steps 64.99 kept 156 near_links 1.327e+04 long_links 1780 gate 0.09984 weight 96
+  branch-miss  own 92.39 inside 90.6 unique 92.46 steps 65.78 kept 157.9 near_links 1.327e+04 long_links 6835 gate 0.09984 weight 127
+
+1 own c24 branch-L12: 44.86 [36.15, 53.56] 기준 > 30 지지
+2 own c16 branch-random: 32.63 [24.34, 40.92] 기준 > 0 지지
+2 own c24 branch-random: 25.14 [20.19, 30.08] 기준 > 0 지지
+3 links c24 branch/every: 0.73 [0.71, 0.75] 기준 < 0.85 지지
+4 own c24 branch-every: 6.63 [0.73, 12.53] 기준 > -8 지지
+5 steps c24 branch-every: 7.33 [1.01, 13.65] 기준 > 0 지지
+6 own c8 branch: 74.42 [64.08, 84.76] 기준 > 60 지지
+6 own c24 branch: 48.57 [39.86, 57.28] 기준 > 60 기각
+7 long/near c24 branch-thin: 0.87 [0.74, 0.99] 기준 < 1 지지
+8 weight branch c24-c8: 47.48 [-2.19, 97.15] 기준 < 0 미결
+
+등록하지 않은 비교
+own c8 branch-L12: 53.32 [42.53, 64.11] 기준 > 0 지지
+steps c8 branch-L12: 21.78 [12.60, 30.96] 기준 > 0 지지
+own c8 branch-L15: 24.81 [14.47, 35.14] 기준 > 0 지지
+steps c8 branch-L15: 1.96 [-12.35, 16.27] 기준 > 0 미결
+own c8 branch-every: 10.16 [0.59, 19.73] 기준 > 0 지지
+steps c8 branch-every: 7.66 [-4.20, 19.52] 기준 > 0 미결
+own c8 branch-miss-branch: -2.36 [-12.07, 7.34] 기준 > 0 미결
+steps c8 branch-miss-branch: 1.12 [-7.75, 10.00] 기준 > 0 미결
+own c8 branch-thin-L12: 50.77 [37.50, 64.05] 기준 > 0 지지
+steps c8 branch-thin-L12: 18.36 [7.99, 28.74] 기준 > 0 지지
+own c16 branch-L12: 55.02 [47.73, 62.31] 기준 > 0 지지
+steps c16 branch-L12: 29.09 [24.15, 34.02] 기준 > 0 지지
+own c16 branch-L15: 35.85 [26.10, 45.60] 기준 > 0 지지
+steps c16 branch-L15: 13.77 [7.76, 19.77] 기준 > 0 지지
+own c16 branch-every: 7.65 [2.13, 13.17] 기준 > 0 지지
+steps c16 branch-every: 4.26 [-0.69, 9.21] 기준 > 0 미결
+own c16 branch-miss-branch: -7.24 [-13.71, -0.77] 기준 > 0 기각
+steps c16 branch-miss-branch: -0.59 [-7.19, 6.02] 기준 > 0 미결
+own c16 branch-thin-L12: 49.33 [39.53, 59.12] 기준 > 0 지지
+steps c16 branch-thin-L12: 28.36 [22.06, 34.66] 기준 > 0 지지
+own c24 branch-L12: 44.86 [36.15, 53.56] 기준 > 0 지지
+steps c24 branch-L12: 25.20 [18.40, 32.00] 기준 > 0 지지
+own c24 branch-L15: 30.26 [23.98, 36.53] 기준 > 0 지지
+steps c24 branch-L15: 15.38 [9.14, 21.61] 기준 > 0 지지
+own c24 branch-every: 6.63 [0.73, 12.53] 기준 > 0 지지
+steps c24 branch-every: 7.33 [1.01, 13.65] 기준 > 0 지지
+own c24 branch-miss-branch: -3.83 [-6.46, -1.20] 기준 > 0 기각
+steps c24 branch-miss-branch: -1.77 [-8.70, 5.17] 기준 > 0 미결
+own c24 branch-thin-L12: 39.19 [31.08, 47.31] 기준 > 0 지지
+steps c24 branch-thin-L12: 21.57 [15.10, 28.03] 기준 > 0 지지
+steps n16 branch-L12: -10.93 [-16.76, -5.10] 기준 > 0 기각
+weight L12 c24-c8: 17.80 [-3.42, 39.02] 기준 < 0 미결
+weight L15 c24-c8: 104.01 [31.94, 176.09] 기준 < 0 기각
+weight every c24-c8: -22.12 [-101.49, 57.25] 기준 < 0 미결
+weight branch c24-c8: 47.48 [-2.19, 97.15] 기준 < 0 미결
+weight random c24-c8: 35.48 [-23.82, 94.79] 기준 < 0 미결
+weight branch-thin c24-c8: 14.97 [-19.26, 49.20] 기준 < 0 미결
+weight branch-miss c24-c8: 36.94 [-23.54, 97.42] 기준 < 0 미결
+weight branch-thin/L12 c24: 1.10 [0.99, 1.22] 기준 < 1 미결
