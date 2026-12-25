@@ -1,0 +1,51 @@
+맞힌 % / 침묵 %. 시드 평균. 끝은 xor와 외우기에서 켜지는 남는 세포 수 x 한 세포가 켜지는 조합 수(조합 세포를 넣은 회로는 그것을 포함)
+old         xor seen 57/1 xor new 9/4 halves seen 83/11 halves new 71/20 mem seen 47/0 time order 100/0 time gap 89/0 time length 52/2 chain step1 98/2 chain late 79/0 | xor:16x6.4 mem:49x4.3 폭주 {}
+old_sparse  xor seen 44/22 xor new 7/18 halves seen 71/24 halves new 60/34 mem seen 46/0 | xor:68x5.7 mem:86x4.1 폭주 {}
+old_pair    xor seen 60/12 xor new 8/18 halves seen 76/22 halves new 60/36 mem seen 61/0 | xor:393x1.7 mem:406x2.0 폭주 {}
+new         xor seen 58/0 xor new 7/0 halves seen 93/1 halves new 78/3 mem seen 39/11 time order 100/0 time gap 85/0 time length 64/28 chain step1 97/3 chain late 88/3 | xor:3x22.2 mem:2x24.8 폭주 {}
+new_sparse  xor seen 57/0 xor new 6/0 halves seen 91/2 halves new 78/3 mem seen 40/13 | xor:1x15.2 mem:1x13.7 폭주 {}
+new_pair    xor seen 79/0 xor new 4/0 halves seen 96/2 halves new 84/5 mem seen 86/5 | xor:379x1.2 mem:379x1.2 폭주 {}
+
+차례로 배우기. 줄: 묶음, 칸: 첫째~넷째 묶음을 배운 뒤
+old         묶음 1   82   38   17   13
+old         묶음 2   10   77   31   12
+old         묶음 3    6    3   75   36
+old         묶음 4   10    8    8   76
+old_sparse  묶음 1   84   38   16   12
+old_sparse  묶음 2   10   77   30   13
+old_sparse  묶음 3    6    4   76   38
+old_sparse  묶음 4   11    9    8   75
+old_pair    묶음 1   90   45   22   14
+old_pair    묶음 2    8   87   36   12
+old_pair    묶음 3    5    4   89   45
+old_pair    묶음 4   13    8   10   88
+new         묶음 1   73   18   14   18
+new         묶음 2    9   71   14   17
+new         묶음 3    3    4   76   12
+new         묶음 4    8    7    4   73
+new_sparse  묶음 1   73   19   13   18
+new_sparse  묶음 2    9   70   13   16
+new_sparse  묶음 3    3    4   74   13
+new_sparse  묶음 4    6    6    5   75
+new_pair    묶음 1   96   50   41   49
+new_pair    묶음 2    7   98   35   42
+new_pair    묶음 3    3    3   94   41
+new_pair    묶음 4    7    3    4   95
+
+판정. 시드 평균이나 짝차 ±4.5 표준오차
+1 old_sparse xor 처음                            7.3 [-1.9, 16.5] < 50  지지
+1 old_sparse 첫 묶음 끝                           12.2 [-2.8, 27.3] < 30  지지
+1 new_sparse xor 처음                            5.7 [-0.7, 12.2] < 50  지지
+1 new_sparse 첫 묶음 끝                           18.2 [0.1, 36.4] < 30  미결
+2 new halves 처음                               78.4 [64.9, 91.8] > 60  지지
+2 halves 처음 new - old                          7.3 [-17.3, 31.9] > 0  미결
+3 old_pair 첫 묶음 끝                             13.8 [-7.9, 35.5] < 30  미결
+4 첫 묶음 끝 new_pair - old_pair                  35.2 [4.4, 65.9] > 15  미결
+4 첫 묶음 끝 new_pair - new                       31.3 [12.1, 50.4] > 5  지지
+5 외우기 new_pair                                85.7 [79.9, 91.6] > 65  지지
+5 외우기 new_pair - old_pair                     24.5 [17.4, 31.5] > 5  지지
+5 외우기 new_pair - new                          46.7 [34.7, 58.6] > 15  지지
+6 new_pair xor 처음                              3.6 [-2.1, 9.3] < 40  지지
+7 new 순서                                     100.0 [100.0, 100.0] > 90  지지
+7 new 간격                                      84.6 [67.0, 102.1] > 80  미결
+7 new 잇기 4~6째                                 88.3 [77.3, 99.4] > 70  지지
