@@ -1,0 +1,15 @@
+{
+ "arms": {"split": "DUO 1", "one": "DUO 0", "memo": "EXT 0"},
+ "worlds": {
+  "xor": ["WD 1", ["split", "one", "memo"]],
+  "two": ["WD 22", ["split", "one", "memo"]],
+  "three": ["WD 33", ["split", "one", "memo"]],
+  "seq": ["WD 5 SEQ 2", ["split", "one", "memo"]],
+  "gap": ["WD 5 GL 24", ["split", "one", "memo"]],
+  "step": ["WD 6", ["split"]],
+  "hidden": ["WD 66 P3 .4", ["split"]],
+  "proc8": ["WD 8 PRC 8 LEN 8", ["split"]],
+  "proc24": ["WD 8 PRC 24 LEN 16", ["split"]]
+ },
+ "seeds": [190000, 190015]
+}
