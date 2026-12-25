@@ -1,0 +1,15 @@
+{
+ "arms": {
+  "fixed_.2": "LAT 8 HF .2",
+  "fixed_.4": "LAT 8 HF .4",
+  "fixed_.6": "LAT 8 HF .6",
+  "move_.2": "LAT 8 HF .2 KT 3",
+  "move_.6": "LAT 8 HF .6 KT 3",
+  "move_soft": "LAT 8 HF .6 KT 3 SOFT .05",
+  "slow_fixed_.4": "LAT 8 HF .4 ETA .05",
+  "slow_move_.6": "LAT 8 HF .6 KT 3 ETA .05"
+ },
+ "worlds": {"xor": "WD 44", "both": "WD 45", "mem": "WD 5", "proc8": "WD 8"},
+ "all_worlds": ["fixed_.4", "move_.6"],
+ "seeds": [198000, 198011]
+}
