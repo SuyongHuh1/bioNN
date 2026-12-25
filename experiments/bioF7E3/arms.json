@@ -1,0 +1,3 @@
+{"seeds": [198000, 198007],
+ "order4": {"base": "W0 .5", "all": "FIXD 1 ONLY 1 CLR 1 W0 .65", "no_fixed": "ONLY 1 CLR 1 W0 .65", "no_clean": "FIXD 1 W0 .65", "no_w0": "FIXD 1 ONLY 1 CLR 1 W0 .5", "only_fixed": "FIXD 1 W0 .5", "only_clean": "ONLY 1 CLR 1 W0 .5", "only_w0": "W0 .65", "no_fixed_big": "ONLY 1 CLR 1 W0 .65 NS 512 NM 6656"},
+ "wait26": {"base": "W0 .5", "all": "WIN 8 W0 .65 ONLY 1 CLR 1 VOTE 1", "no_win": "W0 .65 ONLY 1 CLR 1 VOTE 1", "no_w0": "WIN 8 W0 .35 ONLY 1 CLR 1 VOTE 1", "no_clean": "WIN 8 W0 .65 VOTE 1", "no_vote": "WIN 8 W0 .65 ONLY 1 CLR 1", "only_win": "WIN 8 W0 .35"}}
