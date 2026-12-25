@@ -1,0 +1,16 @@
+xor  none             겪음   86.8 ±11.8  처음   27.7 ±10.8
+xor  fired            겪음   75.5 ±6.1  처음   57.8 ±16.8
+xor  fired_threshold  겪음   87.1 ±11.2  처음   51.2 ±19.7
+xor  n3               겪음   81.8 ±22.3  처음   66.8 ±19.7
+      처음 fired - none:   30.1 ±16.8
+      처음 fired_threshold - none:   23.4 ±15.3
+      처음 fired - n3:   -9.0 ±13.9
+      처음 fired_threshold - n3:  -15.6 ±18.4
+both none             겪음   97.4 ±4.8  처음   18.0 ±10.2
+both fired            겪음   86.3 ±13.7  처음   44.9 ±23.6
+both fired_threshold  겪음   97.9 ±5.8  처음   42.6 ±13.0
+both n3               겪음   96.9 ±7.8  처음   91.4 ±16.5
+      처음 fired - none:   27.0 ±28.7
+      처음 fired_threshold - none:   24.6 ±13.7
+      처음 fired - n3:  -46.5 ±12.9
+      처음 fired_threshold - n3:  -48.8 ±14.0
