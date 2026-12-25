@@ -1,0 +1,32 @@
+맞힌 % / 침묵 %. 시드 평균
+r2 time order 100/0 time gap 99/0 time length 51/2 chain step1 98/2 chain late 90/1 xor seen 9/88 xor new 2/86 both seen 0/100 both new 0/98 halves seen 11/88 halves new 4/95 mem seen 48/2 | 폭주 {}
+slow_loss time order 100/0 time gap 93/0 time length 53/1 chain step1 97/3 chain late 81/2 xor seen 59/0 xor new 8/3 both seen 26/59 both new 5/49 halves seen 81/14 halves new 70/21 mem seen 49/0 | 폭주 {}
+loss_.25 chain step1 94/5 chain late 67/2 halves seen 80/2 halves new 73/9 | 폭주 {}
+loss_.5 chain step1 98/2 chain late 86/1 halves seen 66/30 halves new 53/42 | 폭주 {}
+
+차례로 배우기. 줄: 묶음, 칸: 첫째~넷째 묶음을 배운 뒤
+r2         묶음 1   64   28   11   13
+r2         묶음 2    9   62   24   14
+r2         묶음 3    9   11   74   31
+r2         묶음 4    9   10    9   66
+slow_loss  묶음 1   75   35   15   14
+slow_loss  묶음 2   11   74   33   13
+slow_loss  묶음 3   10   11   89   29
+slow_loss  묶음 4    8   11   11   78
+
+판정. 시드 평균이나 짝차 ±4.5 표준오차
+1 r2 halves 처음                               4.2 [-2.2, 10.5] < 30  지지
+2 slow_loss halves 처음                       69.8 [50.6, 89.0] > 60  미결
+2 slow_loss halves 겪음 - 처음                  11.0 [-1.9, 23.9] < 15  미결
+3 r2 xor 처음                                  2.3 [-3.4, 8.1] < 40  지지
+3 slow_loss xor 처음                           8.1 [-1.2, 17.3] < 40  지지
+4 slow_loss both 처음                          4.9 [-0.7, 10.5] < 20  지지
+5 r2 외우기 32                                 48.3 [38.5, 58.1] < 70  지지
+5 slow_loss 외우기 32                          48.5 [38.7, 58.3] < 70  지지
+6 r2 첫 묶음: 바로 뒤 - 끝                         51.0 [28.4, 73.6] > 20  지지
+6 slow_loss 첫 묶음: 바로 뒤 - 끝                  61.2 [30.9, 91.5] > 20  지지
+7 slow_loss 순서                             100.0 [100.0, 100.0] > 90  지지
+7 slow_loss 간격                              92.6 [80.0, 105.2] > 90  미결
+7 slow_loss 잇기 4~6째                         81.1 [68.5, 93.7] > 60  지지
+8 loss_.25 halves 처음                        72.7 [54.9, 90.4] > 40  지지
+8 loss_.5 halves 처음                         52.9 [31.5, 74.2] > 40  미결
