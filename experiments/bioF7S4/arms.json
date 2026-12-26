@@ -1,0 +1,3 @@
+{"seeds": [470000, 470015],
+ "circuits": {"S3": "", "S3_FA": "FA .3", "unwired": "spare 300 FA .3", "relay": "spare 300 INW .8 INP .1 FA .3", "relay_branch": "spare 300 INW .8 INP .1 FA .3 BR 1 TB 8 BT 5.16 PT 6 PR 200 PG .065", "relay_delay": "spare 300 INW .8 INP .1 FA .3 DLR .003"},
+ "tasks": ["late16", "late24", "late32", "late40", "late48", "xor44", "mem32", "joint", "noise", "path3", "chain", "time"], "gaps": [10, 14, 20]}
