@@ -7,6 +7,6 @@ def go(j):
     s,c,w=j;o=subprocess.run([sys.argv[1],str(s)]+f"{K['worlds'][w]} {K['common']} {K['circuits'][c]} CAP 256".split(),capture_output=True,text=True,check=True).stdout
     t=''.join(f'{c},{w},'+','.join(l.split(',')[:7])+','+l.split(',')[7]+','+l.split(',')[-1]+'\n' for l in o.splitlines() if l.split(',')[3] in('64','256'))
     with open(part,'a') as f:f.write(t)
-J=[(s,c,w) for s in range(S[0],S[1]+1) for c in K['circuits'] for w inK['ablation'].get(c,K['worlds']) if (c,w,str(s)) not in done]
+J=[(s,c,w) for s in range(S[0],S[1]+1) for c in K['circuits'] for w in K['ablation'].get(c,K['worlds']) if (c,w,str(s)) not in done]
 with ThreadPoolExecutor(os.cpu_count()) as e:list(e.map(go,J))
 open(out,'w').write('circuit,world,seed,wiring,task,limit,part,a,b,cells,links\n'+''.join(sorted(open(part))))
