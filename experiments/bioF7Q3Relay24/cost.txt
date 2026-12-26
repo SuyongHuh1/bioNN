@@ -1,0 +1,7 @@
+A cells contacts 0 0 dropped 0
+B cells contacts 1 2 dropped 0
+C cells contacts 2 4 dropped 0
+D cells contacts 3 42 dropped 0
+E cells contacts 2 10 dropped 0
+F cells contacts 3 51 dropped 21
+G cells contacts 4 84 dropped 0
