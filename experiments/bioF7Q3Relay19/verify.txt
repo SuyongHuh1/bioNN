@@ -1,0 +1,4 @@
+matched writes 16 2 2048 exact / duplicates collapsed 1997 1999
+matched writes 64 1 2048 exact / duplicates collapsed 2003 2003
+64x1 paired pp SE -0.067138671875 0.04158341044653266
+16x2 paired pp SE -0.115966796875 0.046737865790315386
