@@ -3,7 +3,7 @@
 #include <bits/stdc++.h>
 using namespace std;typedef unsigned long long u64;
 struct Burst{};
-inline map<string,double> P{{"PN",3},{"RD",120},{"LOOK",0},{"INW",0},{"INP",.1},{"INR",-1},{"IND",0},{"SP",1},{"SPE",1},{"EVEN",0},{"SEND",0},{"NEAR",0},{"DN",8},{"OV",0},{"JT",0},{"extra",0},{"spare",0},{"NEWR",0},{"EP",0},{"FA",0},{"TF",31.53},{"NOI",0},{"SCI",.5},{"CUTA",0},{"GT",7},{"DLY",1},{"direct",0},{"SZ",48},{"TH",1.351},{"W0",.03523},{"ETA",.09667},{"TX",1.815},{"PAY",.02291},{"HR",.02848},{"HP",.004726},{"HX",2},{"GI",1.156},{"VT",6},{"ES",.9},{"DM",19},{"TA",6.33},{"SC",.5}};
+inline map<string,double> P{{"PN",3},{"CX",0},{"DT",0},{"PL",0},{"RD",120},{"LOOK",0},{"INW",0},{"INP",.1},{"INR",-1},{"IND",0},{"SP",1},{"SPE",1},{"EVEN",0},{"SEND",0},{"NEAR",0},{"DN",8},{"OV",0},{"JT",0},{"extra",0},{"spare",0},{"NEWR",0},{"EP",0},{"FA",0},{"TF",31.53},{"NOI",0},{"SCI",.5},{"CUTA",0},{"GT",7},{"DLY",1},{"direct",0},{"SZ",48},{"TH",1.351},{"W0",.03523},{"ETA",.09667},{"TX",1.815},{"PAY",.02291},{"HR",.02848},{"HP",.004726},{"HX",2},{"GI",1.156},{"VT",6},{"ES",.9},{"DM",19},{"TA",6.33},{"SC",.5}};
 constexpr int NI=120,R=128;
 struct State{vector<float> pr,w,v,fa,ad,buf,vi,bi;vector<__uint128_t> h;mt19937 g;int t=0;float S=0;double ema=0;};
 inline float U(mt19937&g){return g()/4294967296.f;}
@@ -15,11 +15,15 @@ struct Net{
   s0.w.resize(N*N);d.resize(N*N);on.assign(N*N,1);lk.resize(N);wi.resize(N*NI);s0.v.assign(N,0);s0.fa.assign(N,0);s0.pr.assign(N,0);s0.ad.assign(N,0);s0.buf.assign(R*N,0);s0.vi.assign(NI,0);s0.bi.assign(R*NI,0);s0.h.assign(N,0);
   for(auto&w:s0.w)w=W0*2*U(g);for(auto&x:d)x=1+g()%19;
   mt19937 q0(seed+31337);for(int i=0;i<N;i++){s0.w[i*N+i]=0;float u=U(g);lk[i]=extra?exp(-1/(6.*pow(6.68/6.,u))):exp(-1/P["TA"]);int m=P["DLY"];if(m==1)fill_n(d.begin()+i*N,N,1+(int)(fmod(i*.6180339887,1.)*DM));if(m==2)fill_n(d.begin()+i*N,N,1+((37*i)%580)%DM);if(m==3)fill_n(d.begin()+i*N,N,1+q0()%DM);if(m==4)fill_n(d.begin()+i*N,N,1+((37*i)%N)%DM);if(m==0)for(int j=0;j<N;j++)d[i*N+j]=1+q0()%DM;}
+  // 먼 연결일수록 드묾. DT: 걸리는 시간이 지수로 드물어지는 빠르기, PL: 거듭제곱(1/d^PL). 끝은 DM
+  if(P["DT"]>0||P["PL"]>0){vector<double> cu(DM+1,0);for(int k=1;k<=DM;k++)cu[k]=cu[k-1]+(P["DT"]>0?exp(-(k-1)/P["DT"]):pow(k,-P["PL"]));mt19937 qd(seed*41+11);for(auto&x:d){double u=qd()/4294967296.*cu[DM];int k=1;while(k<DM&&cu[k]<=u)k++;x=k;}}
   rch.assign(N,DM);mt19937 qn(seed*13+77);if(P["NEAR"]>0)for(int j=0;j<N;j++)if(U(qn)<P["NEAR"]){rch[j]=P["DN"];for(int i=0;i<N;i++)d[i*N+j]=1+qn()%(int)P["DN"];}
   if(P["EVEN"]>0)for(int j=0;j<N;j++){const int m=max(1,(int)(P["EVEN"]+U(qn)*(DM+1-P["EVEN"])));rch[j]=m;for(int i=0;i<N;i++)(P["SEND"]?d[j*N+i]:d[i*N+j])=1+qn()%m;}
   mem.assign(N,0);for(int i=0;i<N;i++)if(i/SZ<min(ch,64))mem[i]=1ull<<(i/SZ);if(P["OV"]>0){int nS=0;for(int r:role)nS+=r==0;for(int i=0;i<nS*SZ;i++)mem[i]=0;for(int c=0;c<nS;c++)for(int k=0;k<SZ;k++){int i=c*SZ+k;if(U(qn)<P["OV"])do i=qn()%(nS*SZ);while(i/SZ==c||mem[i]>>c&1);mem[i]|=1ull<<c;}} // 겹치는 자극: 세포의 일부를 다른 자극과 나눔
   for(float&w:wi)w=2*U(g);mt19937 q(seed*31+7);mt19937 qs(seed*17+3);auto kind=[&](int i){return i/SZ<ch?role[i/SZ]:2;};
   for(int j=0;j<N*N;j++){bool cut=U(q)>=.7865f&&extra;if(P["SP"]<1&&U(qs)>=P["SP"])cut=1;if(P["CUTA"]>0&&j/N<P["CUTA"]*SZ)cut=1;if(P["direct"]&&!(kind(j/N)==0&&kind(j%N)==1))cut=1;if(cut)on[j]=0,s0.w[j]=0;}
+  // 진단: A에서 나가는 연결을 어디로 가느냐로 나눠 처음부터 끊음. 1 A->g, 2 A->B, 4 A->결과, 8 A끼리, 16 g->결과, 32 P->k
+  if(int m=P["CX"])for(int j=0;j<N*N;j++){int a=j/N/SZ,b=j%N/SZ;bool A=a<8;if((m&1&&A&&(b==12||b==13))||(m&2&&A&&b>=8&&b<12)||(m&4&&A&&b>=18)||(m&8&&A&&b<8)||(m&16&&(a==12||a==13)&&b>=18)||(m&32&&(a==14||a==15)&&b==17))on[j]=0,s0.w[j]=0;}
   // 태어날 때부터 이어진 안쪽: 자극과 안쪽 세포가 안쪽 세포에 성기게, 세게 이어져 있다. 그 뒤로는 같은 규칙으로 바뀐다
   if(P["INW"]>0){mt19937 qi(seed*23+9);const double rw=P["INR"]<0?P["INW"]:P["INR"];for(int j=0;j<N*N;j++){int a=j/N,b=j%N;if(a==b||kind(b)!=2||kind(a)==1)continue;if(U(qi)<P["INP"])s0.w[j]=(kind(a)==2?rw:P["INW"])*2*U(qi),on[j]=1;}if(P["IND"]>0)for(int j=0;j<N*N;j++)if(kind(j/N)==2&&kind(j%N)==2)d[j]=1+qi()%(int)P["IND"];}}
  void step(State&s,u64 ext,bool learn,vector<int>&f)const{

@@ -1,0 +1,6 @@
+{"seeds": [450000, 450023], "gaps": [10, 12, 14, 17, 20],
+ "circuits": {"R10": "", "same12": "NEAR 1 DN 12", "same16": "NEAR 1 DN 16", "same20": "NEAR 1 DN 20", "hear": "EVEN 5",
+  "near": "DT 8 DM 40", "near_F": "DT 8 DM 40 FA .3", "same16_F": "NEAR 1 DN 16 FA .3",
+  "R10_96": "SZ 96 SC 2.1 SCI .3", "same16_96": "NEAR 1 DN 16 SZ 96 SC 2.1 SCI .3", "near_96": "DT 8 DM 40 SZ 96 SC 2.1 SCI .3"},
+ "diagnosis": {"gaps": [10, 14], "circuits": {"cut_g": "CX 1", "cut_BY": "CX 6"}},
+ "battery": {"seeds": [450000, 450011], "circuits": ["R10", "near", "near_F", "R10_96", "near_96"], "tasks": ["xor44", "mem32", "joint", "late16", "noise", "path3", "chain", "hold84", "seq32"]}}
