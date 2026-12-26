@@ -39,7 +39,7 @@ struct Net{
     s.br[i]=s.br[i]*kB+in;short&l=s.pl[i];if(l>0){s.v[i]+=TH*PG;if(--l==0)l=-PR,s.br[i]=0;}else if(l<0)l++;else if(s.br[i]>=BT)l=PT;}
    if(ext&mem[i])s.v[i]+=TH*ES*(.5f+U(s.g));s.fa[i]*=kF;s.ad[i]=max(.2f-TH,s.ad[i]-HR*HP);if(s.v[i]>=TH+s.fa[i]+s.ad[i]+s.S){if(mute&&(*mute)[i])s.v[i]=0;else f.push_back(i);}}
   for(int i:f){s.v[i]=0;s.fa[i]+=extra?.2f:FA;s.ad[i]=min(HX,s.ad[i]+HR);s.h[i]|=1;}if(extra)s.S+=.01503f*f.size()/580*10;
-  if(learn)for(int i:f){const float er=EP>0?max(0.f,1-(i>=IN0&&EPI>=0?EPI:EP)*max(0.f,s.pr[i]/max(.2f,TH+s.ad[i]-HR+s.S)-EO)):1;s.pr[i]=0;for(int p=0;p<N;p++){int j=p*N+i;if(i==p||!on[j])continue;__uint128_t m=s.h[p]>>s.du[j];float x=0;if((u64)m){const int k=__builtin_ctzll((u64)m);x=X[k];if(AGE>0&&AGL)x*=(p>=N2?fac2:fac)[min(255,k+s.du[j])];}if(DLR>0){ // 일찍 닿은 연결은 느려지고, 켜진 뒤에야 닿을 연결은 빨라진다
+  if(learn)for(int i:f){const float er=EP>0?max(0.f,1-(i>=IN0&&EPI>=0?EPI:EP)*max(0.f,s.pr[i]/max(.2f,TH+s.ad[i]-HR+s.S)-EO)):1;s.pr[i]=0;for(int p=0;p<N;p++){int j=p*N+i;if(i==p||!on[j])continue;__uint128_t m=s.h[p]>>s.du[j];float x=0;if((u64)m){const int k=__builtin_ctzll((u64)m);x=X[k];if(AGE>0&&AGL)x*=(p>=N2?fac2[min(255,k+s.du[j])]:fac[min(255,k+s.du[j])]);}if(DLR>0){ // 일찍 닿은 연결은 느려지고, 켜진 뒤에야 닿을 연결은 빨라진다
      const __uint128_t g=s.h[p]&((((__uint128_t)1)<<s.du[j])-1);const int k=(u64)m?__builtin_ctzll((u64)m):99;float q=0;if(k<8)q=k;else if(g){const int a=g>>64?127-__builtin_clzll((u64)(g>>64)):63-__builtin_clzll((u64)g);const int late=s.du[j]-a;if(late<8)q=-late;}
      if(q!=0){s.df[j]=min((float)DMX,max(1.f,s.df[j]+DLR*q));s.du[j]=(unsigned char)(s.df[j]+.5f);}}
     s.w[j]+=NEWR?ETA*er*x*(1-s.w[j]):ETA*er*(x-s.w[j]);}}
