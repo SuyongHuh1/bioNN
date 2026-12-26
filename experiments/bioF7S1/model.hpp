@@ -1,0 +1,29 @@
+// 부품 넷짜리 회로와 Q3Base1을 한 코드로. extra를 켜면 Q3Base1의 부품(피로, 느린 억제, 잡음, 새는 빠르기의 차이, 성긴 연결)이 모두 돌아온다
+#pragma once
+#include <bits/stdc++.h>
+using namespace std;typedef unsigned long long u64;
+struct Burst{};
+inline map<string,double> P{{"extra",0},{"spare",0},{"NEWR",0},{"EP",0},{"FA",0},{"TF",31.53},{"NOI",0},{"SCI",.5},{"CUTA",0},{"GT",7},{"DLY",1},{"direct",0},{"SZ",48},{"TH",1.351},{"W0",.03523},{"ETA",.09667},{"TX",1.815},{"PAY",.02291},{"HR",.02848},{"HP",.004726},{"HX",2},{"GI",1.156},{"VT",6},{"ES",.9},{"DM",19},{"TA",6.33},{"SC",.5}};
+constexpr int NI=120,R=128;
+struct State{vector<float> pr,w,v,fa,ad,buf,vi,bi;vector<__uint128_t> h;mt19937 g;int t=0;float S=0;double ema=0;};
+inline float U(mt19937&g){return g()/4294967296.f;}
+struct Net{
+ int N,SZ,DM;vector<unsigned char> d,on;vector<float> lk,wi;float X[128];State s0;bool extra;
+ // role: 0 자극, 1 결과, 2 남는 세포
+ Net(int seed,int ch,const vector<int>& role){SZ=P["SZ"];DM=P["DM"];extra=P["extra"];N=ch*SZ+(int)P["spare"];const float W0=P["W0"];
+  auto&g=s0.g;g.seed(seed*977+5);for(int k=0;k<128;k++)X[k]=exp(-k/P["TX"]);
+  s0.w.resize(N*N);d.resize(N*N);on.assign(N*N,1);lk.resize(N);wi.resize(N*NI);s0.v.assign(N,0);s0.fa.assign(N,0);s0.pr.assign(N,0);s0.ad.assign(N,0);s0.buf.assign(R*N,0);s0.vi.assign(NI,0);s0.bi.assign(R*NI,0);s0.h.assign(N,0);
+  for(auto&w:s0.w)w=W0*2*U(g);for(auto&x:d)x=1+g()%19;
+  mt19937 q0(seed+31337);for(int i=0;i<N;i++){s0.w[i*N+i]=0;float u=U(g);lk[i]=extra?exp(-1/(6.*pow(6.68/6.,u))):exp(-1/P["TA"]);int m=P["DLY"];if(m==1)fill_n(d.begin()+i*N,N,1+(int)(fmod(i*.6180339887,1.)*DM));if(m==2)fill_n(d.begin()+i*N,N,1+((37*i)%580)%DM);if(m==3)fill_n(d.begin()+i*N,N,1+q0()%DM);if(m==4)fill_n(d.begin()+i*N,N,1+((37*i)%N)%DM);if(m==0)for(int j=0;j<N;j++)d[i*N+j]=1+q0()%DM;}
+  for(float&w:wi)w=2*U(g);mt19937 q(seed*31+7);auto kind=[&](int i){return i/SZ<ch?role[i/SZ]:2;};
+  for(int j=0;j<N*N;j++){bool cut=U(q)>=.7865f&&extra;if(P["CUTA"]>0&&j/N<P["CUTA"]*SZ)cut=1;if(P["direct"]&&!(kind(j/N)==0&&kind(j%N)==1))cut=1;if(cut)on[j]=0,s0.w[j]=0;}}
+ void step(State&s,u64 ext,bool learn,vector<int>&f)const{
+  static const float TH=P["TH"],ETA=P["ETA"],PAY=P["PAY"],HR=P["HR"],HP=P["HP"],HX=P["HX"],GI=P["GI"],VT=P["VT"],ES=P["ES"],SC=P["SC"],EP=P["EP"],FA=P["FA"],kF=exp(-1/P["TF"]),SCI=P["SCI"],NOI=P["NOI"];static const bool NEWR=P["NEWR"];
+  int sl=s.t%R;float ih=0;for(int k=0;k<NI;k++){float&a=s.bi[sl*NI+k];s.vi[k]=s.vi[k]*.6f+a;a=0;if(s.vi[k]>=VT)s.vi[k]=0,ih+=GI;}
+  f.clear();s.S*=float(exp(-1./65.49));const float noise=extra?.02f:NOI;
+  for(int i=0;i<N;i++){s.h[i]<<=1;float in=s.buf[sl*N+i];s.buf[sl*N+i]=0;if(EP>0)s.pr[i]=s.pr[i]*lk[i]+in;s.v[i]=s.v[i]*lk[i]+in-ih+noise*(2*U(s.g)-1)*2;if(s.v[i]<-TH)s.v[i]=-TH;int c=i/SZ;if(c<64&&(ext>>c&1))s.v[i]+=TH*ES*(.5f+U(s.g));s.fa[i]*=kF;s.ad[i]=max(.2f-TH,s.ad[i]-HR*HP);if(s.v[i]>=TH+s.fa[i]+s.ad[i]+s.S)f.push_back(i);}
+  for(int i:f){s.v[i]=0;s.fa[i]+=extra?.2f:FA;s.ad[i]=min(HX,s.ad[i]+HR);s.h[i]|=1;}if(extra)s.S+=.01503f*f.size()/580*10;
+  if(learn)for(int i:f){const float er=EP>0?max(0.f,1-EP*s.pr[i]/max(.2f,TH+s.ad[i]-HR+s.S)):1;s.pr[i]=0;for(int p=0;p<N;p++){int j=p*N+i;if(i==p||!on[j])continue;__uint128_t m=s.h[p]>>d[j];float x=0;if((u64)m)x=X[__builtin_ctzll((u64)m)];s.w[j]+=NEWR?ETA*er*x*(1-s.w[j]):ETA*er*(x-s.w[j]);}}
+  for(int i:f){float*w=&s.w[i*N];for(int q=0;q<N;q++)s.buf[((s.t+d[i*N+q])%R)*N+q]+=w[q]*SC;for(int k=0;k<NI;k++)s.bi[(s.t+1)%R*NI+k]+=wi[i*NI+k]*SCI;if(learn)for(int q=0;q<N;q++)w[q]*=1-PAY;}
+  s.t++;s.ema+=.002*(f.size()-s.ema);if(s.ema>max(.12*N,69.))throw Burst{};}
+};
