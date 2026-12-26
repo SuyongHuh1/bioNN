@@ -1,0 +1,6 @@
+{"mem":"WD 6 PRE 1 DP .8 GL .2 NE 1000","self":"FL 1 W0 .02 KS 30 WS .8 HM 3 LO -5 HR .02 TGT .0005",
+"part1":{"none":"","pair3":"ORA 3","impure_.03":"ORA 3 OQ .03","impure_.1":"ORA 3 OQ .1","few_.4":"ORA 3 OC .4","late":"ORA 3 OAT 12","jitter":"ORA 3 OJ 3","self":"self","self_inh":"self LI 1 IM 1 IF 1"},
+"q2":"WD 3 TH 1.327 W0 0.03405 GI 1.156 ETA 0.173 TX 3.333 FA 0.2625 TF 37.23 HP 0.005106 HR 0.1 TA 3.423 TB 6.256 PC 0.7865 NOI 0.02 DP 0.0583 GL 0.01652 TS 55.93 DM 9.981",
+"cap":"HX .8 HP .0025 DP .015 GI .8 ETA .1 HR .05 NOI .08",
+"part2":{"q2_A4_x1":[4,1,""],"q2_A4_x4":[4,4,""],"q2_A8_x1":[8,1,""],"q2_A8_x4":[8,4,""],"cap_A2_x4":[2,4,"cap"],"cap_A4_x4":[4,4,"cap"],"cap_A8_x1":[8,1,"cap"],"cap_A8_x4":[8,4,"cap"],"cap_A8_x4_cut":[8,4,"cap CUT 1"]},
+"seeds1":[230000,230011],"seeds2":[230100,230115]}
