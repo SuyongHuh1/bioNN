@@ -1,0 +1,4 @@
+{"seeds": [440000, 440015],
+ "circuits": {"R10": "", "same16": "NEAR 1 DN 16", "same20": "NEAR 1 DN 20", "hear": "EVEN 5", "send": "EVEN 3 SEND 1"},
+ "tasks": {"g7": "sitE", "g10": "sitE GT 10", "g14": "sitE GT 14", "g17": "sitE GT 17", "g20": "sitE GT 20", "g30": "sitE GT 30", "hold": "hold84", "path3": "path3", "chain": "chain", "xor": "xor44", "mem": "mem32", "joint": "joint", "late16": "late16", "noise": "noise", "jitter2": "xor44 JT 2", "jitter4": "xor44 JT 4", "overlap25": "xor44 OV .25", "overlap50": "xor44 OV .5"},
+ "extra": {"echo": ["spare 200 INW .5 INP .2", ["late32", "xor44"]], "R10_late32": ["", ["late32"]]}}
