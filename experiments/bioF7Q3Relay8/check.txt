@@ -1,0 +1,12 @@
+460000 E 0 W 96 91 2 matched
+460000 E 0 H 64 43 5 matched
+460000 E 0 Q 60 60 0 matched
+460000 E 1 W 96 91 1 matched
+460000 E 1 H 64 50 2 matched
+460000 E 1 Q 60 60 0 matched
+486000 R 0 W 96 84 0 matched
+486000 R 0 H 64 24 0 matched
+486000 R 0 Q 60 38 0 matched
+486000 R 1 W 96 84 0 matched
+486000 R 1 H 64 23 0 matched
+486000 R 1 Q 60 48 0 matched
