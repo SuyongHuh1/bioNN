@@ -1,0 +1,3 @@
+{"seeds": [460000, 460023], "gaps": [10, 12, 14, 17, 20],
+ "circuits": {"R10": "", "near": "DT 8 DM 40", "event": "AGE .5 SC 8", "event_F": "AGE .5 SC 6.9 FA .3", "time": "AGE .5 AGT .1 SC 8", "signal": "AGE .5 SC 8 AGL 0", "trace": "AGE .5 AGD 0"},
+ "battery": {"circuits": ["R10", "event", "event_F", "time"], "tasks": ["xor44", "mem32", "joint", "late16", "noise", "path3", "chain", "hold84", "seq32"]}}
