@@ -10,7 +10,7 @@ def job(k):
         l=x.split(',')
         if k==14 and l[2] in ['early','late','buf']:
             v=list(map(int,l[3:]));res[l[0],l[1],l[2]]=(sum(v[:10]),sum(v[10:]))
-        if k==15 and l[3] in ['base','all']:res[l[0],l[1],'buf' if l[3]=='all' else 'early' if l[2]=='5' else 'late']=tuple(map(int,l[4:]))
+        if k==15 and len(l)==6 and l[3] in ['base','all']:res[l[0],l[1],'buf' if l[3]=='all' else 'early' if l[2]=='5' else 'late']=tuple(map(int,l[4:]))
     return res
 with cf.ThreadPoolExecutor(2) as pool:a,b=pool.map(job,[14,15])
 assert len(a)==len(b)==384
