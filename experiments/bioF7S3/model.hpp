@@ -3,7 +3,7 @@
 #include <bits/stdc++.h>
 using namespace std;typedef unsigned long long u64;
 struct Burst{};
-inline map<string,double> P{{"PN",3},{"AGE",0},{"CX",0},{"DT",0},{"PL",0},{"RD",120},{"LOOK",0},{"INW",0},{"INP",.1},{"INR",-1},{"IND",0},{"SP",1},{"SPE",1},{"EVEN",0},{"SEND",0},{"NEAR",0},{"DN",8},{"OV",0},{"JT",0},{"extra",0},{"spare",0},{"NEWR",0},{"EP",0},{"FA",0},{"TF",31.53},{"NOI",0},{"SCI",.5},{"CUTA",0},{"GT",7},{"DLY",1},{"direct",0},{"SZ",48},{"TH",1.351},{"W0",.03523},{"ETA",.09667},{"TX",1.815},{"PAY",.02291},{"HR",.02848},{"HP",.004726},{"HX",2},{"GI",1.156},{"VT",6},{"ES",.9},{"DM",19},{"TA",6.33},{"SC",.5}};
+inline map<string,double> P{{"PN",3},{"AGE",0},{"AGT",0},{"AGD",1},{"AGL",1},{"CX",0},{"DT",0},{"PL",0},{"RD",120},{"LOOK",0},{"INW",0},{"INP",.1},{"INR",-1},{"IND",0},{"SP",1},{"SPE",1},{"EVEN",0},{"SEND",0},{"NEAR",0},{"DN",8},{"OV",0},{"JT",0},{"extra",0},{"spare",0},{"NEWR",0},{"EP",0},{"FA",0},{"TF",31.53},{"NOI",0},{"SCI",.5},{"CUTA",0},{"GT",7},{"DLY",1},{"direct",0},{"SZ",48},{"TH",1.351},{"W0",.03523},{"ETA",.09667},{"TX",1.815},{"PAY",.02291},{"HR",.02848},{"HP",.004726},{"HX",2},{"GI",1.156},{"VT",6},{"ES",.9},{"DM",19},{"TA",6.33},{"SC",.5}};
 constexpr int NI=120,R=128;
 struct State{double G=1,e=0;/*AGE: 가는 중인 신호의 배율과 지금까지 터진 억제의 합*/vector<float> eh;vector<float> pr,w,v,fa,ad,buf,vi,bi;vector<__uint128_t> h;mt19937 g;int t=0;float S=0;double ema=0;};
 inline float U(mt19937&g){return g()/4294967296.f;}
@@ -27,15 +27,15 @@ struct Net{
   // 태어날 때부터 이어진 안쪽: 자극과 안쪽 세포가 안쪽 세포에 성기게, 세게 이어져 있다. 그 뒤로는 같은 규칙으로 바뀐다
   if(P["INW"]>0){mt19937 qi(seed*23+9);const double rw=P["INR"]<0?P["INW"]:P["INR"];for(int j=0;j<N*N;j++){int a=j/N,b=j%N;if(a==b||kind(b)!=2||kind(a)==1)continue;if(U(qi)<P["INP"])s0.w[j]=(kind(a)==2?rw:P["INW"])*2*U(qi),on[j]=1;}if(P["IND"]>0)for(int j=0;j<N*N;j++)if(kind(j/N)==2&&kind(j%N)==2)d[j]=1+qi()%(int)P["IND"];}}
  void step(State&s,u64 ext,bool learn,vector<int>&f)const{
-  static const float TH=P["TH"],ETA=P["ETA"],PAY=P["PAY"],HR=P["HR"],HP=P["HP"],HX=P["HX"],GI=P["GI"],VT=P["VT"],ES=P["ES"],SC=P["SC"]*pow(P["SP"],-P["SPE"]),EP=P["EP"],FA=P["FA"],kF=exp(-1/P["TF"]),SCI=P["SCI"],NOI=P["NOI"],AGE=P["AGE"];static const bool NEWR=P["NEWR"];
+  static const float TH=P["TH"],ETA=P["ETA"],PAY=P["PAY"],HR=P["HR"],HP=P["HP"],HX=P["HX"],GI=P["GI"],VT=P["VT"],ES=P["ES"],SC=P["SC"]*pow(P["SP"],-P["SPE"]),EP=P["EP"],FA=P["FA"],kF=exp(-1/P["TF"]),SCI=P["SCI"],NOI=P["NOI"],AGE=P["AGE"],AGT=P["AGT"]/*대조: 사건 대신 틱마다 이만큼 낡음*/;static const bool AGD=P["AGD"],AGL=P["AGL"];/*대조: 보내는 신호만, 배움의 흔적만*/static const bool NEWR=P["NEWR"];
   int sl=s.t%R;float ih=0;for(int k=0;k<NI;k++){float&a=s.bi[sl*NI+k];s.vi[k]=s.vi[k]*.6f+a;a=0;if(s.vi[k]>=VT)s.vi[k]=0,ih+=GI;}
   // 신호는 시간이 아니라 사건으로 낡는다. 억제 세포가 터진 만큼 가는 중이던 신호가 모두 같은 비율로 옅어진다. 지금 닿는 신호는 이번 틱의 억제를 겪지 않는다
-  float inv=1,fac[256];if(AGE>0){const double e0=s.e;inv=1/s.G;const double fr=ih/GI/NI;s.e+=fr;s.G*=exp(AGE*fr);s.eh[s.t&255]=s.e;if(learn)for(int a=0;a<256;a++)fac[a]=a?exp(-AGE*max(0.,e0-s.eh[(s.t-a)&255])):1;}
+  float inv=1,fac[256];if(AGE>0){const double e0=s.e;inv=AGD?1/s.G:1;const double fr=AGT>0?AGT:ih/GI/NI;s.e+=fr;s.G*=exp(AGE*fr);s.eh[s.t&255]=s.e;if(learn)for(int a=0;a<256;a++)fac[a]=a?exp(-AGE*max(0.,e0-s.eh[(s.t-a)&255])):1;}
   f.clear();s.S*=float(exp(-1./65.49));const float noise=extra?.02f:NOI;
   for(int i=0;i<N;i++){s.h[i]<<=1;float in=s.buf[sl*N+i]*inv;s.buf[sl*N+i]=0;if(EP>0)s.pr[i]=s.pr[i]*lk[i]+in;s.v[i]=s.v[i]*lk[i]+in-ih+noise*(2*U(s.g)-1)*2;if(s.v[i]<-TH)s.v[i]=-TH;if(ext&mem[i])s.v[i]+=TH*ES*(.5f+U(s.g));s.fa[i]*=kF;s.ad[i]=max(.2f-TH,s.ad[i]-HR*HP);if(s.v[i]>=TH+s.fa[i]+s.ad[i]+s.S){if(mute&&(*mute)[i])s.v[i]=0;else f.push_back(i);}}
   for(int i:f){s.v[i]=0;s.fa[i]+=extra?.2f:FA;s.ad[i]=min(HX,s.ad[i]+HR);s.h[i]|=1;}if(extra)s.S+=.01503f*f.size()/580*10;
-  if(learn)for(int i:f){const float er=EP>0?max(0.f,1-EP*s.pr[i]/max(.2f,TH+s.ad[i]-HR+s.S)):1;s.pr[i]=0;for(int p=0;p<N;p++){int j=p*N+i;if(i==p||!on[j])continue;__uint128_t m=s.h[p]>>d[j];float x=0;if((u64)m){const int k=__builtin_ctzll((u64)m);x=X[k];if(AGE>0)x*=fac[min(255,k+d[j])];}s.w[j]+=NEWR?ETA*er*x*(1-s.w[j]):ETA*er*(x-s.w[j]);}}
-  const float sg=SC*(AGE>0?s.G:1);
+  if(learn)for(int i:f){const float er=EP>0?max(0.f,1-EP*s.pr[i]/max(.2f,TH+s.ad[i]-HR+s.S)):1;s.pr[i]=0;for(int p=0;p<N;p++){int j=p*N+i;if(i==p||!on[j])continue;__uint128_t m=s.h[p]>>d[j];float x=0;if((u64)m){const int k=__builtin_ctzll((u64)m);x=X[k];if(AGE>0&&AGL)x*=fac[min(255,k+d[j])];}s.w[j]+=NEWR?ETA*er*x*(1-s.w[j]):ETA*er*(x-s.w[j]);}}
+  const float sg=SC*(AGE>0&&AGD?s.G:1);
   for(int i:f){float*w=&s.w[i*N];for(int q=0;q<N;q++)s.buf[((s.t+d[i*N+q])%R)*N+q]+=w[q]*sg;for(int k=0;k<NI;k++)s.bi[(s.t+1)%R*NI+k]+=wi[i*NI+k]*SCI;if(learn)for(int q=0;q<N;q++)w[q]*=1-PAY;}
   if(s.G>1e12){const float k=1/s.G;for(auto&x:s.buf)x*=k;s.G=1;}
   s.t++;s.ema+=.002*(f.size()-s.ema);if(s.ema>max(.12*N,69.))throw Burst{};}
