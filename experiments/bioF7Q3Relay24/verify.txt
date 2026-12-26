@@ -1,0 +1,3 @@
+delta reachable_states 13 245
+delta reachable_states 14 344
+192 test streams matched
