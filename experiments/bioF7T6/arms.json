@@ -1,0 +1,4 @@
+{"seeds": [206000, 206007],
+ "common": "WD 10 PRC 24 LEN 16 XW 5 XM 8 W0 .5 KO 1 NS 32 NM 5504 FULL 1 OP 2 TAPR 5 WIN 2 NW 52 GB .3 AD .5 FR 1 CAP 256 DIAG 3",
+ "circuits": {"drop": "TASK 2", "drop_rest4": "TASK 2 REST 4", "drop_rest": "TASK 2 REST 40", "t4_drop": "TASK 2 GB .1 AD 0 FR 3", "t4_drop_rest": "TASK 2 GB .1 AD 0 FR 3 REST 40",
+  "mem_rest": "TASK 1 REST 40", "proc_rest": "TASK 4 REST 40", "mix": "", "mix_rest": "REST 40", "mix_rest_big": "REST 40 NS 64 NM 11008"}}

@@ -1,0 +1,56 @@
+개발 시드 95000 하나. mem 외우기 32가지, order 방해 자극 여섯(겪은/처음 보는), proc 16장면 과정 24개(다음 한 장면/혼자 끝까지). 과제마다 256 x 8번
+
+MIX 0 n1 | mem 79/0  order 54/52  proc 90/30 세포 4906
+MIX 1 n1 | mem 99/0  order 56/30  proc 69/5 세포 4707
+MIX 2 n1 | mem 48/0  order 69/47  proc 93/35 세포 4697
+TASK 1 n1 | mem 98/0 세포 2236
+TASK 2 n1 | order 78/44 세포 3345
+TASK 4 n1 | proc 98/75 세포 2718
+TASK 3 n1 | mem 92/0  order 50/48 세포 4637
+TASK 5 n1 | mem 87/0  proc 98/82 세포 3945
+TASK 6 n1 | order 57/45  proc 90/31 세포 4423
+
+HARD .03 n1 | mem 75/0  order 58/41  proc 90/31 세포 4896
+HARD .1 n1 | mem 76/0  order 54/34  proc 92/31 세포 5002
+HARD .3 n1 | mem 72/0  order 52/50  proc 88/23 세포 5001
+HARD .1 HO 0 n1 | mem 76/0  order 51/47  proc 92/40 세포 4993
+
+ID 128 ORA 1 n1 | mem 81/0  order 48/53  proc 91/35 세포 4929
+ID 128 n1 | mem 80/0  order 51/50  proc 88/31 세포 4904
+NS 64 NM 11008 n1 | mem 90/0  order 56/50  proc 98/77 세포 8236
+GB .5 n1 | mem 79/0  order 56/50  proc 95/57 세포 4558
+TASK 5 NS 64 NM 11008 n1 | mem 95/0  proc 100/94 세포 5911
+
+KQ .5 n1 | mem 76/0  order 54/48  proc 87/24 세포 4906
+KQ 1 n1 | mem 79/0  order 54/44  proc 85/22 세포 4816
+KQ 2 n1 | mem 72/0  order 56/42  proc 84/17 세포 4731
+
+KH 1 n1 | mem 79/0  order 53/44  proc 92/33 세포 5028
+KH .3 n1 | mem 80/0  order 53/47  proc 91/27 세포 4945
+KH 3 n1 | mem 77/0  order 52/44  proc 95/50 세포 5148
+KH 1 NS 64 NM 11008 n1 | mem 90/0  order 52/52  proc 99/83 세포 8883
+GB .15 NS 64 NM 11008 n1 | mem 91/0  order 57/42  proc 94/51 세포 9628
+
+REST 12 n1 | mem 94/0  order 51/47  proc 93/42 세포 4607
+REST 40 n1 | mem 95/0  order 60/39  proc 93/38 세포 4769
+REST 40 TASK 2 n1 | order 54/58 세포 3067
+REST 40 NS 64 NM 11008 n1 | mem 100/0  order 51/47  proc 99/81 세포 8257
+
+NOR 4 REST 40 TASK 2 n1 | order 66/55 세포 3209
+NOR 1 REST 40 TASK 2 n1 | order 61/53 세포 3157
+NOR 12 REST 40 TASK 2 n1 | order 59/39 세포 3234
+NOR 4 TASK 2 n1 | order 69/34 세포 4013
+NOR 4 REST 40 n1 | mem 79/0  order 57/41  proc 83/24 세포 5066
+NOR 1 REST 40 n1 | mem 74/0  order 46/30  proc 68/10 세포 5278
+
+답을 아는 이웃(첫 자극과 마지막 자극을 듣는 짝)이 켜진 세포 수와 말한 힘
+TASK 2 맞힘 78% | 넓은 힘 0.02(세포 0.2) 맞는짝 0.48(0.6) 딴짝 1.24(3.3)
+TASK 3 맞힘 50% | 넓은 힘 0.03(세포 0.3) 맞는짝 0.02(0.0) 딴짝 1.56(3.8)
+MIX 0 맞힘 54% | 넓은 힘 0.01(세포 0.1) 맞는짝 0.02(0.1) 딴짝 1.79(4.0)
+TASK 6 맞힘 57% | 넓은 힘 0.01(세포 0.1) 맞는짝 0.10(0.2) 딴짝 1.78(4.1)
+REST 40 맞힘 54% | 넓은 0.08(0.7) 맞는짝 0.00(0.01개) 딴짝 1.08(3.4)
+REST 0 맞힘 78% | 넓은 0.02(0.2) 맞는짝 0.48(0.56개) 딴짝 1.24(3.3)
+GB .1 AD 0 FR 3 맞힘 88% | 넓은 0.33(1.1) 맞는짝 0.67(0.73개) 딴짝 6.56(13.4)
+GB .1 AD 0 FR 3 REST 40 맞힘 70% | 넓은 0.49(1.7) 맞는짝 0.32(0.32개) 딴짝 6.31(13.2)
+REST 40 NOR 4 맞힘 66% | 넓은 0.00(0.0) 맞는짝 0.15(0.16개) 딴짝 2.60(5.7)
+REST 4 맞힘 51% | 넓은 0.04(0.3) 맞는짝 0.00(0.01개) 딴짝 1.51(3.7)
