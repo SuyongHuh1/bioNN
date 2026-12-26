@@ -1,0 +1,27 @@
+xor                                        seen 98(침묵 1, 최저 92) 폭주 0
+xor     adapt                              seen 0(침묵 100, 최저 0) 폭주 0
+xor     fatigue                            seen 97(침묵 2, 최저 88) 폭주 0
+xor     slow                               seen 96(침묵 3, 최저 86) 폭주 0
+xor     fast                               all 0(침묵 0, 최저 0) 폭주 24
+xor     pay                                seen 84(침묵 3, 최저 68) 폭주 0
+xor     noise                              seen 97(침묵 2, 최저 88) 폭주 0
+xor     leak                               seen 97(침묵 2, 최저 89) 폭주 0
+xor     sparse                             seen 99(침묵 0, 최저 94) 폭주 0
+xor     spare                              seen 98(침묵 1, 최저 92) 폭주 0
+xor     direct                             seen 99(침묵 1, 최저 95) 폭주 0
+xor     rdelay                             seen 93(침묵 0, 최저 84) 폭주 0
+xor     fatigue,slow,noise,leak,sparse,spare,direct seen 100(침묵 0, 최저 96) 폭주 0
+xor     fatigue,slow,noise,leak,sparse,spare,direct,adapt seen 0(침묵 100, 최저 0) 폭주 0
+xor     fatigue,slow,noise,leak,sparse,spare,direct,fast seen 0(침묵 100, 최저 0) 폭주 0
+xor     fatigue,slow,noise,leak,sparse,spare,direct,pay seen 95(침묵 0, 최저 84) 폭주 0
+xor     fatigue,slow,noise,leak,sparse,spare,direct,rdelay seen 84(침묵 0, 최저 54) 폭주 0
+random                                     seen 80(침묵 8, 최저 62) 폭주 0
+random  fatigue,slow,noise,leak,sparse,spare,direct seen 74(침묵 15, 최저 52) 폭주 0
+hold                                       seen 88(침묵 0, 최저 80) new 0(침묵 28, 최저 0) 폭주 0
+hold    fatigue,slow,noise,leak,sparse,spare,direct seen 89(침묵 0, 최저 77) new 0(침묵 8, 최저 0) 폭주 0
+joint                                      seen 0(침묵 100, 최저 0) reverse 0(침묵 100, 최저 0) 폭주 0
+joint   fatigue,slow,noise,leak,sparse,spare,direct seen 0(침묵 100, 최저 0) reverse 0(침묵 100, 최저 0) 폭주 0
+xor     shift                              seen 98(침묵 1, 최저 92) shift-3 79(침묵 18, 최저 60) shift-2 89(침묵 9, 최저 76) shift-1 93(침묵 6, 최저 82) shift1 96(침묵 2, 최저 88) shift2 96(침묵 2, 최저 86) shift3 92(침묵 3, 최저 76) 폭주 0
+xor     fatigue,slow,noise,leak,sparse,spare,direct,shift seen 100(침묵 0, 최저 96) shift-3 90(침묵 9, 최저 76) shift-2 97(침묵 3, 최저 91) shift-1 99(침묵 1, 최저 95) shift1 100(침묵 0, 최저 95) shift2 100(침묵 0, 최저 94) shift3 98(침묵 1, 최저 89) 폭주 0
+xor     late8                              seen 30(침묵 40, 최저 15) 폭주 0
+xor     fatigue,slow,noise,leak,sparse,spare,direct,late8 seen 30(침묵 35, 최저 21) 폭주 0
