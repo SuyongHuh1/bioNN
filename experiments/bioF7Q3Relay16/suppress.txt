@@ -1,0 +1,21 @@
+stage 0 summed gain per episode x1000, slow minus mid
+0 485.224 25.296 delta -459.928 [-541.652,-378.205] increment -459.928 [-541.652,-378.205]
+1 174.1 16.834 delta -157.266 [-173.646,-140.885] increment 302.663 [231.706,373.619]
+2 68.757 5.543 delta -63.214 [-70.168,-56.260] increment 94.052 [84.298,103.806]
+3 63.808 2.497 delta -61.311 [-68.002,-54.620] increment 1.903 [1.592,2.214]
+14 B spike counts per episode 0.0 15.841 0.001 0.0
+9 B spike counts per episode 0.0 15.444 0.0 0.0
+stage 5 summed gain per episode x1000, slow minus mid
+0 988.973 354.025 delta -634.948 [-849.187,-420.708] increment -634.948 [-849.187,-420.708]
+1 501.552 227.08 delta -274.472 [-404.636,-144.308] increment 360.476 [209.388,511.564]
+2 198.046 97.035 delta -101.012 [-151.612,-50.411] increment 173.460 [91.487,255.434]
+3 195.785 94.328 delta -101.457 [-151.570,-51.345] increment -0.446 [-0.998,0.107]
+14 B spike counts per episode 0.0 20.812 0.0 0.0
+9 B spike counts per episode 0.0 19.784 0.0 0.0
+stage 40 summed gain per episode x1000, slow minus mid
+0 269.204 27.84 delta -241.363 [-375.962,-106.765] increment -241.363 [-375.962,-106.765]
+1 77.916 24.839 delta -53.077 [-84.727,-21.426] increment 188.287 [81.459,295.114]
+2 30.84 10.213 delta -20.627 [-34.378,-6.875] increment 32.450 [14.207,50.692]
+3 26.537 7.221 delta -19.315 [-32.488,-6.142] increment 1.312 [0.350,2.273]
+14 B spike counts per episode 0.0 19.719 0.0 0.0
+9 B spike counts per episode 0.0 18.229 0.0 0.0
