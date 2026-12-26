@@ -1,0 +1,6 @@
+{"base":"TH 1.327 W0 0.03405 TX 3.333 TA 3.423 TB 6.256 PC 0.7865 DM 9.981 GL 0 TS 55.93 HR 0 SC .5 SZ 48",
+"pass":"NEWR 1 ES .4 VT 6 GI .5 GE 6 TF 400 FA .15 ETA .15 DP .1 NOI .02 EP .7",
+"fixed":"HR .03 HP .005 HX 9 GL 0.01652 FA .2625 TF 37.23 DP .007 GI .8 ETA .173 NOI .02",
+"arms":{"pass":["pass","",[2,3,4,5,6,8,12]],"strong":["pass","ES .9",[8]],"same_delay":["pass","DLY 0",[8]],"no_expect":["pass","EP 0",[8]],"no_tired":["pass","FA 0",[8]],"cut":["pass","CUT 1",[8]],"target":["pass","HR .05 HP .00125 HX 9",[8]],"slow_inh":["pass","GL 0.01652",[8]]},
+"vary":["ES","VT","GI","GE","ETA","DP","EP","TX","DM","TH"],"factors":[0.7,1.4],
+"seeds":[260000,260015],"seeds_vary":[260000,260007],"seeds_big":[260000,260011]}
