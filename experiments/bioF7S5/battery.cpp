@@ -10,6 +10,8 @@ int main(int c,char**v){int seed=stoi(v[1]);string task=v[2];for(int i=3;i+1<c;i
  if(task=="xor44")conj(4,4,0,0,2,0,0);if(task=="xor24")conj(2,4,0,0,2,0,0);if(task=="xor84")conj(8,4,0,0,2,0,0);if(task=="hold84")conj(8,4,0,0,2,1,0);if(task=="mem32")conj(8,4,0,1,8,0,0);
  if(task=="seq32"){conj(8,4,0,1,8,0,0);blocks=4;shuf(W);for(int i=0;i<32;i++)W[i].grp=i/8;}
  if(task.substr(0,4)=="late")conj(4,4,stoi(task.substr(4)),0,2,0,0);
+ // 자극 하나, 빈 시간, 답. cueN은 자극이 끝난 뒤 N틱의 침묵. 자극 넷에 답 둘
+ if(task.substr(0,3)=="cue"){int n=stoi(task.substr(3));nS=4;nY=2;vector<int> y{0,0,1,1};shuf(y);for(int a=0;a<4;a++){Ep e{{{0,a,3},{3+n,4+y[a],3}},1,0};for(int k=0;k<3;k++)W.push_back(e);}}
  if(task=="noise"){conj(4,4,0,0,2,0,4);dist=4;}
  if(task=="joint"){conj(4,4,0,0,2,0,0);auto V=W;for(auto e:V){swap(e.e[0][1],e.e[1][1]);e.e[2][1]=nS+1-(e.e[2][1]-nS);e.grp=1;W.push_back(e);}}
  // 상황 g. sit0 없음, sitE 늘 밖에서 옴, sitI A->g를 따로 겪고 문제에서는 오지 않음, sitR 따로 겪되 g가 무리와 상관없음
