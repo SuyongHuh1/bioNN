@@ -3,10 +3,8 @@ from concurrent.futures import ThreadPoolExecutor
 # 개발용 훑기. python3 search.py 개수 난수 "과제 과제" 남길수
 n,rs,T,keep=int(sys.argv[1]),int(sys.argv[2]),sys.argv[3].split(),int(sys.argv[4]);R=open('r10.txt').read().split()+['DLY','0'];q=random.Random(rs);c=q.choice
 def cfg():
-    x=dict(LOC=1,spare=300,INW=c([.3,.5,.8]),INP=c([.1,.2]),EPI=c([.1,.2,.3,.45]),PAYI=c([.005,.01,.015,.025,.035]),FA=c([.13,.3,.6]),TF=c([40,150]),IL=c([.1,.35,.6]),SC2=c([.3,.6,1.2,2.4]),GI2=c([.1,.3]))
-    x['AG2']=c([1.5,3,6,10]);x.update(c([dict(AGE=.5,SC=8),dict(AGE=.5,SC=8),dict(AGE=.8,SC=10)]))
-    if q.random()<.15:x.update(BR=1,TB=c([8,20,40]),BT=round(1*8**q.random(),2),PT=c([6,12,24]),PR=c([40,100,200]),PG=round(.05*8**q.random(),3))
-    return ' '.join(f'{k} {v}' for k,v in x.items())
+    x=dict(NOI=0,LOC=1,spare=300,INW=c([.3,.5,.8]),INP=c([.1,.2]),EPI=c([.2,.3,.45,.6]),PAYI=c([.005,.01,.015,.02,.028]),FA=c([.13,.3,.6]),TF=c([40,150]),IL=c([.1,.35,.6]),SC2=c([.3,.6,1.2,2.4]),GI2=c([.1,.3]),AG2=c([.5,1.5,3,6,10]))
+    x.update(c([dict(AGE=.5,SC=8),dict(AGE=.5,SC=8),dict(AGE=.8,SC=10)]));return ' '.join(f'{k} {v}' for k,v in x.items())
 def run(x,t,s):
     o=subprocess.run(['./battery',str(s),t]+R+x.split(),capture_output=True,text=True).stdout.split('\n')
     v=[l.split(',') for l in o if ',' in l and 'overlap' not in l and 'look' not in l];return (0,1) if not v or v[0][2]=='burst' else (sum(float(a[3]) for a in v)/len(v),sum(float(a[4]) for a in v)/len(v))
