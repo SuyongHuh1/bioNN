@@ -3,7 +3,7 @@
 #include <bits/stdc++.h>
 using namespace std;typedef unsigned long long u64;
 struct Burst{};
-inline map<string,double> P{{"PN",3},{"AGE",0},{"AGT",0},{"AGD",1},{"AGL",1},{"CX",0},{"DT",0},{"PL",0},{"RD",120},{"LOOK",0},{"INW",0},{"INP",.1},{"INR",-1},{"IND",0},{"SP",1},{"SPE",1},{"EVEN",0},{"SEND",0},{"NEAR",0},{"DN",8},{"OV",0},{"JT",0},{"extra",0},{"spare",0},{"NEWR",0},{"EP",0},{"FA",0},{"TF",31.53},{"NOI",0},{"SCI",.5},{"CUTA",0},{"GT",7},{"DLY",1},{"direct",0},{"SZ",48},{"TH",1.351},{"W0",.03523},{"ETA",.09667},{"TX",1.815},{"PAY",.02291},{"HR",.02848},{"HP",.004726},{"HX",2},{"GI",1.156},{"VT",6},{"ES",.9},{"DM",19},{"TA",6.33},{"SC",.5}};
+inline map<string,double> P{{"PN",3},{"CONT",-1},{"REST",50},{"FA0",0},{"AGE",0},{"AGT",0},{"AGD",1},{"AGL",1},{"CX",0},{"DT",0},{"PL",0},{"RD",120},{"LOOK",0},{"INW",0},{"INP",.1},{"INR",-1},{"IND",0},{"SP",1},{"SPE",1},{"EVEN",0},{"SEND",0},{"NEAR",0},{"DN",8},{"OV",0},{"JT",0},{"extra",0},{"spare",0},{"NEWR",0},{"EP",0},{"FA",0},{"TF",31.53},{"NOI",0},{"SCI",.5},{"CUTA",0},{"GT",7},{"DLY",1},{"direct",0},{"SZ",48},{"TH",1.351},{"W0",.03523},{"ETA",.09667},{"TX",1.815},{"PAY",.02291},{"HR",.02848},{"HP",.004726},{"HX",2},{"GI",1.156},{"VT",6},{"ES",.9},{"DM",19},{"TA",6.33},{"SC",.5}};
 constexpr int NI=120,R=128;
 struct State{double G=1,e=0;/*AGE: 가는 중인 신호의 배율과 지금까지 터진 억제의 합*/vector<float> eh;vector<float> pr,w,v,fa,ad,buf,vi,bi;vector<__uint128_t> h;mt19937 g;int t=0;float S=0;double ema=0;};
 inline float U(mt19937&g){return g()/4294967296.f;}
