@@ -1,0 +1,312 @@
+0 -99 [-1, None, None] [(-1, None, None)] | DM 20 EP 0.5 GE 10 GI 0.35 ES 0.5 ETA 0.25 DP 0.03 FA 0.3 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 20 EP 0.7 GE 4 GI 1 ES 0.35 ETA 0.25 DP 0.15 FA 0.15 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 25 EP 0.55 GE 4 GI 1 ES 0.35 ETA 0.05 DP 0.03 FA 0.3 TF 100 NOI .02
+0 -99 [7, None, None] [(7, None, None)] | DM 30 EP 0.55 GE 10 GI 0.35 ES 0.4 ETA 0.25 DP 0.15 FA 0.3 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 25 EP 0.55 GE 6 GI 2 ES 0.45 ETA 0.05 DP 0.15 FA 0.3 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 30 EP 0.7 GE 4 GI 2 ES 0.4 ETA 0.25 DP 0.15 FA 0.3 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 20 EP 0.6 GE 4 GI 1 ES 0.5 ETA 0.1 DP 0.1 FA 0.15 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 25 EP 0.65 GE 4 GI 2 ES 0.35 ETA 0.15 DP 0.15 FA 0.3 TF 100 NOI .02
+0 -99 [2, None, None] [(2, None, None)] | DM 25 EP 0.7 GE 8 GI 0.35 ES 0.5 ETA 0.05 DP 0.06 FA 0.3 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 20 EP 0.7 GE 6 GI 0.35 ES 0.4 ETA 0.1 DP 0.15 FA 0.3 TF 400 NOI .02
+0 -99 [29, None, None] [(29, None, None)] | DM 30 EP 0.6 GE 6 GI 2 ES 0.5 ETA 0.15 DP 0.15 FA 0.15 TF 100 NOI .02
+0 -99 [9, None, None] [(9, None, None)] | DM 25 EP 0.65 GE 4 GI 0.5 ES 0.4 ETA 0.1 DP 0.03 FA 0.3 TF 400 NOI .02
+0 -99 [69, 64, None] [(69, 64, None)] | DM 25 EP 0.65 GE 8 GI 0.35 ES 0.5 ETA 0.1 DP 0.06 FA 0.15 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 15 EP 0.5 GE 4 GI 0.35 ES 0.5 ETA 0.05 DP 0.1 FA 0.05 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 15 EP 0.7 GE 6 GI 1 ES 0.45 ETA 0.05 DP 0.06 FA 0.05 TF 400 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 25 EP 0.65 GE 8 GI 2 ES 0.4 ETA 0.15 DP 0.03 FA 0.15 TF 100 NOI .02
+0 -99 [38, 60, None] [(38, 60, None)] | DM 20 EP 0.6 GE 8 GI 2 ES 0.45 ETA 0.25 DP 0.15 FA 0.05 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 30 EP 0.7 GE 10 GI 0.5 ES 0.5 ETA 0.1 DP 0.03 FA 0.15 TF 400 NOI .02
+0 -99 [47, 55, None] [(47, 55, None)] | DM 30 EP 0.5 GE 6 GI 0.35 ES 0.5 ETA 0.1 DP 0.03 FA 0.3 TF 100 NOI .02
+0 -99 [67, 61, None] [(67, 61, None)] | DM 25 EP 0.6 GE 6 GI 2 ES 0.45 ETA 0.1 DP 0.03 FA 0.3 TF 100 NOI .02
+0 -99 [98, 61, None] [(98, 61, None)] | DM 20 EP 0.7 GE 10 GI 0.5 ES 0.35 ETA 0.25 DP 0.06 FA 0.15 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 20 EP 0.7 GE 10 GI 0.5 ES 0.5 ETA 0.05 DP 0.15 FA 0.15 TF 400 NOI .02
+3 -7 [91, 73, 89] [(93, 76, 90), (84, 72, 90), (95, 72, 88)] | DM 30 EP 0.5 GE 8 GI 0.5 ES 0.4 ETA 0.05 DP 0.1 FA 0.05 TF 100 NOI .02
+0 -99 [27, None, None] [(27, None, None)] | DM 25 EP 0.65 GE 6 GI 1 ES 0.35 ETA 0.25 DP 0.1 FA 0.3 TF 400 NOI .02
+0 -99 [89, 55, None] [(89, 55, None)] | DM 15 EP 0.6 GE 10 GI 1 ES 0.35 ETA 0.1 DP 0.06 FA 0.15 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 25 EP 0.6 GE 8 GI 1 ES 0.45 ETA 0.15 DP 0.03 FA 0.15 TF 100 NOI .02
+0 -99 [89, 59, None] [(89, 59, None)] | DM 20 EP 0.5 GE 4 GI 0.35 ES 0.4 ETA 0.1 DP 0.06 FA 0.3 TF 100 NOI .02
+0 -99 [15, None, None] [(15, None, None)] | DM 20 EP 0.6 GE 4 GI 2 ES 0.35 ETA 0.1 DP 0.03 FA 0.15 TF 400 NOI .02
+0 -99 [5, None, None] [(5, None, None)] | DM 25 EP 0.7 GE 4 GI 2 ES 0.45 ETA 0.05 DP 0.03 FA 0.15 TF 100 NOI .02
+0 -99 [45, 52, None] [(45, 52, None)] | DM 30 EP 0.55 GE 4 GI 1 ES 0.35 ETA 0.25 DP 0.03 FA 0.15 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 20 EP 0.5 GE 10 GI 0.5 ES 0.4 ETA 0.1 DP 0.03 FA 0.15 TF 400 NOI .02
+0 -99 [64, 65, None] [(64, 65, None)] | DM 15 EP 0.5 GE 10 GI 0.35 ES 0.35 ETA 0.1 DP 0.06 FA 0.3 TF 400 NOI .02
+0 -99 [2, None, None] [(2, None, None)] | DM 25 EP 0.7 GE 8 GI 2 ES 0.45 ETA 0.05 DP 0.06 FA 0.3 TF 400 NOI .02
+0 -99 [78, 60, None] [(78, 60, None)] | DM 15 EP 0.5 GE 8 GI 2 ES 0.35 ETA 0.15 DP 0.06 FA 0.3 TF 400 NOI .02
+3 -35 [35, 64, 89] [(42, 66, 95), (40, 63, 88), (22, 63, 85)] | DM 15 EP 0.5 GE 4 GI 1 ES 0.45 ETA 0.25 DP 0.15 FA 0.15 TF 400 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 25 EP 0.5 GE 10 GI 0.35 ES 0.45 ETA 0.1 DP 0.15 FA 0.15 TF 100 NOI .02
+0 -99 [7, None, None] [(7, None, None)] | DM 25 EP 0.55 GE 8 GI 1 ES 0.4 ETA 0.15 DP 0.03 FA 0.3 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 20 EP 0.55 GE 4 GI 0.5 ES 0.5 ETA 0.05 DP 0.1 FA 0.3 TF 100 NOI .02
+3 -18 [61, 62, 77] [(65, 66, 78), (65, 62, 62), (53, 57, 92)] | DM 25 EP 0.6 GE 6 GI 0.5 ES 0.45 ETA 0.1 DP 0.06 FA 0.15 TF 100 NOI .02
+0 -99 [62, 55, None] [(62, 55, None)] | DM 15 EP 0.5 GE 4 GI 1 ES 0.45 ETA 0.25 DP 0.15 FA 0.05 TF 100 NOI .02
+0 -99 [80, 64, None] [(80, 64, None)] | DM 25 EP 0.5 GE 6 GI 0.5 ES 0.4 ETA 0.1 DP 0.1 FA 0.15 TF 100 NOI .02
+0 -99 [16, None, None] [(16, None, None)] | DM 25 EP 0.55 GE 6 GI 0.5 ES 0.35 ETA 0.15 DP 0.06 FA 0.05 TF 400 NOI .02
+0 -99 [2, None, None] [(2, None, None)] | DM 30 EP 0.7 GE 6 GI 0.35 ES 0.4 ETA 0.15 DP 0.03 FA 0.3 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 25 EP 0.65 GE 4 GI 2 ES 0.35 ETA 0.05 DP 0.1 FA 0.3 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 30 EP 0.7 GE 8 GI 2 ES 0.5 ETA 0.05 DP 0.15 FA 0.15 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 20 EP 0.55 GE 8 GI 1 ES 0.5 ETA 0.25 DP 0.06 FA 0.3 TF 100 NOI .02
+0 -99 [82, 55, None] [(82, 55, None)] | DM 30 EP 0.65 GE 6 GI 2 ES 0.45 ETA 0.15 DP 0.06 FA 0.05 TF 100 NOI .02
+0 -99 [91, 60, None] [(91, 60, None)] | DM 25 EP 0.55 GE 6 GI 1 ES 0.45 ETA 0.15 DP 0.1 FA 0.05 TF 400 NOI .02
+3 -14 [81, 66, 75] [(91, 69, 75), (65, 68, 65), (87, 62, 85)] | DM 20 EP 0.65 GE 4 GI 0.5 ES 0.45 ETA 0.25 DP 0.06 FA 0.05 TF 400 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 15 EP 0.5 GE 10 GI 0.5 ES 0.4 ETA 0.15 DP 0.15 FA 0.05 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 30 EP 0.65 GE 8 GI 2 ES 0.4 ETA 0.05 DP 0.03 FA 0.15 TF 100 NOI .02
+0 -99 [7, None, None] [(7, None, None)] | DM 25 EP 0.5 GE 6 GI 0.35 ES 0.5 ETA 0.1 DP 0.15 FA 0.15 TF 400 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 20 EP 0.6 GE 10 GI 0.5 ES 0.5 ETA 0.1 DP 0.03 FA 0.15 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 15 EP 0.6 GE 8 GI 0.5 ES 0.5 ETA 0.05 DP 0.06 FA 0.3 TF 400 NOI .02
+0 -99 [82, 52, None] [(82, 52, None)] | DM 15 EP 0.5 GE 6 GI 1 ES 0.4 ETA 0.1 DP 0.1 FA 0.05 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 20 EP 0.7 GE 10 GI 0.5 ES 0.45 ETA 0.05 DP 0.03 FA 0.05 TF 100 NOI .02
+3 -14 [95, 66, 87] [(93, 71, 85), (93, 63, 95), (98, 63, 82)] | DM 25 EP 0.6 GE 8 GI 2 ES 0.4 ETA 0.15 DP 0.15 FA 0.15 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 15 EP 0.5 GE 10 GI 2 ES 0.45 ETA 0.15 DP 0.15 FA 0.15 TF 400 NOI .02
+3 -19 [51, 73, 96] [(58, 72, 100), (36, 84, 95), (60, 64, 92)] | DM 25 EP 0.55 GE 4 GI 1 ES 0.45 ETA 0.25 DP 0.1 FA 0.3 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 25 EP 0.55 GE 10 GI 0.5 ES 0.45 ETA 0.05 DP 0.15 FA 0.3 TF 400 NOI .02
+0 -99 [98, 56, None] [(98, 56, None)] | DM 30 EP 0.6 GE 4 GI 2 ES 0.4 ETA 0.15 DP 0.03 FA 0.15 TF 100 NOI .02
+0 -99 [2, None, None] [(2, None, None)] | DM 30 EP 0.6 GE 6 GI 0.35 ES 0.35 ETA 0.15 DP 0.1 FA 0.3 TF 400 NOI .02
+3 -14 [72, 66, 70] [(78, 69, 78), (78, 58, 72), (60, 72, 60)] | DM 15 EP 0.65 GE 10 GI 0.5 ES 0.35 ETA 0.15 DP 0.06 FA 0.15 TF 400 NOI .02
+0 -99 [2, None, None] [(2, None, None)] | DM 25 EP 0.7 GE 4 GI 2 ES 0.35 ETA 0.15 DP 0.03 FA 0.3 TF 400 NOI .02
+0 -99 [91, 58, None] [(91, 58, None)] | DM 15 EP 0.55 GE 6 GI 0.35 ES 0.5 ETA 0.15 DP 0.1 FA 0.05 TF 100 NOI .02
+0 -99 [22, None, None] [(22, None, None)] | DM 20 EP 0.6 GE 8 GI 0.35 ES 0.35 ETA 0.15 DP 0.15 FA 0.3 TF 100 NOI .02
+3 -26 [44, 73, 90] [(42, 73, 92), (38, 71, 95), (53, 74, 82)] | DM 25 EP 0.55 GE 10 GI 1 ES 0.5 ETA 0.1 DP 0.15 FA 0.3 TF 100 NOI .02
+0 -99 [100, 54, None] [(100, 54, None)] | DM 20 EP 0.6 GE 8 GI 1 ES 0.4 ETA 0.25 DP 0.15 FA 0.05 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 25 EP 0.65 GE 6 GI 1 ES 0.4 ETA 0.05 DP 0.06 FA 0.3 TF 400 NOI .02
+0 -99 [2, None, None] [(2, None, None)] | DM 20 EP 0.7 GE 8 GI 2 ES 0.4 ETA 0.1 DP 0.06 FA 0.3 TF 400 NOI .02
+3 -33 [37, 82, 94] [(51, 79, 92), (31, 80, 90), (29, 88, 100)] | DM 25 EP 0.7 GE 8 GI 0.5 ES 0.45 ETA 0.1 DP 0.03 FA 0.3 TF 400 NOI .02
+3 -12 [90, 68, 85] [(80, 73, 82), (89, 67, 90), (100, 64, 82)] | DM 25 EP 0.6 GE 10 GI 0.5 ES 0.35 ETA 0.1 DP 0.1 FA 0.05 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 20 EP 0.65 GE 8 GI 2 ES 0.35 ETA 0.1 DP 0.03 FA 0.05 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 20 EP 0.5 GE 10 GI 2 ES 0.45 ETA 0.15 DP 0.03 FA 0.3 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 20 EP 0.6 GE 10 GI 2 ES 0.4 ETA 0.25 DP 0.1 FA 0.15 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 15 EP 0.55 GE 4 GI 0.35 ES 0.35 ETA 0.05 DP 0.15 FA 0.15 TF 400 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 25 EP 0.55 GE 10 GI 0.5 ES 0.4 ETA 0.05 DP 0.03 FA 0.15 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 15 EP 0.7 GE 10 GI 1 ES 0.4 ETA 0.05 DP 0.15 FA 0.3 TF 400 NOI .02
+0 -99 [36, 52, None] [(36, 52, None)] | DM 15 EP 0.55 GE 10 GI 0.5 ES 0.5 ETA 0.25 DP 0.15 FA 0.05 TF 100 NOI .02
+0 -99 [11, None, None] [(11, None, None)] | DM 15 EP 0.5 GE 4 GI 0.5 ES 0.35 ETA 0.15 DP 0.03 FA 0.15 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 20 EP 0.5 GE 10 GI 0.5 ES 0.45 ETA 0.1 DP 0.15 FA 0.15 TF 400 NOI .02
+0 -99 [13, None, None] [(13, None, None)] | DM 25 EP 0.6 GE 6 GI 0.5 ES 0.35 ETA 0.1 DP 0.1 FA 0.15 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 25 EP 0.7 GE 10 GI 0.5 ES 0.5 ETA 0.05 DP 0.1 FA 0.3 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 25 EP 0.55 GE 4 GI 0.5 ES 0.35 ETA 0.1 DP 0.15 FA 0.05 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 15 EP 0.7 GE 10 GI 1 ES 0.35 ETA 0.15 DP 0.03 FA 0.05 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 30 EP 0.55 GE 10 GI 2 ES 0.35 ETA 0.15 DP 0.03 FA 0.15 TF 400 NOI .02
+0 -99 [2, None, None] [(2, None, None)] | DM 15 EP 0.6 GE 4 GI 2 ES 0.35 ETA 0.15 DP 0.1 FA 0.3 TF 100 NOI .02
+0 -99 [11, None, None] [(11, None, None)] | DM 25 EP 0.6 GE 10 GI 2 ES 0.35 ETA 0.1 DP 0.15 FA 0.3 TF 100 NOI .02
+3 -26 [44, 67, 88] [(51, 73, 85), (38, 68, 88), (42, 61, 90)] | DM 25 EP 0.65 GE 4 GI 1 ES 0.35 ETA 0.25 DP 0.06 FA 0.3 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 20 EP 0.7 GE 4 GI 0.35 ES 0.45 ETA 0.15 DP 0.15 FA 0.15 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 25 EP 0.6 GE 8 GI 0.35 ES 0.35 ETA 0.1 DP 0.1 FA 0.3 TF 400 NOI .02
+0 -99 [4, None, None] [(4, None, None)] | DM 25 EP 0.7 GE 4 GI 2 ES 0.45 ETA 0.25 DP 0.15 FA 0.15 TF 400 NOI .02
+0 -99 [7, None, None] [(7, None, None)] | DM 15 EP 0.7 GE 4 GI 0.5 ES 0.35 ETA 0.25 DP 0.1 FA 0.05 TF 400 NOI .02
+0 -99 [89, 49, None] [(89, 49, None)] | DM 25 EP 0.6 GE 10 GI 1 ES 0.5 ETA 0.15 DP 0.06 FA 0.05 TF 100 NOI .02
+3 -17 [93, 63, 87] [(89, 69, 82), (89, 61, 88), (100, 60, 92)] | DM 25 EP 0.55 GE 6 GI 1 ES 0.5 ETA 0.15 DP 0.03 FA 0.15 TF 400 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 25 EP 0.55 GE 6 GI 0.35 ES 0.4 ETA 0.25 DP 0.03 FA 0.05 TF 400 NOI .02
+0 -99 [29, None, None] [(29, None, None)] | DM 15 EP 0.55 GE 8 GI 0.35 ES 0.35 ETA 0.05 DP 0.06 FA 0.3 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 20 EP 0.65 GE 10 GI 1 ES 0.4 ETA 0.25 DP 0.03 FA 0.15 TF 400 NOI .02
+0 -99 [93, 62, None] [(93, 62, None)] | DM 30 EP 0.5 GE 8 GI 2 ES 0.45 ETA 0.1 DP 0.06 FA 0.3 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 20 EP 0.5 GE 10 GI 2 ES 0.35 ETA 0.25 DP 0.15 FA 0.05 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 30 EP 0.5 GE 6 GI 1 ES 0.35 ETA 0.05 DP 0.1 FA 0.3 TF 400 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 25 EP 0.7 GE 10 GI 2 ES 0.45 ETA 0.25 DP 0.1 FA 0.05 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 30 EP 0.6 GE 4 GI 0.35 ES 0.35 ETA 0.05 DP 0.15 FA 0.15 TF 400 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 25 EP 0.6 GE 10 GI 1 ES 0.5 ETA 0.25 DP 0.03 FA 0.15 TF 400 NOI .02
+3 -18 [64, 62, 76] [(80, 68, 68), (42, 57, 72), (69, 60, 88)] | DM 20 EP 0.7 GE 6 GI 1 ES 0.35 ETA 0.25 DP 0.03 FA 0.15 TF 400 NOI .02
+0 -99 [33, None, None] [(33, None, None)] | DM 30 EP 0.6 GE 8 GI 2 ES 0.45 ETA 0.25 DP 0.1 FA 0.15 TF 100 NOI .02
+3 -10 [60, 80, 96] [(64, 77, 98), (55, 78, 92), (62, 86, 98)] | DM 20 EP 0.65 GE 6 GI 0.35 ES 0.4 ETA 0.15 DP 0.1 FA 0.05 TF 400 NOI .02
+0 -99 [27, None, None] [(27, None, None)] | DM 30 EP 0.65 GE 10 GI 0.35 ES 0.35 ETA 0.1 DP 0.06 FA 0.05 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 15 EP 0.5 GE 8 GI 0.5 ES 0.5 ETA 0.05 DP 0.15 FA 0.3 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 15 EP 0.5 GE 10 GI 0.35 ES 0.4 ETA 0.25 DP 0.1 FA 0.05 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 30 EP 0.5 GE 8 GI 1 ES 0.4 ETA 0.25 DP 0.03 FA 0.05 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 15 EP 0.55 GE 10 GI 0.5 ES 0.4 ETA 0.15 DP 0.15 FA 0.3 TF 400 NOI .02
+0 -99 [5, None, None] [(5, None, None)] | DM 30 EP 0.7 GE 6 GI 1 ES 0.5 ETA 0.05 DP 0.03 FA 0.3 TF 400 NOI .02
+0 -99 [76, 57, None] [(76, 57, None)] | DM 25 EP 0.5 GE 10 GI 1 ES 0.35 ETA 0.1 DP 0.1 FA 0.15 TF 100 NOI .02
+0 -99 [40, 56, None] [(40, 56, None)] | DM 30 EP 0.5 GE 10 GI 1 ES 0.5 ETA 0.25 DP 0.03 FA 0.3 TF 400 NOI .02
+0 -99 [18, None, None] [(18, None, None)] | DM 30 EP 0.55 GE 6 GI 1 ES 0.4 ETA 0.25 DP 0.03 FA 0.3 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 25 EP 0.7 GE 10 GI 0.5 ES 0.45 ETA 0.1 DP 0.06 FA 0.3 TF 400 NOI .02
+0 -99 [93, 63, None] [(93, 63, None)] | DM 30 EP 0.6 GE 8 GI 2 ES 0.45 ETA 0.15 DP 0.15 FA 0.05 TF 400 NOI .02
+0 -99 [89, 59, None] [(89, 59, None)] | DM 20 EP 0.5 GE 8 GI 0.5 ES 0.4 ETA 0.15 DP 0.15 FA 0.15 TF 400 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 15 EP 0.55 GE 6 GI 1 ES 0.5 ETA 0.15 DP 0.03 FA 0.05 TF 400 NOI .02
+0 -99 [73, 56, None] [(73, 56, None)] | DM 15 EP 0.55 GE 6 GI 1 ES 0.4 ETA 0.05 DP 0.03 FA 0.3 TF 100 NOI .02
+0 -99 [67, 58, None] [(67, 58, None)] | DM 20 EP 0.5 GE 6 GI 1 ES 0.45 ETA 0.15 DP 0.15 FA 0.05 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 15 EP 0.5 GE 8 GI 1 ES 0.4 ETA 0.15 DP 0.03 FA 0.15 TF 100 NOI .02
+0 -99 [80, 59, None] [(80, 59, None)] | DM 25 EP 0.6 GE 6 GI 0.35 ES 0.45 ETA 0.1 DP 0.03 FA 0.15 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 15 EP 0.55 GE 10 GI 1 ES 0.4 ETA 0.05 DP 0.1 FA 0.15 TF 100 NOI .02
+0 -99 [2, None, None] [(2, None, None)] | DM 25 EP 0.5 GE 8 GI 0.5 ES 0.45 ETA 0.25 DP 0.03 FA 0.3 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 20 EP 0.55 GE 6 GI 2 ES 0.45 ETA 0.05 DP 0.1 FA 0.3 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 25 EP 0.65 GE 6 GI 2 ES 0.35 ETA 0.15 DP 0.03 FA 0.3 TF 400 NOI .02
+0 -99 [73, 57, None] [(73, 57, None)] | DM 30 EP 0.7 GE 10 GI 1 ES 0.4 ETA 0.15 DP 0.06 FA 0.05 TF 100 NOI .02
+3 -34 [36, 72, 89] [(62, 69, 85), (-1, 71, 90), (46, 75, 92)] | DM 15 EP 0.7 GE 8 GI 2 ES 0.4 ETA 0.1 DP 0.03 FA 0.3 TF 100 NOI .02
+3 -37 [33, 79, 95] [(56, 74, 98), (13, 84, 88), (31, 78, 100)] | DM 20 EP 0.65 GE 8 GI 1 ES 0.45 ETA 0.1 DP 0.06 FA 0.15 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 30 EP 0.7 GE 4 GI 2 ES 0.35 ETA 0.25 DP 0.15 FA 0.15 TF 400 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 30 EP 0.65 GE 10 GI 0.35 ES 0.35 ETA 0.25 DP 0.03 FA 0.3 TF 100 NOI .02
+0 -99 [67, 56, None] [(67, 56, None)] | DM 30 EP 0.5 GE 6 GI 1 ES 0.45 ETA 0.05 DP 0.03 FA 0.3 TF 100 NOI .02
+0 -99 [24, None, None] [(24, None, None)] | DM 15 EP 0.5 GE 6 GI 1 ES 0.45 ETA 0.15 DP 0.15 FA 0.3 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 20 EP 0.5 GE 8 GI 0.5 ES 0.35 ETA 0.05 DP 0.1 FA 0.15 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 20 EP 0.7 GE 6 GI 0.35 ES 0.45 ETA 0.05 DP 0.06 FA 0.3 TF 400 NOI .02
+0 -99 [65, 58, None] [(65, 58, None)] | DM 25 EP 0.5 GE 10 GI 2 ES 0.5 ETA 0.15 DP 0.1 FA 0.15 TF 400 NOI .02
+0 -99 [75, 52, None] [(75, 52, None)] | DM 25 EP 0.5 GE 4 GI 2 ES 0.4 ETA 0.25 DP 0.06 FA 0.15 TF 100 NOI .02
+0 -99 [93, 61, None] [(93, 61, None)] | DM 15 EP 0.55 GE 8 GI 1 ES 0.4 ETA 0.25 DP 0.15 FA 0.15 TF 400 NOI .02
+0 -99 [22, None, None] [(22, None, None)] | DM 20 EP 0.65 GE 10 GI 2 ES 0.35 ETA 0.25 DP 0.1 FA 0.05 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 15 EP 0.65 GE 10 GI 0.35 ES 0.35 ETA 0.05 DP 0.06 FA 0.15 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 25 EP 0.55 GE 6 GI 0.35 ES 0.45 ETA 0.05 DP 0.15 FA 0.15 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 15 EP 0.7 GE 6 GI 0.5 ES 0.5 ETA 0.05 DP 0.06 FA 0.15 TF 100 NOI .02
+0 -99 [73, 64, None] [(73, 64, None)] | DM 15 EP 0.7 GE 6 GI 0.35 ES 0.4 ETA 0.25 DP 0.15 FA 0.05 TF 100 NOI .02
+0 -99 [58, 62, None] [(58, 62, None)] | DM 30 EP 0.5 GE 4 GI 2 ES 0.35 ETA 0.1 DP 0.03 FA 0.05 TF 400 NOI .02
+0 -99 [31, None, None] [(31, None, None)] | DM 30 EP 0.6 GE 10 GI 0.5 ES 0.4 ETA 0.15 DP 0.15 FA 0.3 TF 400 NOI .02
+3 -9 [91, 71, 95] [(98, 67, 98), (76, 71, 100), (100, 76, 88)] | DM 30 EP 0.5 GE 6 GI 2 ES 0.4 ETA 0.1 DP 0.1 FA 0.3 TF 100 NOI .02
+0 -99 [13, None, None] [(13, None, None)] | DM 25 EP 0.55 GE 4 GI 1 ES 0.45 ETA 0.1 DP 0.1 FA 0.15 TF 400 NOI .02
+0 -99 [87, 56, None] [(87, 56, None)] | DM 20 EP 0.65 GE 10 GI 0.5 ES 0.5 ETA 0.15 DP 0.1 FA 0.05 TF 400 NOI .02
+3 -14 [56, 69, 87] [(62, 77, 85), (58, 61, 90), (47, 69, 85)] | DM 25 EP 0.65 GE 8 GI 2 ES 0.35 ETA 0.1 DP 0.06 FA 0.15 TF 100 NOI .02
+3 -7 [63, 73, 82] [(71, 70, 72), (55, 71, 80), (62, 78, 95)] | DM 20 EP 0.5 GE 6 GI 2 ES 0.4 ETA 0.1 DP 0.15 FA 0.15 TF 100 NOI .02
+0 -99 [42, 51, None] [(42, 51, None)] | DM 15 EP 0.5 GE 6 GI 0.35 ES 0.35 ETA 0.25 DP 0.15 FA 0.15 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 20 EP 0.7 GE 4 GI 0.5 ES 0.5 ETA 0.1 DP 0.1 FA 0.05 TF 400 NOI .02
+0 -99 [7, None, None] [(7, None, None)] | DM 25 EP 0.55 GE 6 GI 1 ES 0.4 ETA 0.15 DP 0.15 FA 0.3 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 15 EP 0.7 GE 8 GI 0.5 ES 0.5 ETA 0.05 DP 0.1 FA 0.3 TF 100 NOI .02
+0 -99 [15, None, None] [(15, None, None)] | DM 25 EP 0.65 GE 8 GI 0.35 ES 0.35 ETA 0.15 DP 0.06 FA 0.05 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 15 EP 0.65 GE 6 GI 0.5 ES 0.5 ETA 0.05 DP 0.06 FA 0.15 TF 100 NOI .02
+0 -99 [18, None, None] [(18, None, None)] | DM 20 EP 0.7 GE 6 GI 2 ES 0.45 ETA 0.25 DP 0.15 FA 0.15 TF 400 NOI .02
+0 -99 [33, None, None] [(33, None, None)] | DM 25 EP 0.5 GE 4 GI 0.5 ES 0.5 ETA 0.25 DP 0.06 FA 0.15 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 15 EP 0.55 GE 6 GI 0.35 ES 0.5 ETA 0.05 DP 0.15 FA 0.05 TF 400 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 20 EP 0.7 GE 10 GI 1 ES 0.4 ETA 0.1 DP 0.1 FA 0.3 TF 100 NOI .02
+0 -99 [49, 65, None] [(49, 65, None)] | DM 25 EP 0.55 GE 4 GI 0.35 ES 0.35 ETA 0.25 DP 0.15 FA 0.05 TF 100 NOI .02
+0 -99 [2, None, None] [(2, None, None)] | DM 15 EP 0.7 GE 10 GI 0.35 ES 0.5 ETA 0.15 DP 0.15 FA 0.15 TF 400 NOI .02
+0 -99 [98, 53, None] [(98, 53, None)] | DM 25 EP 0.5 GE 10 GI 0.35 ES 0.4 ETA 0.1 DP 0.1 FA 0.15 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 15 EP 0.7 GE 8 GI 2 ES 0.5 ETA 0.05 DP 0.03 FA 0.05 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 30 EP 0.5 GE 10 GI 0.35 ES 0.5 ETA 0.15 DP 0.1 FA 0.05 TF 400 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 15 EP 0.6 GE 8 GI 1 ES 0.35 ETA 0.15 DP 0.03 FA 0.15 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 15 EP 0.65 GE 8 GI 2 ES 0.45 ETA 0.15 DP 0.1 FA 0.3 TF 400 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 15 EP 0.5 GE 6 GI 1 ES 0.5 ETA 0.15 DP 0.03 FA 0.05 TF 100 NOI .02
+0 -99 [69, 54, None] [(69, 54, None)] | DM 30 EP 0.6 GE 4 GI 0.5 ES 0.45 ETA 0.15 DP 0.06 FA 0.05 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 25 EP 0.65 GE 4 GI 1 ES 0.4 ETA 0.05 DP 0.1 FA 0.15 TF 400 NOI .02
+0 -99 [67, 62, None] [(67, 62, None)] | DM 25 EP 0.65 GE 4 GI 0.5 ES 0.45 ETA 0.15 DP 0.06 FA 0.05 TF 100 NOI .02
+0 -99 [18, None, None] [(18, None, None)] | DM 20 EP 0.5 GE 10 GI 1 ES 0.35 ETA 0.05 DP 0.1 FA 0.15 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 15 EP 0.7 GE 10 GI 0.5 ES 0.4 ETA 0.1 DP 0.03 FA 0.3 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 20 EP 0.5 GE 4 GI 2 ES 0.35 ETA 0.1 DP 0.1 FA 0.3 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 15 EP 0.55 GE 4 GI 0.5 ES 0.35 ETA 0.1 DP 0.06 FA 0.15 TF 400 NOI .02
+0 -99 [2, None, None] [(2, None, None)] | DM 20 EP 0.65 GE 8 GI 1 ES 0.5 ETA 0.05 DP 0.06 FA 0.3 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 20 EP 0.7 GE 8 GI 2 ES 0.5 ETA 0.15 DP 0.03 FA 0.15 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 15 EP 0.7 GE 10 GI 1 ES 0.45 ETA 0.05 DP 0.15 FA 0.05 TF 400 NOI .02
+0 -99 [18, None, None] [(18, None, None)] | DM 30 EP 0.7 GE 10 GI 2 ES 0.4 ETA 0.15 DP 0.1 FA 0.3 TF 400 NOI .02
+3 -39 [31, 72, 90] [(36, 74, 90), (36, 70, 88), (20, 72, 92)] | DM 15 EP 0.6 GE 10 GI 0.5 ES 0.35 ETA 0.15 DP 0.15 FA 0.15 TF 400 NOI .02
+0 -99 [87, 59, None] [(87, 59, None)] | DM 25 EP 0.6 GE 8 GI 0.35 ES 0.35 ETA 0.25 DP 0.15 FA 0.15 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 25 EP 0.5 GE 8 GI 0.35 ES 0.45 ETA 0.25 DP 0.03 FA 0.15 TF 400 NOI .02
+0 -99 [27, None, None] [(27, None, None)] | DM 25 EP 0.7 GE 4 GI 0.5 ES 0.35 ETA 0.15 DP 0.03 FA 0.3 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 20 EP 0.6 GE 10 GI 1 ES 0.4 ETA 0.05 DP 0.06 FA 0.3 TF 400 NOI .02
+0 -99 [36, 47, None] [(36, 47, None)] | DM 30 EP 0.55 GE 10 GI 1 ES 0.4 ETA 0.25 DP 0.15 FA 0.05 TF 100 NOI .02
+0 -99 [76, 65, None] [(76, 65, None)] | DM 15 EP 0.7 GE 6 GI 0.5 ES 0.4 ETA 0.25 DP 0.15 FA 0.05 TF 100 NOI .02
+0 -99 [42, 64, None] [(42, 64, None)] | DM 25 EP 0.6 GE 4 GI 1 ES 0.5 ETA 0.25 DP 0.06 FA 0.3 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 15 EP 0.6 GE 10 GI 1 ES 0.5 ETA 0.15 DP 0.03 FA 0.3 TF 400 NOI .02
+0 -99 [82, 57, None] [(82, 57, None)] | DM 25 EP 0.65 GE 4 GI 1 ES 0.35 ETA 0.25 DP 0.03 FA 0.3 TF 100 NOI .02
+3 -26 [44, 70, 78] [(56, 72, 88), (38, 71, 82), (38, 68, 65)] | DM 25 EP 0.6 GE 10 GI 2 ES 0.5 ETA 0.05 DP 0.06 FA 0.15 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 15 EP 0.5 GE 6 GI 0.35 ES 0.35 ETA 0.25 DP 0.03 FA 0.05 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 25 EP 0.65 GE 8 GI 0.5 ES 0.35 ETA 0.05 DP 0.06 FA 0.05 TF 400 NOI .02
+3 -19 [51, 75, 87] [(56, 82, 98), (49, 73, 80), (47, 70, 82)] | DM 15 EP 0.5 GE 8 GI 1 ES 0.35 ETA 0.05 DP 0.06 FA 0.15 TF 100 NOI .02
+3 -9 [79, 71, 89] [(82, 73, 88), (73, 71, 88), (82, 69, 90)] | DM 25 EP 0.6 GE 8 GI 0.5 ES 0.4 ETA 0.1 DP 0.15 FA 0.05 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 15 EP 0.55 GE 6 GI 0.5 ES 0.4 ETA 0.15 DP 0.03 FA 0.05 TF 400 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 20 EP 0.5 GE 10 GI 0.5 ES 0.4 ETA 0.05 DP 0.1 FA 0.15 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 15 EP 0.65 GE 6 GI 0.5 ES 0.4 ETA 0.05 DP 0.03 FA 0.05 TF 100 NOI .02
+0 -99 [100, 58, None] [(100, 58, None)] | DM 30 EP 0.5 GE 8 GI 1 ES 0.5 ETA 0.05 DP 0.03 FA 0.3 TF 100 NOI .02
+0 -99 [89, 50, None] [(89, 50, None)] | DM 15 EP 0.5 GE 6 GI 1 ES 0.45 ETA 0.25 DP 0.06 FA 0.3 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 15 EP 0.65 GE 6 GI 2 ES 0.45 ETA 0.1 DP 0.03 FA 0.05 TF 100 NOI .02
+0 -99 [100, 65, None] [(100, 65, None)] | DM 30 EP 0.6 GE 8 GI 1 ES 0.45 ETA 0.25 DP 0.15 FA 0.15 TF 400 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 25 EP 0.65 GE 10 GI 0.35 ES 0.45 ETA 0.1 DP 0.1 FA 0.05 TF 400 NOI .02
+3 -9 [91, 71, 95] [(100, 66, 95), (87, 76, 100), (87, 71, 90)] | DM 25 EP 0.55 GE 8 GI 1 ES 0.45 ETA 0.25 DP 0.15 FA 0.3 TF 400 NOI .02
+0 -99 [34, None, None] [(34, None, None)] | DM 20 EP 0.7 GE 6 GI 0.5 ES 0.5 ETA 0.1 DP 0.06 FA 0.05 TF 100 NOI .02
+0 -99 [100, 58, None] [(100, 58, None)] | DM 25 EP 0.55 GE 8 GI 1 ES 0.4 ETA 0.15 DP 0.15 FA 0.15 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 30 EP 0.7 GE 4 GI 0.35 ES 0.4 ETA 0.15 DP 0.1 FA 0.3 TF 400 NOI .02
+0 -99 [65, 59, None] [(65, 59, None)] | DM 30 EP 0.55 GE 8 GI 2 ES 0.35 ETA 0.1 DP 0.1 FA 0.05 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 25 EP 0.6 GE 4 GI 0.5 ES 0.5 ETA 0.05 DP 0.1 FA 0.3 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 25 EP 0.7 GE 4 GI 0.5 ES 0.35 ETA 0.1 DP 0.06 FA 0.15 TF 400 NOI .02
+0 -99 [82, 57, None] [(82, 57, None)] | DM 15 EP 0.55 GE 8 GI 1 ES 0.5 ETA 0.1 DP 0.1 FA 0.05 TF 100 NOI .02
+0 -99 [60, 64, None] [(60, 64, None)] | DM 20 EP 0.55 GE 6 GI 0.35 ES 0.45 ETA 0.25 DP 0.15 FA 0.3 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 20 EP 0.7 GE 8 GI 0.5 ES 0.5 ETA 0.05 DP 0.1 FA 0.05 TF 100 NOI .02
+0 -99 [4, None, None] [(4, None, None)] | DM 20 EP 0.55 GE 6 GI 0.35 ES 0.4 ETA 0.25 DP 0.1 FA 0.05 TF 100 NOI .02
+0 -99 [11, None, None] [(11, None, None)] | DM 25 EP 0.5 GE 6 GI 0.5 ES 0.35 ETA 0.25 DP 0.06 FA 0.3 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 30 EP 0.7 GE 8 GI 0.5 ES 0.5 ETA 0.05 DP 0.1 FA 0.3 TF 400 NOI .02
+0 -99 [93, 60, None] [(93, 60, None)] | DM 20 EP 0.7 GE 4 GI 0.5 ES 0.45 ETA 0.25 DP 0.03 FA 0.05 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 25 EP 0.5 GE 6 GI 1 ES 0.4 ETA 0.15 DP 0.1 FA 0.15 TF 400 NOI .02
+0 -99 [78, 53, None] [(78, 53, None)] | DM 25 EP 0.7 GE 4 GI 2 ES 0.45 ETA 0.25 DP 0.03 FA 0.15 TF 100 NOI .02
+0 -99 [24, None, None] [(24, None, None)] | DM 30 EP 0.7 GE 6 GI 1 ES 0.45 ETA 0.25 DP 0.1 FA 0.3 TF 400 NOI .02
+0 -99 [56, 57, None] [(56, 57, None)] | DM 30 EP 0.65 GE 4 GI 1 ES 0.4 ETA 0.15 DP 0.03 FA 0.05 TF 400 NOI .02
+0 -99 [11, None, None] [(11, None, None)] | DM 30 EP 0.65 GE 6 GI 2 ES 0.4 ETA 0.05 DP 0.06 FA 0.05 TF 100 NOI .02
+0 -99 [71, 56, None] [(71, 56, None)] | DM 20 EP 0.6 GE 6 GI 1 ES 0.35 ETA 0.25 DP 0.1 FA 0.3 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 15 EP 0.7 GE 10 GI 2 ES 0.45 ETA 0.1 DP 0.15 FA 0.15 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 30 EP 0.7 GE 10 GI 0.5 ES 0.45 ETA 0.05 DP 0.1 FA 0.15 TF 400 NOI .02
+0 -99 [95, 54, None] [(95, 54, None)] | DM 20 EP 0.7 GE 8 GI 0.35 ES 0.5 ETA 0.15 DP 0.06 FA 0.05 TF 100 NOI .02
+0 -99 [60, 47, None] [(60, 47, None)] | DM 30 EP 0.5 GE 8 GI 1 ES 0.4 ETA 0.25 DP 0.15 FA 0.05 TF 100 NOI .02
+0 -99 [44, 58, None] [(44, 58, None)] | DM 15 EP 0.65 GE 6 GI 0.5 ES 0.5 ETA 0.25 DP 0.03 FA 0.15 TF 400 NOI .02
+0 -99 [93, 61, None] [(93, 61, None)] | DM 20 EP 0.55 GE 8 GI 0.5 ES 0.4 ETA 0.15 DP 0.06 FA 0.3 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 15 EP 0.6 GE 4 GI 2 ES 0.5 ETA 0.1 DP 0.15 FA 0.15 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 25 EP 0.55 GE 4 GI 0.35 ES 0.35 ETA 0.05 DP 0.15 FA 0.05 TF 400 NOI .02
+0 -99 [29, None, None] [(29, None, None)] | DM 30 EP 0.55 GE 10 GI 2 ES 0.35 ETA 0.1 DP 0.15 FA 0.15 TF 400 NOI .02
+3 -19 [51, 82, 94] [(58, 76, 98), (47, 81, 90), (47, 89, 95)] | DM 30 EP 0.65 GE 8 GI 0.5 ES 0.45 ETA 0.1 DP 0.1 FA 0.3 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 20 EP 0.65 GE 8 GI 2 ES 0.45 ETA 0.05 DP 0.15 FA 0.05 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 25 EP 0.65 GE 10 GI 1 ES 0.35 ETA 0.1 DP 0.15 FA 0.3 TF 400 NOI .02
+3 -4 [85, 76, 90] [(84, 78, 88), (80, 73, 88), (91, 76, 95)] | DM 25 EP 0.6 GE 6 GI 1 ES 0.4 ETA 0.05 DP 0.03 FA 0.3 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 20 EP 0.55 GE 10 GI 0.5 ES 0.35 ETA 0.05 DP 0.15 FA 0.05 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 20 EP 0.6 GE 8 GI 1 ES 0.5 ETA 0.05 DP 0.15 FA 0.15 TF 400 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 25 EP 0.6 GE 10 GI 1 ES 0.45 ETA 0.1 DP 0.03 FA 0.15 TF 100 NOI .02
+0 -99 [20, None, None] [(20, None, None)] | DM 30 EP 0.55 GE 10 GI 0.35 ES 0.35 ETA 0.15 DP 0.1 FA 0.15 TF 400 NOI .02
+3 -19 [51, 77, 97] [(46, 78, 92), (62, 72, 100), (45, 80, 100)] | DM 30 EP 0.7 GE 6 GI 1 ES 0.4 ETA 0.15 DP 0.06 FA 0.3 TF 100 NOI .02
+0 -99 [31, None, None] [(31, None, None)] | DM 25 EP 0.7 GE 10 GI 1 ES 0.5 ETA 0.25 DP 0.06 FA 0.05 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 20 EP 0.7 GE 6 GI 0.35 ES 0.45 ETA 0.05 DP 0.1 FA 0.15 TF 100 NOI .02
+0 -99 [93, 63, None] [(93, 63, None)] | DM 25 EP 0.6 GE 8 GI 2 ES 0.4 ETA 0.15 DP 0.06 FA 0.15 TF 400 NOI .02
+0 -99 [11, None, None] [(11, None, None)] | DM 30 EP 0.55 GE 8 GI 0.35 ES 0.5 ETA 0.05 DP 0.1 FA 0.05 TF 400 NOI .02
+0 -99 [24, None, None] [(24, None, None)] | DM 20 EP 0.5 GE 6 GI 1 ES 0.4 ETA 0.25 DP 0.15 FA 0.15 TF 400 NOI .02
+3 -7 [75, 73, 88] [(93, 73, 90), (60, 65, 80), (73, 81, 95)] | DM 30 EP 0.55 GE 4 GI 2 ES 0.45 ETA 0.1 DP 0.06 FA 0.05 TF 400 NOI .02
+0 -99 [93, 52, None] [(93, 52, None)] | DM 20 EP 0.55 GE 6 GI 0.5 ES 0.4 ETA 0.1 DP 0.03 FA 0.15 TF 100 NOI .02
+0 -99 [5, None, None] [(5, None, None)] | DM 20 EP 0.65 GE 10 GI 0.35 ES 0.35 ETA 0.1 DP 0.15 FA 0.3 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 20 EP 0.6 GE 6 GI 1 ES 0.45 ETA 0.05 DP 0.15 FA 0.15 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 30 EP 0.55 GE 6 GI 0.5 ES 0.35 ETA 0.15 DP 0.03 FA 0.15 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 15 EP 0.5 GE 4 GI 2 ES 0.45 ETA 0.05 DP 0.15 FA 0.3 TF 400 NOI .02
+3 -19 [51, 77, 91] [(44, 83, 100), (53, 66, 90), (56, 81, 82)] | DM 30 EP 0.55 GE 8 GI 1 ES 0.4 ETA 0.05 DP 0.1 FA 0.05 TF 100 NOI .02
+0 -99 [64, 61, None] [(64, 61, None)] | DM 25 EP 0.55 GE 10 GI 1 ES 0.45 ETA 0.25 DP 0.15 FA 0.15 TF 400 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 30 EP 0.7 GE 10 GI 0.35 ES 0.35 ETA 0.1 DP 0.03 FA 0.05 TF 400 NOI .02
+0 -99 [100, 61, None] [(100, 61, None)] | DM 20 EP 0.55 GE 4 GI 0.5 ES 0.4 ETA 0.1 DP 0.03 FA 0.05 TF 400 NOI .02
+0 -99 [67, 64, None] [(67, 64, None)] | DM 30 EP 0.55 GE 8 GI 0.35 ES 0.45 ETA 0.05 DP 0.06 FA 0.3 TF 100 NOI .02
+0 -99 [9, None, None] [(9, None, None)] | DM 30 EP 0.55 GE 4 GI 1 ES 0.4 ETA 0.1 DP 0.1 FA 0.05 TF 400 NOI .02
+0 -99 [85, 50, None] [(85, 50, None)] | DM 15 EP 0.65 GE 4 GI 2 ES 0.35 ETA 0.25 DP 0.03 FA 0.05 TF 400 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 30 EP 0.55 GE 10 GI 2 ES 0.45 ETA 0.25 DP 0.03 FA 0.05 TF 100 NOI .02
+3 -14 [63, 66, 70] [(73, 66, 75), (60, 68, 72), (55, 64, 62)] | DM 25 EP 0.65 GE 6 GI 0.5 ES 0.45 ETA 0.25 DP 0.1 FA 0.3 TF 100 NOI .02
+0 -99 [20, None, None] [(20, None, None)] | DM 15 EP 0.7 GE 10 GI 0.5 ES 0.35 ETA 0.15 DP 0.15 FA 0.3 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 30 EP 0.7 GE 8 GI 2 ES 0.35 ETA 0.05 DP 0.1 FA 0.3 TF 400 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 30 EP 0.55 GE 8 GI 1 ES 0.5 ETA 0.25 DP 0.03 FA 0.15 TF 100 NOI .02
+3 -14 [82, 66, 84] [(64, 67, 88), (93, 69, 85), (89, 62, 78)] | DM 25 EP 0.5 GE 4 GI 1 ES 0.35 ETA 0.1 DP 0.03 FA 0.3 TF 100 NOI .02
+0 -99 [20, None, None] [(20, None, None)] | DM 30 EP 0.55 GE 8 GI 0.35 ES 0.35 ETA 0.1 DP 0.15 FA 0.05 TF 400 NOI .02
+0 -99 [5, None, None] [(5, None, None)] | DM 25 EP 0.6 GE 8 GI 0.5 ES 0.35 ETA 0.1 DP 0.15 FA 0.05 TF 400 NOI .02
+0 -99 [14, None, None] [(14, None, None)] | DM 30 EP 0.7 GE 8 GI 1 ES 0.4 ETA 0.05 DP 0.06 FA 0.15 TF 100 NOI .02
+3 -27 [43, 75, 99] [(55, 71, 100), (18, 75, 98), (56, 80, 98)] | DM 30 EP 0.65 GE 8 GI 0.5 ES 0.45 ETA 0.25 DP 0.15 FA 0.3 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 30 EP 0.6 GE 4 GI 1 ES 0.35 ETA 0.25 DP 0.03 FA 0.05 TF 400 NOI .02
+0 -99 [7, None, None] [(7, None, None)] | DM 30 EP 0.5 GE 10 GI 1 ES 0.35 ETA 0.1 DP 0.06 FA 0.05 TF 100 NOI .02
+0 -99 [4, None, None] [(4, None, None)] | DM 15 EP 0.5 GE 8 GI 0.5 ES 0.4 ETA 0.1 DP 0.06 FA 0.05 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 25 EP 0.7 GE 10 GI 1 ES 0.4 ETA 0.15 DP 0.06 FA 0.05 TF 400 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 20 EP 0.5 GE 10 GI 2 ES 0.45 ETA 0.15 DP 0.06 FA 0.05 TF 100 NOI .02
+0 -99 [33, None, None] [(33, None, None)] | DM 20 EP 0.5 GE 8 GI 0.35 ES 0.5 ETA 0.15 DP 0.06 FA 0.05 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 20 EP 0.7 GE 10 GI 0.35 ES 0.5 ETA 0.05 DP 0.15 FA 0.15 TF 400 NOI .02
+0 -99 [40, 54, None] [(40, 54, None)] | DM 15 EP 0.5 GE 10 GI 1 ES 0.5 ETA 0.25 DP 0.15 FA 0.05 TF 100 NOI .02
+0 -99 [2, None, None] [(2, None, None)] | DM 25 EP 0.55 GE 6 GI 2 ES 0.35 ETA 0.25 DP 0.15 FA 0.3 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 20 EP 0.55 GE 10 GI 0.35 ES 0.45 ETA 0.25 DP 0.06 FA 0.3 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 15 EP 0.55 GE 6 GI 2 ES 0.35 ETA 0.1 DP 0.15 FA 0.15 TF 400 NOI .02
+0 -99 [25, None, None] [(25, None, None)] | DM 30 EP 0.7 GE 10 GI 0.35 ES 0.5 ETA 0.1 DP 0.15 FA 0.05 TF 100 NOI .02
+0 -99 [13, None, None] [(13, None, None)] | DM 25 EP 0.65 GE 10 GI 0.35 ES 0.4 ETA 0.15 DP 0.15 FA 0.3 TF 400 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 25 EP 0.65 GE 8 GI 0.35 ES 0.45 ETA 0.1 DP 0.03 FA 0.15 TF 400 NOI .02
+0 -99 [31, None, None] [(31, None, None)] | DM 15 EP 0.65 GE 6 GI 2 ES 0.5 ETA 0.1 DP 0.03 FA 0.15 TF 100 NOI .02
+0 -99 [20, None, None] [(20, None, None)] | DM 30 EP 0.7 GE 4 GI 0.5 ES 0.35 ETA 0.25 DP 0.03 FA 0.15 TF 100 NOI .02
+3 -5 [65, 75, 93] [(60, 78, 92), (55, 76, 90), (80, 72, 98)] | DM 25 EP 0.7 GE 4 GI 1 ES 0.4 ETA 0.15 DP 0.03 FA 0.3 TF 100 NOI .02
+0 -99 [87, 64, None] [(87, 64, None)] | DM 30 EP 0.7 GE 8 GI 1 ES 0.4 ETA 0.15 DP 0.06 FA 0.15 TF 100 NOI .02
+3 -35 [35, 70, 89] [(36, 72, 88), (38, 66, 90), (31, 71, 90)] | DM 25 EP 0.5 GE 4 GI 0.35 ES 0.35 ETA 0.15 DP 0.1 FA 0.15 TF 100 NOI .02
+0 -99 [4, None, None] [(4, None, None)] | DM 25 EP 0.55 GE 6 GI 0.5 ES 0.4 ETA 0.05 DP 0.1 FA 0.15 TF 100 NOI .02
+0 -99 [13, None, None] [(13, None, None)] | DM 20 EP 0.55 GE 4 GI 1 ES 0.5 ETA 0.1 DP 0.06 FA 0.05 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 20 EP 0.65 GE 4 GI 1 ES 0.4 ETA 0.15 DP 0.15 FA 0.15 TF 100 NOI .02
+0 -99 [100, 54, None] [(100, 54, None)] | DM 15 EP 0.5 GE 6 GI 0.35 ES 0.5 ETA 0.25 DP 0.03 FA 0.3 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 30 EP 0.65 GE 4 GI 0.5 ES 0.35 ETA 0.1 DP 0.1 FA 0.05 TF 400 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 25 EP 0.6 GE 8 GI 1 ES 0.45 ETA 0.05 DP 0.03 FA 0.05 TF 400 NOI .02
+3 -17 [60, 63, 97] [(82, 68, 92), (-1, 56, 100), (98, 66, 98)] | DM 20 EP 0.55 GE 8 GI 1 ES 0.45 ETA 0.15 DP 0.03 FA 0.3 TF 400 NOI .02
+0 -99 [5, None, None] [(5, None, None)] | DM 20 EP 0.5 GE 6 GI 0.5 ES 0.35 ETA 0.25 DP 0.03 FA 0.3 TF 100 NOI .02
+0 -99 [85, 56, None] [(85, 56, None)] | DM 15 EP 0.55 GE 4 GI 1 ES 0.5 ETA 0.15 DP 0.03 FA 0.05 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 15 EP 0.7 GE 8 GI 0.5 ES 0.5 ETA 0.05 DP 0.1 FA 0.15 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 30 EP 0.65 GE 10 GI 1 ES 0.35 ETA 0.1 DP 0.15 FA 0.3 TF 400 NOI .02
+3 -3 [76, 77, 94] [(80, 82, 95), (58, 69, 98), (89, 79, 88)] | DM 30 EP 0.55 GE 4 GI 0.5 ES 0.4 ETA 0.05 DP 0.03 FA 0.05 TF 400 NOI .02
+0 -99 [16, None, None] [(16, None, None)] | DM 30 EP 0.5 GE 10 GI 2 ES 0.35 ETA 0.05 DP 0.06 FA 0.3 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 30 EP 0.7 GE 8 GI 0.35 ES 0.4 ETA 0.1 DP 0.1 FA 0.3 TF 400 NOI .02
+0 -99 [15, None, None] [(15, None, None)] | DM 25 EP 0.7 GE 4 GI 1 ES 0.4 ETA 0.1 DP 0.06 FA 0.05 TF 100 NOI .02
+3 -36 [34, 66, 93] [(40, 72, 80), (38, 52, 98), (24, 73, 100)] | DM 20 EP 0.7 GE 6 GI 0.35 ES 0.35 ETA 0.15 DP 0.06 FA 0.05 TF 400 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 30 EP 0.65 GE 6 GI 0.5 ES 0.5 ETA 0.05 DP 0.15 FA 0.05 TF 100 NOI .02
+0 -99 [40, 59, None] [(40, 59, None)] | DM 30 EP 0.55 GE 4 GI 2 ES 0.45 ETA 0.05 DP 0.06 FA 0.05 TF 100 NOI .02
+0 -99 [-1, None, None] [(-1, None, None)] | DM 20 EP 0.6 GE 10 GI 2 ES 0.45 ETA 0.25 DP 0.06 FA 0.15 TF 400 NOI .02
+0 -99 [11, None, None] [(11, None, None)] | DM 30 EP 0.6 GE 10 GI 0.5 ES 0.5 ETA 0.05 DP 0.06 FA 0.3 TF 400 NOI .02
+0 -99 [5, None, None] [(5, None, None)] | DM 30 EP 0.6 GE 4 GI 1 ES 0.35 ETA 0.15 DP 0.1 FA 0.05 TF 100 NOI .02
+0 -99 [0, None, None] [(0, None, None)] | DM 15 EP 0.5 GE 10 GI 2 ES 0.35 ETA 0.25 DP 0.03 FA 0.3 TF 100 NOI .02
+0 -99 [82, 56, None] [(82, 56, None)] | DM 15 EP 0.6 GE 8 GI 0.35 ES 0.35 ETA 0.15 DP 0.06 FA 0.05 TF 400 NOI .02
