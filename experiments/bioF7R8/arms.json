@@ -1,0 +1,61 @@
+{
+ "q2": "WD 3 TH 1.327 W0 0.03405 GI 1.156 ETA 0.173 TX 3.333 FA 0.2625 TF 37.23 HP 0.005106 HR 0.1 TA 3.423 TB 6.256 PC 0.7865 NOI 0.02 DP 0.0583 GL 0.01652 TS 55.93 DM 9.981",
+ "arms": {
+  "fixed": "HX 1.5 HP .005 DP .03 GI .8 ETA .173 HR .1 NOI .08 GL .004",
+  "own": "HX 1.5 HP .005 DP .03 GI .8 ETA .173 HR .1 NOI .08 GL .004 TR 100000",
+  "new": "NEWR 1 HX 7.2 HP 0.005 DP 0.02 GI 1.156 ETA 0.1 HR 0.1 NOI 0.1 GL 0.05 FA 0.156 TH 2.5 TX 3.333 TF 75.78 W0 0.0272 PC 0.9875 TS 56 TA 3.4 TB 6.3",
+  "new_cut": "NEWR 1 HX 7.2 HP 0.005 DP 0.02 GI 1.156 ETA 0.1 HR 0.1 NOI 0.1 GL 0.05 FA 0.156 TH 2.5 TX 3.333 TF 75.78 W0 0.0272 PC 0.9875 TS 56 TA 3.4 TB 6.3 CUT 1",
+  "new_HP_x.7": "NEWR 1 HX 7.2 HP 0.005 DP 0.02 GI 1.156 ETA 0.1 HR 0.1 NOI 0.1 GL 0.05 FA 0.156 TH 2.5 TX 3.333 TF 75.78 W0 0.0272 PC 0.9875 TS 56 TA 3.4 TB 6.3 HP .0035",
+  "new_HP_x1.4": "NEWR 1 HX 7.2 HP 0.005 DP 0.02 GI 1.156 ETA 0.1 HR 0.1 NOI 0.1 GL 0.05 FA 0.156 TH 2.5 TX 3.333 TF 75.78 W0 0.0272 PC 0.9875 TS 56 TA 3.4 TB 6.3 HP .007"
+ },
+ "sizes": {
+  "fixed": [
+   2,
+   3,
+   4,
+   6,
+   8,
+   12
+  ],
+  "own": [
+   2,
+   4,
+   8
+  ],
+  "new": [
+   2,
+   3,
+   4,
+   6,
+   8,
+   12
+  ],
+  "new_cut": [
+   2,
+   4,
+   8
+  ],
+  "new_HP_x.7": [
+   2,
+   4,
+   8
+  ],
+  "new_HP_x1.4": [
+   2,
+   4,
+   8
+  ]
+ },
+ "big": {
+  "xor": "BIG 1 NE 1344",
+  "mem": "BIG 2 NE 1920"
+ },
+ "seeds": [
+  250000,
+  12
+ ],
+ "big_seeds": [
+  250000,
+  8
+ ]
+}
