@@ -1,0 +1,32 @@
+7 A burst=0.000 acc=98.516 silent=0.859 wrong=0.391 tie=0.234 initial=37.186 before=0.039 trained=46.768 after=0.058 change=0.020
+7 C burst=0.000 acc=91.016 silent=0.000 wrong=6.719 tie=2.266 initial=37.186 before=0.039 trained=46.611 after=0.124 change=0.085
+7 W burst=0.000 acc=66.562 silent=0.000 wrong=25.625 tie=7.812 initial=15.009 before=0.132 trained=43.677 after=2.254 change=2.121
+7 D burst=0.000 acc=56.562 silent=0.000 wrong=32.656 tie=10.781 initial=15.009 before=0.132 trained=38.795 after=1.927 change=1.795
+18 A burst=0.000 acc=13.594 silent=79.531 wrong=5.312 tie=1.562 initial=28.780 before=0.030 trained=40.160 after=0.722 change=0.692 cut=13.594 replay=100.000 same=13.984 opposite=5.820 donor=13.945 opp_silent=78.711 contrast=8.164
+acc > 60  13.5938 [5.9451, 21.2424] 기각
+cut > 55  13.5938 [5.9451, 21.2424] 기각
+contrast > 10  8.1641 [2.4434, 13.8847] 미결
+donor > 50  13.9453 [6.1084, 21.7822] 기각
+change > 1  0.6917 [0.3923, 0.9912] 기각
+미채택
+18 C burst=0.000 acc=27.031 silent=66.641 wrong=5.312 tie=1.016 initial=28.780 before=0.030 trained=35.402 after=1.539 change=1.508 cut=26.953 replay=100.000 same=26.328 opposite=5.391 donor=26.484 opp_silent=66.758 contrast=20.938
+acc > 60  27.0312 [15.6083, 38.4542] 기각
+cut > 55  26.9531 [15.4830, 38.4233] 기각
+contrast > 10  20.9375 [10.1879, 31.6871] 지지
+donor > 50  26.4844 [16.0526, 36.9162] 기각
+change > 1  1.5082 [0.9733, 2.0432] 미결
+미채택
+18 W burst=0.000 acc=23.828 silent=68.672 wrong=5.859 tie=1.641 initial=39.022 before=0.103 trained=30.225 after=2.820 change=2.716 cut=23.594 replay=100.000 same=21.797 opposite=6.914 donor=22.578 opp_silent=69.023 contrast=14.883
+acc > 60  23.8281 [11.8464, 35.8098] 기각
+cut > 55  23.5938 [11.8633, 35.3242] 기각
+contrast > 10  14.8828 [3.8242, 25.9414] 미결
+donor > 50  22.5781 [11.4374, 33.7188] 기각
+change > 1  2.7165 [1.7214, 3.7115] 지지
+미채택
+18 D burst=0.000 acc=46.406 silent=9.688 wrong=36.797 tie=7.109 initial=39.022 before=0.103 trained=24.071 after=9.328 change=9.225 cut=46.250 replay=100.000 same=45.312 opposite=37.617 donor=45.117 opp_silent=9.922 contrast=7.695
+acc > 60  46.4062 [36.8289, 55.9836] 기각
+cut > 55  46.2500 [37.2676, 55.2324] 미결
+contrast > 10  7.6953 [-1.0216, 16.4122] 미결
+donor > 50  45.1172 [35.5237, 54.7107] 미결
+change > 1  9.2247 [6.9199, 11.5296] 지지
+미채택
