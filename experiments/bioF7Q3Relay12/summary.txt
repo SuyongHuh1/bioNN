@@ -1,0 +1,50 @@
+488 matches 32 max current error 5.6975778939e-07
+diff
+5 hit=94.4531 wrong=2.0703 silent=2.3047 pred=0.8837 real=15.9930 firstC=85.2604 firstW=3.2552 firstEq=9.1797 peakC=0.6564 peakW=-0.0831 inh=0.3868 Ip=0.0297 Ib=0.5079 tp=28.7246 tb=28.9406 net=0.4167 P=-0.0259 B=0.3613 A=0.0146 g=-0.0362 O=0.1028
+pooled n=592 nStrong=591 nSW=12 nWrong=12 nWrongPos=8 nDec=573 nLin=560 nPeak=544
+40 hit=29.3359 wrong=50.4297 silent=15.8333 pred=5.8542 real=11.9944 firstC=30.6250 firstW=48.8021 firstEq=4.7396 peakC=-0.0055 peakW=0.2236 inh=0.1796 Ip=0.1738 Ib=0.3499 tp=28.7562 tb=29.5725 net=-0.2117 P=-0.2170 B=0.1965 A=-0.0472 g=-0.1250 O=-0.0191
+pooled n=592 nStrong=430 nSW=135 nWrong=287 nWrongPos=8 nDec=469 nLin=437 nPeak=458
+delta hit pp cutP:+7.1484 [+0.0505,+14.2464] cutB:-29.3359 [-45.5958,-13.0761] delayP:-0.1302 [-3.2098,+2.9494] delayB:+7.8776 [+2.4709,+13.2843] cutA:+1.1849 [-2.3610,+4.7308] cutg:-4.6875 [-12.0590,+2.6840]
+P delta -0.1911 [-0.2559,-0.1263] weights -0.0360 [-0.0641,-0.0078] history -0.1551 [-0.2045,-0.1057]
+B delta -0.1648 [-0.2513,-0.0784] weights -0.0472 [-0.1249,+0.0304] history -0.1176 [-0.1633,-0.0719]
+A delta -0.0618 [-0.0665,-0.0570] weights -0.0603 [-0.0647,-0.0559] history -0.0015 [-0.0032,+0.0002]
+g delta -0.0888 [-0.1028,-0.0748] weights -0.0840 [-0.0947,-0.0732] history -0.0048 [-0.0160,+0.0063]
+O delta -0.1219 [-0.1792,-0.0645] weights +0.0054 [-0.0054,+0.0161] history -0.1272 [-0.1933,-0.0612]
+total -0.6284 [-0.8242,-0.4326] weights -0.2221 [-0.3189,-0.1252] history -0.4063 [-0.5302,-0.2825]
+same
+5 hit=95.5078 wrong=2.7344 silent=1.5625 pred=0.9199 real=16.6699 firstC=85.6120 firstW=3.5807 firstEq=9.2448 peakC=0.6768 peakW=-0.0947 inh=0.3891 Ip=0.0295 Ib=0.5289 tp=28.7939 tb=28.9903 net=0.4249 P=0.0255 B=0.3689 A=-0.0141 g=0.0326 O=0.0120
+pooled n=432 nStrong=429 nSW=13 nWrong=13 nWrongPos=5 nDec=423 nLin=409 nPeak=403
+40 hit=93.4896 wrong=2.1484 silent=3.5156 pred=5.7526 real=12.0814 firstC=94.0755 firstW=1.9531 firstEq=0.4557 peakC=0.7341 peakW=-0.5653 inh=0.2580 Ip=0.1738 Ib=0.3606 tp=28.8028 tb=29.5956 net=0.6479 P=0.2223 B=0.1885 A=0.0477 g=0.1218 O=0.0675
+pooled n=432 nStrong=309 nSW=11 nWrong=11 nWrongPos=3 nDec=412 nLin=404 nPeak=401
+delta hit pp cutP:-28.8411 [-43.6811,-14.0012] cutB:-47.5260 [-65.6750,-29.3771] delayP:+0.0000 [-1.2837,+1.2837] delayB:-1.3672 [-4.4445,+1.7101] cutA:-3.8411 [-8.4641,+0.7818] cutg:-26.4323 [-41.2485,-11.6161]
+H
+5 hit=92.4805 wrong=2.5391 silent=2.0508 pred=16.9688 real=16.9688 firstC=82.7148 firstW=4.4922 firstEq=10.7422 peakC=0.6326 peakW=-0.0506 inh=0.5769 Ip=0.5459 Ib=0.0000 tp=28.9955 tb=nan net=0.4220 P=0.3769 B=0.0000 A=-0.0145 g=0.0343 O=0.0253
+pooled n=1024 nStrong=0 nSW=0 nWrong=26 nWrongPos=12 nDec=973 nLin=954 nPeak=916
+40 hit=98.9258 wrong=0.0000 silent=1.0742 pred=18.7832 real=18.7832 firstC=98.9258 firstW=0.0000 firstEq=0.0000 peakC=0.7979 peakW=-0.9114 inh=0.8824 Ip=0.4948 Ib=0.0000 tp=28.6409 tb=nan net=0.8385 P=0.5767 B=0.0000 A=0.0454 g=0.1179 O=0.0985
+pooled n=1024 nStrong=0 nSW=0 nWrong=0 nWrongPos=0 nDec=1013 nLin=1013 nPeak=1011
+delta hit pp cutP:-94.4336 [-99.4454,-89.4218] cutB:+0.0000 [+0.0000,+0.0000] delayP:+0.8789 [-0.3998,+2.1576] delayB:+0.0000 [+0.0000,+0.0000] cutA:-1.3672 [-3.0502,+0.3158] cutg:-23.6328 [-32.7976,-14.4680]
+489 matches 0 max current error 6.7102426282e-07
+diff
+5 hit=95.4334 wrong=1.8173 silent=1.2444 pred=0.9575 real=16.4670 firstC=88.8690 firstW=1.9215 firstEq=7.9650 peakC=0.6176 peakW=-0.1187 inh=0.5006 Ip=0.0306 Ib=0.5113 tp=28.6795 tb=28.9469 net=0.4334 P=-0.0284 B=0.3696 A=0.0138 g=-0.0370 O=0.1154
+pooled n=592 nStrong=592 nSW=11 nWrong=11 nWrongPos=6 nDec=576 nLin=563 nPeak=558
+40 hit=26.2984 wrong=56.1440 silent=13.4226 pred=5.8583 real=11.5446 firstC=24.1722 firstW=57.3140 firstEq=5.0911 peakC=0.0037 peakW=0.3273 inh=0.2668 Ip=0.1715 Ib=0.3469 tp=28.7857 tb=29.6067 net=-0.2755 P=-0.2230 B=0.1724 A=-0.0492 g=-0.1428 O=-0.0329
+pooled n=592 nStrong=434 nSW=157 nWrong=310 nWrongPos=10 nDec=481 nLin=452 nPeak=450
+delta hit pp cutP:+7.2117 [+0.2384,+14.1849] cutB:-26.1031 [-45.0564,-7.1497] delayP:-1.8917 [-5.0809,+1.2974] delayB:+6.4900 [-1.4385,+14.4184] cutA:+1.8508 [-2.5731,+6.2747] cutg:-4.0644 [-15.0965,+6.9677]
+P delta -0.1946 [-0.2708,-0.1185] weights -0.0338 [-0.0562,-0.0115] history -0.1608 [-0.2190,-0.1027]
+B delta -0.1972 [-0.2949,-0.0994] weights -0.0654 [-0.1475,+0.0167] history -0.1318 [-0.1706,-0.0930]
+A delta -0.0630 [-0.0708,-0.0551] weights -0.0608 [-0.0672,-0.0543] history -0.0022 [-0.0041,-0.0004]
+g delta -0.1058 [-0.1315,-0.0802] weights -0.0933 [-0.1147,-0.0718] history -0.0125 [-0.0220,-0.0031]
+O delta -0.1483 [-0.2295,-0.0671] weights +0.0021 [-0.0061,+0.0103] history -0.1504 [-0.2364,-0.0644]
+total -0.7089 [-0.9675,-0.4502] weights -0.2512 [-0.3641,-0.1382] history -0.4577 [-0.6137,-0.3017]
+same
+5 hit=94.8568 wrong=2.0182 silent=0.9766 pred=1.0423 real=16.3646 firstC=88.2812 firstW=4.0365 firstEq=6.7057 peakC=0.6513 peakW=-0.1201 inh=0.5662 Ip=0.0326 Ib=0.5053 tp=nan tb=28.9420 net=0.4237 P=0.0295 B=0.3648 A=-0.0142 g=0.0369 O=0.0067
+pooled n=432 nStrong=431 nSW=9 nWrong=9 nWrongPos=2 nDec=418 nLin=408 nPeak=403
+40 hit=94.9870 wrong=1.4323 silent=2.6042 pred=5.8190 real=11.6302 firstC=95.7682 firstW=0.8464 firstEq=0.7812 peakC=0.7614 peakW=-0.5190 inh=0.4408 Ip=0.1730 Ib=0.3470 tp=28.7426 tb=29.6115 net=0.6714 P=0.2291 B=0.1727 A=0.0500 g=0.1411 O=0.0786
+pooled n=432 nStrong=297 nSW=7 nWrong=7 nWrongPos=3 nDec=415 nLin=407 nPeak=409
+delta hit pp cutP:-25.6510 [-39.9516,-11.3505] cutB:-45.4427 [-69.7804,-21.1050] delayP:-0.1302 [-2.9646,+2.7042] delayB:-1.2370 [-4.6393,+2.1653] cutA:-5.5990 [-11.2089,+0.0110] cutg:-28.0599 [-39.4656,-16.6542]
+H
+5 hit=93.4570 wrong=2.7344 silent=2.0508 pred=17.1006 real=17.1006 firstC=84.4727 firstW=3.7109 firstEq=9.7656 peakC=0.6485 peakW=-0.0537 inh=0.9079 Ip=0.5459 Ib=0.0000 tp=28.9380 tb=nan net=0.4601 P=0.4059 B=0.0000 A=-0.0138 g=0.0362 O=0.0318
+pooled n=1024 nStrong=0 nSW=0 nWrong=28 nWrongPos=13 nDec=985 nLin=963 nPeak=935
+40 hit=99.4141 wrong=0.0000 silent=0.5859 pred=18.8066 real=18.8066 firstC=98.7305 firstW=0.1953 firstEq=0.4883 peakC=0.8349 peakW=-0.8645 inh=0.8874 Ip=0.4896 Ib=0.0000 tp=28.6363 tb=nan net=0.8751 P=0.5882 B=0.0000 A=0.0465 g=0.1307 O=0.1097
+pooled n=1024 nStrong=0 nSW=0 nWrong=0 nWrongPos=0 nDec=1018 nLin=1018 nPeak=1017
+delta hit pp cutP:-92.9688 [-98.1436,-87.7939] cutB:+0.0000 [+0.0000,+0.0000] delayP:+0.5859 [-0.5024,+1.6743] delayB:+0.0000 [+0.0000,+0.0000] cutA:-2.3438 [-5.0669,+0.3794] cutg:-19.9219 [-31.2685,-8.5752]
