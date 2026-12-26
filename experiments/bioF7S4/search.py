@@ -3,9 +3,10 @@ from concurrent.futures import ThreadPoolExecutor
 # 개발용 훑기. python3 search.py 개수 난수 "과제 과제" 남길수
 n,rs,T,keep=int(sys.argv[1]),int(sys.argv[2]),sys.argv[3].split(),int(sys.argv[4]);R=open('r10.txt').read().split()+['DLY','0'];q=random.Random(rs);c=q.choice
 def cfg():
-    s=c([0,100,200,300]);x=dict(BR=1,TB=c([8,20,40]),BT=round(.5*16**q.random(),2),PT=c([6,12,24,40]),PR=c([10,40,100,200]),PG=round(.05*10**q.random(),3),DLR=c([0,0,.01,.05]),FA=c([.13,.3]),spare=s)
-    if s:x.update(INW=c([.1,.25,.5,.8]),INP=c([.05,.1,.2]))
-    x.update(c([dict(AGE=.5,SC=8),dict(AGE=.5,SC=8),dict(AGE=.25,SC=6),{}]));return ' '.join(f'{k} {v}' for k,v in x.items())
+    x=dict(spare=300,INW=c([.5,.8]),INP=c([.1,.2]),EPI=c([.2,.3,.4,.5]),PAYI=c([.008,.015,.02,.028]),FA=c([.13,.3,.6]),TF=c([40,150]),SCI=c([.2,.35,.6]),GI=c([.1,.3]),ES=c([.4,.6,.8]),DLR=c([0,0,.003]),PAY=c([.02,.035]))
+    x.update(c([dict(AGE=.5,SC=8),dict(AGE=.25,SC=6),{}]))
+    if q.random()<.5:x.update(BR=1,TB=c([8,20,40]),BT=round(1*8**q.random(),2),PT=c([6,12,24]),PR=c([40,100,200]),PG=round(.05*8**q.random(),3))
+    return ' '.join(f'{k} {v}' for k,v in x.items())
 def run(x,t,s):
     o=subprocess.run(['./battery',str(s),t]+R+x.split(),capture_output=True,text=True).stdout.split('\n')
     v=[l.split(',') for l in o if ',' in l and 'overlap' not in l and 'look' not in l];return (0,1) if not v or v[0][2]=='burst' else (sum(float(a[3]) for a in v)/len(v),sum(float(a[4]) for a in v)/len(v))
