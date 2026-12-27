@@ -1,0 +1,10 @@
+경주 승자 검사 {'ok': 2938}
+원래 / 빠른 판: 정답 %, 접점, 쓰는 쌍 [84.0, 353, 128, 83.8, 352.7, 128]
+멀쩡한 회로 통과
+고장 1 잡음 ['contacts listed in cells != contacts with counters']
+고장 2 잡음 ['hits outside 1..visits']
+고장 3 잡음 ['index by future wrong']
+고장 4 잡음 ['free + used != all pairs']
+고장 5 잡음 ['write requests do not balance']
+고장 6 잡음 ['contact for something never requested']
+고장 7 잡음 ['contacts != index by cue']
