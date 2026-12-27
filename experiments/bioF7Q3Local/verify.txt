@@ -1,0 +1,12 @@
+rule 검수 통과 | 묶음 4 제 접점 193
+none 검수 통과 | 묶음 0 제 접점 306
+rule 검수 통과 | 묶음 4 제 접점 156
+mix 검수 통과 | 묶음 4 제 접점 274
+묶는 경주, 채워지는 틱: {'같음': 2839, '다름': 0}
+답하는 경주, 전하를 쌓아 나온 답이 같음: 16000/16000
+고장 1 잡음 ['strength out of range']
+고장 2 잡음 ['contact on a blank branch']
+고장 3 잡음 ['strength out of range']
+고장 4 잡음 ['pair with two outcomes']
+고장 5 잡음 ['branch with two contexts']
+고장 6 잡음 ['contacts of a bundle nobody is in']
