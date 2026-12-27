@@ -31,7 +31,7 @@ class Core2(Core):
         s.w = dict(zip(delays, w)); s.v = v; s.reliab = reliab
         s.str = {}                       # (cell, delay, A) -> [hits, visits, confirmed since last visit]
         s.by = defaultdict(set)          # A -> its contacts (index only)
-    def _of(s, a, g): return [k for k in s.by[a] if s.cells[k[0]]['g'].get(k[1]) == g]
+    def _of(s, a, g): return sorted(k for k in s.by[a] if s.cells[k[0]]['g'].get(k[1]) == g)
     def _drop(s, k):
         p,d,a = k; c = s.cells[p]; del s.str[k]; s.by[a].discard(k); c['a'].discard((d,a))
         if not any(e == d for e,_ in c['a']): c['g'].pop(d, None)
@@ -56,7 +56,7 @@ class Core2(Core):
         super()._commit()
         if before is None: return
         for p,c in list(s.cells.items()):
-            for d,a in c['a'] - before.get(p, set()):
+            for d,a in sorted(c['a'] - before.get(p, set())):
                 n = max([s.str[k][1] for k in s._of(a, c['g'][d]) if k in s.str], default=1)
                 s.str[p,d,a] = [1, n, 1]; s.by[a].add((p,d,a))   # familiar cue -> new contact starts weak
     def step(s, a=(), g=(), b=(), y=()):
