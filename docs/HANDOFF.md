@@ -1,3 +1,5 @@
+> **2026-12-27 · [L18D 개발 진단](../experiments/bioF7L18D/README.md)** — 현재 두 사례의 빌드 차이는 native에서 contraction을 끄면 사라졌다. 과거 환경은 미결이며 L18R 고정 빌드를 기준으로 한다. K 통과 4/64에서 보호 틱의 발화가 달라졌고 최초 차이는 모두 보호 밖이었다. 손상 짝 비교는 미결이다. 다음은 L18D의 ‘다음 결정’을 따른다. 새 확인 시드는 보류한다. 아래 L18R 진단 지시는 당시 기록이다.
+
 # bioNN 연구 인수인계 · L18R 이후
 
 2026-12-27 · [실험 기준 c3f1a1d](https://github.com/SuyongHuh1/bioNN/tree/c3f1a1d583596b379ecc8065d3875c56f7ac2ed7) · [복사용 프롬프트](PROMPT.md) · [전체 계획](ROADMAP.md) · [검증 초안](VALIDATION.md)
