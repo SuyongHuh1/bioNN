@@ -1,0 +1,9 @@
+rule 검수 통과 | 묶음 4 값 [0.97, 0.97, 0.98, 0.98]
+none 검수 통과 | 묶음 0 값 []
+rule 검수 통과 | 묶음 4 값 [0.97, 0.97, 0.97, 0.97]
+mix 검수 통과 | 묶음 4 값 [0.97, 0.97, 0.97, 0.98]
+경주 대조 {'같음': 1550}
+고장 1 잡음 ['activity of a bundle that is gone']
+고장 2 잡음 ['activity outside 0..1']
+고장 3 잡음 ['activity outside 0..1']
+고장 4 잡음 ['members != cues that point to a bundle']
