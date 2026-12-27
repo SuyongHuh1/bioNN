@@ -8,6 +8,17 @@ def spectrum(X):
     if not X.any(): return np.zeros(1)
     Q = (X@X.T if X.shape[0] <= X.shape[1] else X.T@X).astype(float); return np.clip(np.linalg.eigvalsh(Q)[::-1],0,None)
 def eff(w): e = w/w.sum() if w.sum() else np.ones(1); e = e[e>0]; return float(np.exp(-(e*np.log(e)).sum()))
+def weigh(m, R, M, Ga, has, own, gam, F, Qs, ia, ctx):
+    """Later circuits let strength decide who is first (they have a lag): own rows that are slower than the bundle are blanked."""
+    if not getattr(m,'order',False) or not Qs: return R, has
+    O = np.full(has.shape,1e9); V = np.full((len(Qs),has.shape[1]),1e9); B = np.full((has.shape[0],len(Qs)),1e9); lag = lambda h: m.lag(h[0])
+    for k,h in m.str.items():
+        if not m.sure(k): continue
+        g = int(m.cells[k[0]]['g'][k[1]])
+        if k[2][0] == 'Q': V[Qs[k[2]],g] = min(V[Qs[k[2]],g],lag(h))
+        else: O[ia[k[2]],g] = min(O[ia[k[2]],g],lag(h))
+    for a,b in m.bun.items(): B[ia[a],Qs[b[0]]] = m.lag(b[1])
+    late = has & (O > (B[:,:,None]+V[None]).min(1)); R = R*~late[:,ctx]; return R, has & ~late
 def one(job):
     seed,A,G,K,frac,rule,width,exc = job; W = world(seed,A,G,K,frac,rule,exc=exc); T = W['truth']; t0 = time.time()
     while True:
@@ -27,7 +38,7 @@ def one(job):
         if 2*b[1] > b[2]: M[ia[a],Qs[b[0]]] = 1
     for i,j in gam: Ga[i,j] = 1
     for x in own: R[ia[x[0]],F[x[1:]]] = 1
-    ctx = np.array([int(f[0]) for f in F]); has = np.zeros((len(cues),G),bool); r,c = np.nonzero(R); has[r,ctx[c]] = True; full = np.maximum(R,(M@Ga)*~has[:,ctx]); inv = list(F); rr = random.Random(seed)
+    ctx = np.array([int(f[0]) for f in F]); has = np.zeros((len(cues),G),bool); r,c = np.nonzero(R); has[r,ctx[c]] = True; R,has = weigh(m,R,M,Ga,has,own,gam,F,Qs,ia,ctx); full = np.maximum(R,(M@Ga)*~has[:,ctx]); inv = list(F); rr = random.Random(seed)
     for a in rr.sample(cues,min(60,len(cues))):
         for g in rr.sample(range(G),min(16,G)):
             if {inv[j][1:] for j in np.flatnonzero(full[ia[a]]*(ctx == g))} != m.read(a,str(g)): bad.append('matrix != reading')
