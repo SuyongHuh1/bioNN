@@ -22,7 +22,7 @@ def trace(job):
     return {k:100*v/len(W['times']) for k,v in n.items()}
 if __name__ == '__main__':
     with ProcessPoolExecutor(2) as ex:
-        for a in ('none','fixed','heat'):
+        for a in ('none',):
             K = Counter(); 
             for c in ex.map(trace,[(a,s,{}) for s in range(4)]):
                 for k,v in c.items(): K[k] += v/4
