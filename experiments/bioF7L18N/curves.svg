@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 392" font-family="sans-serif"><rect width="960" height="392" fill="white"/>
+<text x="34" y="34" font-size="23" text-anchor="start" fill="#152c46">L18N    /    Exact recall by training history</text>
+<text x="34" y="60" font-size="14" text-anchor="start" fill="#152c46">Four development seeds   ·   Mean accuracy (%)   ·   A only</text>
+<text x="48" y="98" font-size="17" text-anchor="start" fill="#152c46">Same update budget</text>
+<text x="41" y="305.0" font-size="13" text-anchor="end" fill="#152c46">0</text>
+<path d="M48 300.0h392" stroke="#d8e1ea"/>
+<text x="41" y="258.5" font-size="13" text-anchor="end" fill="#152c46">15</text>
+<path d="M48 253.5h392" stroke="#d8e1ea"/>
+<text x="41" y="212.0" font-size="13" text-anchor="end" fill="#152c46">30</text>
+<path d="M48 207.0h392" stroke="#d8e1ea"/>
+<text x="41" y="165.5" font-size="13" text-anchor="end" fill="#152c46">45</text>
+<path d="M48 160.5h392" stroke="#d8e1ea"/>
+<text x="41" y="119.0" font-size="13" text-anchor="end" fill="#152c46">60</text>
+<path d="M48 114.0h392" stroke="#d8e1ea"/>
+<text x="48.0" y="321" font-size="12" text-anchor="middle" fill="#152c46">0</text>
+<text x="146.0" y="321" font-size="12" text-anchor="middle" fill="#152c46">1024</text>
+<text x="244.0" y="321" font-size="12" text-anchor="middle" fill="#152c46">2048</text>
+<text x="342.0" y="321" font-size="12" text-anchor="middle" fill="#152c46">3072</text>
+<text x="440.0" y="321" font-size="12" text-anchor="middle" fill="#152c46">4096</text>
+<text x="95" y="369" font-size="15" text-anchor="start" fill="#67758b">R reset</text>
+<polyline points="48.0,300.0 60.25,261.25 97.0,222.5 146.0,188.59375 244.0,149.84375 342.0,154.6875 440.0,140.15625" stroke="#67758b" stroke-dasharray="none" stroke-width="2.6" fill="none"/>
+<text x="303" y="369" font-size="15" text-anchor="start" fill="#7d44af">S own history</text>
+<polyline points="48.0,300.0 60.25,263.671875 97.0,238.6962890625 146.0,227.1923828125 244.0,201.9140625 342.0,187.98828125 440.0,177.6953125" stroke="#7d44af" stroke-dasharray="none" stroke-width="2.6" fill="none"/>
+<text x="511" y="369" font-size="15" text-anchor="start" fill="#006799">M trained histories</text>
+<polyline points="48.0,300.0 60.25,271.3916015625 97.0,264.8828125 146.0,273.8134765625 244.0,273.2080078125 342.0,272.9052734375 440.0,269.8779296875" stroke="#006799" stroke-dasharray="none" stroke-width="2.6" fill="none"/>
+<text x="719" y="369" font-size="15" text-anchor="start" fill="#ba4915">M unseen histories</text>
+<polyline points="48.0,300.0 60.25,273.8134765625 97.0,265.185546875 146.0,277.7490234375 244.0,278.0517578125 342.0,281.9873046875 440.0,281.23046875" stroke="#ba4915" stroke-dasharray="none" stroke-width="2.6" fill="none"/>
+<text x="526" y="98" font-size="17" text-anchor="start" fill="#152c46">Repeated 4,096-update blocks</text>
+<text x="519" y="305.0" font-size="13" text-anchor="end" fill="#152c46">0</text>
+<path d="M526 300.0h392" stroke="#d8e1ea"/>
+<text x="519" y="258.5" font-size="13" text-anchor="end" fill="#152c46">15</text>
+<path d="M526 253.5h392" stroke="#d8e1ea"/>
+<text x="519" y="212.0" font-size="13" text-anchor="end" fill="#152c46">30</text>
+<path d="M526 207.0h392" stroke="#d8e1ea"/>
+<text x="519" y="165.5" font-size="13" text-anchor="end" fill="#152c46">45</text>
+<path d="M526 160.5h392" stroke="#d8e1ea"/>
+<text x="519" y="119.0" font-size="13" text-anchor="end" fill="#152c46">60</text>
+<path d="M526 114.0h392" stroke="#d8e1ea"/>
+<text x="526.0" y="321" font-size="12" text-anchor="middle" fill="#152c46">1</text>
+<text x="604.4" y="321" font-size="12" text-anchor="middle" fill="#152c46">4</text>
+<text x="708.9333333333334" y="321" font-size="12" text-anchor="middle" fill="#152c46">8</text>
+<text x="813.4666666666667" y="321" font-size="12" text-anchor="middle" fill="#152c46">12</text>
+<text x="918.0" y="321" font-size="12" text-anchor="middle" fill="#152c46">16</text>
+<polyline points="526.0,177.6953125 552.1333333333333,177.6953125 578.2666666666667,177.6953125 604.4,177.6953125 630.5333333333333,177.6953125 656.6666666666666,177.6953125 682.8,177.6953125 708.9333333333334,177.6953125 735.0666666666666,177.6953125 761.2,177.6953125 787.3333333333333,177.6953125 813.4666666666667,177.6953125 839.6,177.6953125 865.7333333333333,177.6953125 891.8666666666667,177.6953125 918.0,177.6953125" stroke="#7d44af" stroke-dasharray="6 4" stroke-width="2.6" fill="none"/>
+<polyline points="526.0,269.8779296875 552.1333333333333,269.7265625 578.2666666666667,269.5751953125 604.4,269.5751953125 630.5333333333333,269.2724609375 656.6666666666666,269.2724609375 682.8,268.818359375 708.9333333333334,268.9697265625 735.0666666666666,269.12109375 761.2,268.515625 787.3333333333333,268.515625 813.4666666666667,268.515625 839.6,268.515625 865.7333333333333,268.515625 891.8666666666667,268.515625 918.0,268.3642578125" stroke="#006799" stroke-dasharray="none" stroke-width="2.6" fill="none"/>
+<polyline points="526.0,281.23046875 552.1333333333333,282.138671875 578.2666666666667,282.138671875 604.4,281.9873046875 630.5333333333333,281.9873046875 656.6666666666666,282.138671875 682.8,281.9873046875 708.9333333333334,281.8359375 735.0666666666666,281.6845703125 761.2,281.9873046875 787.3333333333333,281.6845703125 813.4666666666667,281.3818359375 839.6,281.0791015625 865.7333333333333,282.2900390625 891.8666666666667,281.9873046875 918.0,281.8359375" stroke="#ba4915" stroke-dasharray="none" stroke-width="2.6" fill="none"/>
+<text x="535" y="166" font-size="12" text-anchor="start" fill="#7d44af">S at 4,096 updates (fixed reference)</text>
+</svg>
