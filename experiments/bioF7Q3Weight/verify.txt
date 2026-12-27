@@ -1,0 +1,17 @@
+soft rule 검수 통과 | 묶음 11 구성원 30 | 오름 899 내림 568 남은 흔적 0 0
+soft none 검수 통과 | 묶음 0 구성원 0 | 오름 301 내림 210 남은 흔적 0 0
+soft rule 검수 통과 | 묶음 4 구성원 32 | 오름 1656 내림 611 남은 흔적 0 0
+4 rule 검수 통과 | 묶음 11 구성원 30 | 오름 899 내림 568 남은 흔적 0 0
+4 none 검수 통과 | 묶음 0 구성원 0 | 오름 301 내림 209 남은 흔적 0 0
+4 rule 검수 통과 | 묶음 4 구성원 32 | 오름 1650 내림 611 남은 흔적 0 0
+2 rule 검수 통과 | 묶음 12 구성원 25 | 오름 898 내림 415 남은 흔적 0 0
+2 none 검수 통과 | 묶음 0 구성원 0 | 오름 298 내림 162 남은 흔적 0 0
+2 rule 검수 통과 | 묶음 4 구성원 31 | 오름 1599 내림 442 남은 흔적 0 0
+고장 1 잡음 ['strength outside 0..1']
+고장 2 잡음 ['contact at the floor still there']
+고장 3 잡음 ['strength outside 0..1']
+고장 4 잡음 ['strength outside 0..1']
+고장 5 잡음 ['hope without a bundle']
+고장 6 잡음 ['members != cues that point to a bundle']
+고장 7 잡음 ['write requests do not balance']
+고장 8 잡음 ['strength between levels']
