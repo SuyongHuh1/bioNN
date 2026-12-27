@@ -61,7 +61,8 @@ class Spike(Bundle):
         for (p,d),g in sorted(S.items()):
             if g in has: continue                               # the bundle already lights another pair of this context
             if any(e == d and x in hear and hear[x]+(x in s.mem[q]) >= 2 for e,x in s.cells[p]['a']):
-                if (p,d,q) in s.str: s.str[p,d,q][:2] = [2,2]
+                if (p,d,q) in s.str:                                    # wired anew: answers to older signals no longer count
+                    s.str[p,d,q][:2] = [2,2]; s.wait = {x:v-{(p,d,q)} for x,v in s.wait.items()}
                 else: s._add((p,d,q), (2,2))
                 has.add(g)
         return 4, s._loosen, a
