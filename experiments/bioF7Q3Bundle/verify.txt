@@ -1,0 +1,10 @@
+멀쩡한 회로 통과 | 묶음 7 구성원 124
+고장 1 잡음 ['members != cues that point to a bundle']
+고장 2 잡음 ['bundle hits outside 1..visits']
+고장 3 잡음 ['members != cues that point to a bundle']
+고장 4 잡음 ['contacts listed in cells != contacts with counters']
+고장 5 잡음 ['members != cues that point to a bundle']
+고장 6 잡음 ['met crosspoint missing']
+고장 7 잡음 ['waiting for a contact that is gone']
+고장 8 잡음 ['write requests do not balance']
+고장 9 잡음 ['hits outside 1..visits']
