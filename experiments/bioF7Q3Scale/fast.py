@@ -46,10 +46,11 @@ class Fast(Core2):
                 assert (c['b'],c['y'],c['g'].get(d,g)) == (b,y,g)
                 c['g'][d] = g; s.last[p] = s.t; ok += 1
                 if (d,a) not in c['a']:
-                    n = max([s.str[k][1] for k in s._of(a,g)], default=1); c['a'].add((d,a)); s.str[p,d,a] = [1,n,1]; s.by[a].add((p,d,a))
+                    n = s._fresh(a,g); c['a'].add((d,a)); s.str[p,d,a] = [1,n,1]; s.by[a].add((p,d,a))
             s.flow['written' if ok else 'not written'] += 1; s.flow['copies'] += max(0,ok-1)
             if not ok and winners and left: retry.append(job)
         for job in retry: s._launch(s.t, job, 0)
+    def _fresh(s, a, g): return max([s.str[k][1] for k in s._of(a,g)], default=1)   # familiar cue -> weak start
     def _drop(s, k):
         p,d,a = k; c = s.cells[p]; job = (a,c['g'][d],d,c['b'],c['y']); s.log[job]['erased'] += 1; s.flow['erased'] += 1
         by = (c['b'],c['y']); super()._drop(k)
