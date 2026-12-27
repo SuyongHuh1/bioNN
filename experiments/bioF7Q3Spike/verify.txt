@@ -1,0 +1,5 @@
+rule 검수 통과 | 묶음 5 {'cut off': 360, 'made': 9, 'joined': 37, 'let go': 262, 'left': 12, 'moved': 12}
+none 검수 통과 | 묶음 0 {}
+rule 검수 통과 | 묶음 4 {'cut off': 524, 'made': 5, 'joined': 27, 'let go': 419, 'left': 2, 'moved': 2}
+mix 검수 통과 | 묶음 5 {'cut off': 270, 'made': 9, 'joined': 30, 'let go': 215, 'left': 12, 'moved': 12}
+경주 대조 {'같음': 1238}
