@@ -121,7 +121,7 @@ SIT['두 얼굴, 네 배 더 겪음'] = faces(8,(4,8,12,16)); SIT['두 얼굴, �
 import importlib.util
 _s = importlib.util.spec_from_file_location('whole_net',H.parent/'bioF7Q3Whole'/'net.py'); old = importlib.util.module_from_spec(_s); _s.loader.exec_module(old)
 DROP = dict(volt=1,rho=.02,leak=.001,off=.01,offs=.03)                                          # all four places sag, idle contacts leak, cells are uneven
-ARMS = dict(ideal=dict(volt=1,rho=0),fixed=DROP,ref=dict(DROP,ref=1))
+ARMS = dict(face={},ideal=dict(volt=1,rho=0),fixed=DROP,ref=dict(DROP,ref=1))
 def one(job):
     name,arm,seed,extra = job; x = SIT[name](seed); m = (old if arm == 'whole' else sys.modules['net']).Local(x['A'],x['G'],x['width'],seed,**{**x['net'],**ARMS.get(arm,{}),**extra}); drive(m,x['ep'],random.Random(seed*7+2),**x['kw']); tab = Table(x['ep']); f = lambda P,g: 100*sum(map(g,P))/max(1,len(P)); rd = {p:m.read(*p) for p,_ in x['seen']+x['new']}
     w = (old if arm == 'whole' else sys.modules['net']).weigh(m,len({(a,g) for a,g,*_ in x['ep']})); hit = lambda q: rd[q[0]] == {(q[1][0],str(q[1][1]),str(q[1][2]))}
