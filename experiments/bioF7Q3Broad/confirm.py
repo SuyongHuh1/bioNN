@@ -1,7 +1,7 @@
 """More groups, more contexts, before and after. argv: seed, first lot"""
 from broad import *; from life1 import *
-draw = load('lots3','bioF7Q3One/lots.py').draw; NEW = dict(form=1,even=1,whole=1); Q = dict(shake=0,fail=0); IDE = dict(rho=0,offs=0,spread=0,**Q)
-DEV = {'이상적':IDE,**{n:dev(n,verify=3,**Q) for n in ('EpiRAM (SiGe)','CMO/HfOx','AlOx/HfO2','Knowm W (PCB)')}}
+draw = load('lots3','bioF7Q3One/lots.py').draw; NEW = dict(form=1,even=2,whole=1); Q = dict(shake=0,fail=0); IDE = dict(rho=0,offs=0,spread=0,**Q)
+DEV = {'이상적':IDE,**{n:dev(n,verify=3,**Q) for n in ('AlOx/HfO2','Knowm W (PCB)')}}
 WORLD = {'무리 4, 맥락 8':{},'무리 32':dict(K=32),'무리 64, 단서 2048':dict(A=2048,K=64),'맥락 64':dict(A=256,G=64),'맥락 128':dict(A=256,G=128)}
 def go(j): f,a = j; use('broad'); return life1(a) if f == 'life' else grow1(a) if f == 'lot' else sit(a)
 def sit(j): n,s,k = j; x = SIT[n](s); t = {a:b for a,b in x['net'].items() if a in ('d1','d2','by')}; m = One(x['A'],x['G'],s,**{**t,**(ROUGH1 if 'fail' in x['net'] else {}),**k}); drive(m,x['ep'],random.Random(s*7+2),**x['kw']); r = score(m,x); t = Table(x['ep']); return r['new'],r['seen'],100*st.mean(t.new(*p) == e for p,e in x['new'])

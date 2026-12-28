@@ -21,7 +21,7 @@ def look(w,k,s,verbose=1):
     n=lambda C_: Counter(len(v) for v in C_)
     print(w,s,f"큰 세포 {len(big)} (참 {K}) 무리당 {dict(n(own_[q] for q in range(K)))} | 세포가 규칙을 아는 정도 {st.mean(f[1] for f in fit.values()):.2f} 빈 맥락 {st.mean(f[2] for f in fit.values()):.2f} 순도 {st.mean(f[4] for f in fit.values()):.2f} | 단서가 든 세포 수 {dict(Counter(sum(h>.5 for _,h in ties[a]) for a in range(A)).most_common(4))}"); print('    새 조합 %',{' '.join(a):round(100*b/len(P),1) for a,b in ok.most_common(8)},flush=True)
 if __name__ == '__main__':
-    lo = int(sys.argv[1]); N_ = dict(form=1,even=1,whole=1)
+    lo = int(sys.argv[1]); N_ = dict(form=1,even=2,whole=1)
     for w in WW:
         for n,k in (('이상적 전',I),('이상적 후',{**I,**N_}),('AlOx 전',AL),('AlOx 후',{**AL,**N_})):
             for s in (lo,lo+1): print(n,end=' '); look(w,k,s)
