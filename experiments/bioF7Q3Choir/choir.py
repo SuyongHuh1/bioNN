@@ -6,6 +6,7 @@ from worlds import *
 SO_ = HERE/'libchoir.so'
 if not SO_.exists() or SO_.stat().st_mtime < (HERE/'choir.cpp').stat().st_mtime: tmp_ = f'{SO_}.{os.getpid()}'; subprocess.run(['g++','-O3','-ffp-contract=off','-std=c++17','-shared','-fPIC','-o',tmp_,str(HERE/'choir.cpp')],check=True); os.replace(tmp_,SO_)
 Z = C.CDLL(str(SO_)); f_,i_,p_ = C.c_float,C.c_int,C.c_void_p; Z.make.restype = p_; Z.wire.argtypes = [p_,p_]; Z.make.argtypes = [i_]*21+[f_]*17; Z.cells.argtypes = [p_,i_,p_,p_]; Z.arm.argtypes = [p_,i_]; Z.arm.restype = f_; Z.words.argtypes = [p_,i_,p_]; Z.busy.argtypes = [p_,p_]; Z.gone.argtypes = [p_]; Z.step.argtypes = [p_]+[p_,i_]*4; Z.night.argtypes = [p_]; Z.rd.argtypes = [p_,i_,i_,p_]; Z.count.argtypes = [p_,p_]; Z.map_.argtypes = [p_,p_]
+# sum=1: one body adds every cue (the default the registered runs used). sum=0: a branch for each cue, which the results favour
 KN = dict(n=2,d1=7,d2=21,by=9,side=40,reach=1,wires=1,free=0,holes=1,pair=2,echo=0,differ=1,single=0,calls=1,ears=1,sum=1,dice=1,burst=0,up=.1,leak=.03,say=.2,step=.2,trust=1,blank=.06,span=12,back=.05,spread=.1,shake=0,fail=0,first=2,stretch=3,tire=.2,crowd=16,busy=.05,tick=1)
 NM = ('켜짐','굳음','낱말','제접점','가입','깨어남','잠듦')
 class Tissue:
