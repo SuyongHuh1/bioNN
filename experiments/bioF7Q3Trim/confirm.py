@@ -5,7 +5,8 @@ def lot(j): w,s = j; return grow1((w,{},s))
 def sit(j): n,s = j; x = SIT[n](s); t = {a:b for a,b in x['net'].items() if a in ('d1','d2','by')}; m = One(x['A'],x['G'],s,**{**t,**(ROUGH1 if 'fail' in x['net'] else {})}); drive(m,x['ep'],random.Random(s*7+2),**x['kw']); r = score(m,x); t = Table(x['ep']); return r['new'],r['seen'],100*st.mean(t.new(*p) == e for p,e in x['new']),sum(m.bits().values())/len({(a,g) for a,g,*_ in x['ep']})
 def rest(j):
     s,k,W_,n_ = j; x = world1(s,**W_); X = {p:{(d,str(b),str(y)) for d,b,y in e} for p,e in x['T'].items()}; m = One(x['A'],x['G'],s,**{**ROUGH1,**k}); drive1(m,x['ep'],random.Random(s*7+2)); m.nap(n_); return st.mean(100*st.mean(m.read(*p) == X[p] for p in P) for P in x['kinds'].values() if P),sum(m.bits().values())/len(x['met'])
-def job(j): w,f,a = j; use(w); return globals()[f](a)
+import gc
+def job(j): w,f,a = j; gc.collect(); use(w); return globals()[f](a)
 def both(f, A): R = list(EX.map(job,[(w,f,a) for w in ('one','trim') for a in A])); return R[:len(A)],R[len(A):]
 ci = lambda x: f'{np.mean(x):+.2f} ± {1.96*np.std(x,ddof=1)/len(x)**.5:.2f}'
 def line(n, a, b): print(f'{n:26s}',' '.join(f'{st.mean(x):6.1f}→{st.mean(y):5.1f}' for x,y in zip(zip(*a),zip(*b))),flush=True)
