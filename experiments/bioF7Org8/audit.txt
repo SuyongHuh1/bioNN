@@ -1,0 +1,3 @@
+L arrival rate 0.20123622728430707
+B arrival rate 0.074640356976053
+PASS
