@@ -4,6 +4,7 @@ F = [json.load(open(f)) for f in sys.argv[1:]]; fam = {}
 def name(t,l,c):
     if '비트' in l or '안 적은' in l: return None
     if t == '1': return '1 열쇠-값'
+    if t == '2': return '2 저장, 겪은 것 정답' if '정답' in l else None
     if t == '3': return '3 '+('틀린 쓰기' if '틀림' in l else '고친 칸' if '고친 칸' in l else '그대로인 칸')+(', 임의' if '임의' in l else ', 무리')
     if t == '4': return '4 결함, 무리' if '무리' in l and '0%가 죽음' not in l.replace('10%','').replace('30%','').replace('50%','') else None
     if t == '5': return '5 완성, '+('25% 틀림' if '25%' in l else '깨끗함')
