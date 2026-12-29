@@ -1,0 +1,43 @@
+== 1536/48 검색 89.5
+  지금               81.2 (+0.0 [+0.0, +0.0]) 비트 21.0 | 통과한 묶음, 없음, 둘 이상, 1·2등 비슷, 되돌아온 답, 문턱 평균: [6.17 0.04 0.78 0.21 2.13 2.  ]
+  몫                81.7 (+0.5 [-1.4, +2.5]) 비트 19.4 | 통과한 묶음, 없음, 둘 이상, 1·2등 비슷, 되돌아온 답, 문턱 평균: [9.05 0.04 0.77 0.2  2.04 2.  ]
+== 1536/12 검색 94.5
+  지금               90.9 (+0.0 [+0.0, +0.0]) 비트 14.4 | 통과한 묶음, 없음, 둘 이상, 1·2등 비슷, 되돌아온 답, 문턱 평균: [2.65 0.05 0.42 0.12 1.41 2.  ]
+  몫                93.6 (+2.7 [+0.9, +4.4]) 비트 13.8 | 통과한 묶음, 없음, 둘 이상, 1·2등 비슷, 되돌아온 답, 문턱 평균: [3.14 0.04 0.42 0.11 1.36 2.  ]
+== mushroom 검색 88.1
+  지금               89.3 (+0.0 [+0.0, +0.0]) 비트 14.9 | 통과한 묶음, 없음, 둘 이상, 1·2등 비슷, 되돌아온 답, 문턱 평균: [1.99 0.07 0.49 0.15 1.59 2.  ]
+  몫                87.7 (-1.6 [-4.3, +1.2]) 비트 14.9 | 통과한 묶음, 없음, 둘 이상, 1·2등 비슷, 되돌아온 답, 문턱 평균: [2.02 0.08 0.44 0.13 1.52 2.  ]
+== soybean 검색 89.8
+  지금               85.7 (+0.0 [+0.0, +0.0]) 비트 14.6 | 통과한 묶음, 없음, 둘 이상, 1·2등 비슷, 되돌아온 답, 문턱 평균: [1.95 0.07 0.48 0.16 1.52 2.  ]
+  몫                87.1 (+1.4 [-0.6, +3.1]) 비트 14.9 | 통과한 묶음, 없음, 둘 이상, 1·2등 비슷, 되돌아온 답, 문턱 평균: [1.97 0.08 0.42 0.14 1.43 2.  ]
+== optdigits 검색 92.6
+  지금               89.6 (+0.0 [+0.0, +0.0]) 비트 12.8 | 통과한 묶음, 없음, 둘 이상, 1·2등 비슷, 되돌아온 답, 문턱 평균: [1.3  0.16 0.22 0.12 1.18 2.  ]
+  몫                88.7 (-1.0 [-3.3, +1.4]) 비트 13.1 | 통과한 묶음, 없음, 둘 이상, 1·2등 비슷, 되돌아온 답, 문턱 평균: [1.24 0.18 0.17 0.08 1.11 2.  ]
+
+    ...<3 lines>...
+        newline="",
+    )
+FileNotFoundError: [Errno 2] No such file or directory: 'experiments/bioF7Q3Bench/data/Zoo.csv'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "experiments/bioF7Q3Slow/try.py", line 8, in <module>
+    with ProcessPoolExecutor(os.cpu_count()) as ex: R = list(ex.map(job,[(lo+i,wk,S) for i in range(a+b)]))
+                                                        ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/concurrent/futures/process.py", line 621, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "/usr/local/lib/python3.13/concurrent/futures/_base.py", line 625, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/local/lib/python3.13/concurrent/futures/_base.py", line 318, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/usr/local/lib/python3.13/concurrent/futures/_base.py", line 460, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/concurrent/futures/_base.py", line 402, in __get_result
+    raise self._exception
+FileNotFoundError: [Errno 2] No such file or directory: 'experiments/bioF7Q3Bench/data/Zoo.csv'
