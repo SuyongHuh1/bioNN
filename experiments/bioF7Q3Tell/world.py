@@ -25,8 +25,8 @@ def real(s, name, A=96, G=16, lived=.5, noise=0, news=2, heard=.25, times=(1,2,3
     return dict(A=A,G=G,K=1,kind=np.zeros(A,int),Z=Z,e1=e1,e2=e2,Q=Q,y=np.array([Z[a,j] for a,j,_ in Q]),c=np.array([n for *_,n in Q]),ch=ch,s=s)
 def senses(W):      # what the AI sees: a picture of the answer, in noise, and now and then the picture of another answer
     r = np.random.default_rng(abs(W['s'])+9); P = np.random.default_rng(0).normal(size=(V,16)); y = W['y']; bad = r.random(len(y)) < .22; look = np.where(bad,(y+r.integers(1,V,len(y)))%V,y); return P[look]+r.normal(size=(len(y),16))*1.1
-def live(W, odds=.02, fair=0, aim=0, echo=0, dim=.1, later=0, rest=2, end=4, **k):
-    put5(odds,3 if odds else 0,fair,aim,echo,dim,later); m = Mem(W['A'],W['G'],W['s'],**k); m.live(W['e1'],8); m.live([],rest); m.live(W['e2'],2); m.live([],end); return m
+def live(W, odds=.02, fair=0, aim=0, echo=0, dim=.1, later=0, age=0, rest=2, end=4, **k):
+    put5(odds,3 if odds else 0,fair,aim,echo,dim,later,age); m = Mem(W['A'],W['G'],W['s'],**k); m.live(W['e1'],8); m.live([],rest); m.live(W['e2'],2); m.live([],end); return m
 # ---- messages: for every query a table, 4 answers x channels
 def none(W): return np.zeros((len(W['Q']),V,1))
 def exact(W):      # key-value: what I lived here, how often, and the last one

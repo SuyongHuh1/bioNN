@@ -4,7 +4,7 @@ tests.fit = lambda f,Y,V,c,s,**k: np.zeros(len(c),int)-9; tests.GRID = {f:(lambd
 i = sys.argv.index('--'); SETS_ = dict(a.split('=',1) for a in sys.argv[1:i]); SETS_ = {k:json.loads(v) for k,v in SETS_.items()}
 if os.environ.get('DEV') == 'real': mem.IDEAL.update(mem.REAL)
 def go(j):
-    n,t,s = j; k = dict(SETS_[n]); P_ = {x:k.pop(x) for x in list(k) if x in ('odds','part','fair','aim','echo','dim','later')}; put5(**P_); SET['broad'][2].update(k)
+    n,t,s = j; k = dict(SETS_[n]); P_ = {x:k.pop(x) for x in list(k) if x in ('odds','part','fair','aim','echo','dim','later','age')}; put5(**P_); SET['broad'][2].update(k)
     return n,t,s,TESTS[t](s)
 if __name__ == '__main__':
     lo,N,T = int(sys.argv[i+1]),int(sys.argv[i+2]),sys.argv[i+3].split(',')

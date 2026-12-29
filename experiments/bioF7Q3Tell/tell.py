@@ -8,7 +8,7 @@ if not so5.exists() or so5.stat().st_mtime < (T_/'tell.cpp').stat().st_mtime: t_
 L5 = C.CDLL(str(so5))
 for f_n in ('make','gone','night','step','rd','count','map_','ties'): getattr(L5,f_n).argtypes = getattr(broad.M_,f_n).argtypes
 L5.make.restype = C.c_void_p; L5.voices.argtypes = [C.c_void_p,C.c_int,C.c_int,C.c_void_p,C.c_int]; L5.circle.argtypes = L5.voices.argtypes; L5.event.argtypes = [C.c_void_p,C.c_int,C.c_void_p]
-def put5(odds=.02, part=3, fair=0, aim=0, echo=0, dim=.1, later=0): SET['broad'] = (L5,KI2,{**KF2,'odds':odds,'part':part,'fair':fair,'aim':aim,'echo':echo,'dim':dim,'later':later})
+def put5(odds=.02, part=3, fair=0, aim=0, echo=0, dim=.1, later=0, age=0): SET['broad'] = (L5,KI2,{**KF2,'odds':odds,'part':part,'fair':fair,'aim':aim,'echo':echo,'dim':dim,'later':later,'age':age})
 def voices(m, a, g):
     """[(cell or -1, value, strength, tie, light, agree, disagree, chance, members)]"""
     b = (C.c_float*(9*64))(); n = L5.voices(m.m.m,int(a),int(g),b,64); o = (C.c_int*3)(); out = []

@@ -1,5 +1,5 @@
 """The worlds of before: Q3-Broad, then with the usualness. argv: seed, first lot"""
-from tell import *; from life1 import *
+import sys; from pathlib import Path; T0 = Path(__file__).resolve().parent.parent; sys.path[1:1] = [str(T0/"bioF7Q3Odds")]; sys.path = [p for p in sys.path if not p.endswith("bioF7Q3Tell")]; from odds import *; from life1 import *; from concurrent.futures import ProcessPoolExecutor; sys.path.append(str(T0/"bioF7Q3Tell")); import tell; put5 = tell.put5
 draw = load('lots3','bioF7Q3One/lots.py').draw; put5(); NEW = dict(aim=4,fair=1,up=.2); Q = dict(shake=0,fail=0); IDE = dict(form=1,even=2,whole=1,rho=0,offs=0,spread=0,**Q)
 DEV = {'이상적':IDE,**{n:dict(form=1,even=2,whole=1)|dev(n,verify=3,**Q) for n in ('AlOx/HfO2',)}}
 WORLD = {'무리 4, 맥락 8':{},'무리 32':dict(K=32),'무리 64, 단서 2048':dict(A=2048,K=64),'맥락 64':dict(A=256,G=64),'맥락 128':dict(A=256,G=128)}
