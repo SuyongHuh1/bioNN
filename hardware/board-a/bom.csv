@@ -1,0 +1,33 @@
+﻿부품,보드당 개수,살 개수,단가,돈,합계,판매처,링크,비고,자리
+TMUX1112PWR 스위치 넷,5,7,2.43,USD,17.01,LCSC C2877031,https://www.lcsc.com/product-detail/C2877031.html,DigiKey·Mouser 3.32,U5 U6 U7 U8 U9
+TMUX1104DGSR 갈림길,2,3,3.38,USD,10.14,JLCPCB/LCSC C2879206,https://www.lcsc.com/product-detail/C2879206.html,LCSC 2.06부터. DigiKey 3.50,U10 U11
+OPA2333AIDR 어긋남이 작은 증폭기(TI 정품),2,3,0.76,USD,2.28,LCSC C38732,https://www.lcsc.com/product-detail/Low-Noise-Amplifiers-LNA-RF_Texas-Instruments-OPA2333AIDR_C38732.html,DigiKey 3.66(2년 전 값). 싼 호환품은 피함,U13 U14
+MCP6022T-I/SN 빠른 증폭기,3,4,1.14,USD,4.56,LCSC C57639,https://www.lcsc.com/product-detail/C57639.html,튜브 포장 C34047은 1.37,U3 U12 U4
+TLV1702AIDGKR 비교기 둘,3,4,1.09,USD,4.36,LCSC C2870937,https://www.lcsc.com/product-detail/C2870937.html,Mouser 2.19,U15 U16 U17
+MCP4728-E/UN DAC 넷,1,2,2.36,USD,4.72,LCSC C108207,https://www.lcsc.com/product-detail/C108207.html,DigiKey 2.50,U2
+LP5907MFX-4.5 전원,1,5,0.26,USD,1.3,LCSC C529554,https://www.lcsc.com/product-detail/Linear-Voltage-Regulators-LDO_Texas-Instruments-LP5907MFX-4-5-NOPB_C529554.html,DigiKey 0.59,U1
+15nF C0G 0805,2,10,0.0533,USD,0.53,LCSC C97907,https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_muRata_GRM2195C1H153JA01D_15nF-153-5-50V_C97907.html,C0G여야 함,C24 C25
+470pF C0G 0603,2,50,0.0151,USD,0.76,LCSC C85979,https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_Murata-Electronics_C85979.html,C0G여야 함. 50개부터,C18 C19
+100nF 축전기,16,한 줄,0.5,USD,0.5,LCSC,,추정,C5 C10 C11 C12 C13 C14 C15 C16 C17 C20 C21 C23 C26 C27 C28 C29
+10nF 축전기,3,한 줄,0.5,USD,0.5,LCSC,,추정,C6 C7 C9
+10uF 축전기,2,한 줄,0.5,USD,0.5,LCSC,,추정,C3 C4
+1uF 축전기,3,한 줄,0.5,USD,0.5,LCSC,,추정,C1 C2 C8
+22pF C0G 축전기,1,한 줄,0.5,USD,0.5,LCSC,,추정,C22
+0 저항 1% 0603,16,한 줄,0.5,USD,0.5,LCSC,,추정,R6 R7 R8 R9 R10 R11 R12 R13 R14 R15 R16 R17 R18 R19 R20 R21
+10 저항 1% 0603,1,한 줄,0.5,USD,0.5,LCSC,,추정,R1
+100 저항 1% 0603,8,한 줄,0.5,USD,0.5,LCSC,,추정,R40 R41 R42 R43 R44 R45 R46 R47
+100k 저항 1% 0603,2,한 줄,0.5,USD,0.5,LCSC,,추정,R32 R34
+1k 저항 1% 0603,6,한 줄,0.5,USD,0.5,LCSC,,추정,R4 R5 R24 R25 R31 R33
+2.2k 저항 1% 0603,2,한 줄,0.5,USD,0.5,LCSC,,추정,R2 R3
+21.5k 저항 1% 0603,2,한 줄,0.5,USD,0.5,LCSC,,추정,R28 R30
+4.7k 저항 1% 0603,7,한 줄,0.5,USD,0.5,LCSC,,추정,R22 R23 R35 R36 R37 R38 R39
+430k 저항 1% 0603,2,한 줄,0.5,USD,0.5,LCSC,,추정,R27 R29
+51k 저항 1% 0603,1,한 줄,0.5,USD,0.5,LCSC,,추정,R26
+소켓 1x16,1,1,210,KRW,210,디바이스마트,https://www.devicemart.co.kr/goods/view?no=12498,부가세 별도,J1
+소켓 2x16,1,1,420,KRW,420,디바이스마트,https://www.devicemart.co.kr/goods/catalog?code=00090009,부가세 별도,J2
+핀헤더 2x20,1,1,220,KRW,220,디바이스마트,https://www.devicemart.co.kr/goods/catalog?code=00090009,부가세 별도,J3
+핀헤더 2x5 (추정),1,1,100,KRW,100,디바이스마트,,부가세 별도,J4
+리본 케이블 40핀 10cm,1,1,2100,KRW,2100,디바이스마트,https://www.devicemart.co.kr/goods/view?no=33280,부가세 별도,J3
+리본 케이블 10핀 (추정),1,1,1500,KRW,1500,디바이스마트,,추정,J4
+BAV99 다이오드,1,0,,,,,,꽂지 않아도 됨,D1
+멤리스터 16개 32-DIP (W),1,1,400,USD,400,Knowm,https://knowm.com/products/m-sdc-memristor-16-discrete-32-dip,8개짜리는 300,

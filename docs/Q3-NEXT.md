@@ -27,7 +27,8 @@ docs/CONTRIBUTIONS.md와 docs/Q3-NEXT.md부터 읽어줘.
 ## 후보
 |　|무엇|왜|
 |---|---|---|
-|소자|~~세포 몇 개짜리 회로를 SPICE로~~ [끝남](../experiments/bioF7Q3Learn/). 다음은 낱개 소자를 재서 어림한 값(바뀌는 빠르기, 쓴 뒤 되돌아감)을 바꿔 넣고 PCB를 그리는 것|기여 1, 4|
+|소자|~~세포 몇 개짜리 회로를 SPICE로~~ [끝남](../experiments/bioF7Q3Learn/). 다음은 낱개 소자를 재서 어림한 값(바뀌는 빠르기, 쓴 뒤 되돌아감)을 바꿔 넣는 것|기여 1, 4|
+|**보드**|**[보드 A](../hardware/board-a/)**: 멤리스터 16개, 세포 둘. 회로도와 부품표까지 끝남(2026-12-30). 다음은 배선, 그리고 FPGA 쪽 코드. 저항으로 먼저 시험하고 멤리스터를 산다|기여 1, 4, 논문의 PCB 실측|
 |소자|기준 소자를 저항이 높은 쪽(FeFET 또는 PCMO)으로. 종류가 48이면 EpiRAM은 65로 모자람. [소자별 값](../experiments/bioF7Q3Math/drop.md). 사용자의 결정이 남음|AlOx는 맥락 128에서 82.4, EpiRAM은 97.8|
 |소자|p와 **때의 흔적**을 담는 소자. 답을 펄스로 내보내는 회로는 [Q3-Pulse](../experiments/bioF7Q3Pulse/)에서 정하고 [Q3-Spice](../experiments/bioF7Q3Spice/)에서 풀었음(흔적은 FPGA가 대신함). 흔적을 빼면 3.7점을 잃음|기여 1, 5|
 |회로|경주가 끝난 다음에 쓰기는 [시험하고 버림](../experiments/bioF7Q3After/). 저항이 낮은 소자를 꼭 써야 할 때의 후보로만 남김|AlOx에서 40 → 84지만 저장이 늚. FeFET은 회로를 안 바꾸고 88|
