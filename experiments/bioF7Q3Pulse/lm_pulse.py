@@ -1,5 +1,5 @@
 """굳힌 언어 모델에 펄스를 잇는다. python3 lm_pulse.py 모델.gguf 첫시드 배움 시험 물음수 결과.pkl. 언어 모델은 기억을 글로 읽지 않는다"""
-from pulse import *; import lm, time
+import sys; from pathlib import Path; sys.path.insert(0,str(Path(__file__).resolve().parent)); from pulse import *; import lm, time
 def remember(s): W = world(s,**WORLD['사물 384']); m = live(W,fair=1,rest=20); Vo = [voices(m,a,g) for a,g,_ in W['Q']]; n = near(W,20); return W,{'표':dated(W,m,Vo),'답 하나':answer(W,m),'검색 스물':n,'검색, 로그 하나':np.log(n@LOGW+1)[:,:,None],'펄스':pulses(W,m),'펄스, 잡음':pulses(W,m,**SETS['펄스, 잡음'])}
 def tell(P):
     D,a = P['D'],P['cut']; A,B = D[:a],D[a:]; y = lambda D: np.concatenate([d['y'] for d in D]); c = np.concatenate([d['c'] for d in B]); i = np.repeat(np.arange(len(B)),[len(d['y']) for d in B]); w = np.zeros(len(i),int); OK = {}

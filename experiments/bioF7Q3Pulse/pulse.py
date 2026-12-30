@@ -1,5 +1,5 @@
 """같은 AI에 표를 주거나 펄스를 준다. python3 pulse.py 첫시드 배움 시험"""
-from speak import *; import pickle
+import sys; from pathlib import Path; sys.path.insert(0,str(Path(__file__).resolve().parent)); from speak import *; import pickle
 from sklearn.neural_network import MLPClassifier; from scipy.optimize import minimize
 import mem; DEV = {'EpiRAM':dict(form=1,even=2,whole=1,**broad.dev('EpiRAM (SiGe)',verify=3)),'AlOx':mem.REAL}
 SETS = {'펄스':{},'펄스, 잡음':dict(read=.2,thr=.1,leak=.05),'펄스, 때 없음':dict(fresh=0,theta=.003),'펄스, 짧게':dict(tau=4,win=8,rate=8)}      # 이름: speak.cpp의 값
