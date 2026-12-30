@@ -1,0 +1,26 @@
+s=open('audit.cpp').read()
+def sub(a,b,n=1):
+    global s; assert s.count(a)==n,(s.count(a),a); s=s.replace(a,b)
+sub('static float RN=0','static int QB=0,QP=0,QT=0,QS=0; static inline float qz(float x,int b){ return b>0?floorf(x*(1<<b)+.5f)/(1<<b):x; } static inline double qt(double d){ return QT>0?ceil(d*QT-1e-6)/QT:d; } static float RN=0')
+sub('template<int K> void pulse(float&w,float d,float z,bool plain=false){','template<int K> void pulse(float&w,float d,float z,bool plain=false){ pulse_<K>(w,d,z,plain); w=qz(w,QB); }\n  template<int K> void pulse_(float&w,float d,float z,bool plain=false){')
+sub('return k.lev>0?max(x,1.f/k.lev):w; }','return k.lev>0?max(x,1.f/k.lev):qz(w,QB); }')
+sub('it->second.first*pow(1-k.odds,(float)(tick_[g]-it->second.second)); }','qz(it->second.first*pow(1-k.odds,(float)(tick_[g]-it->second.second)),QP); }')
+sub('o.call*(1-k.tire)','qz(o.call*(1-k.tire),QS)')
+sub('float share=min(1.f,now_/max(1.f,miss));','float share=qz(min(1.f,now_/max(1.f,miss)),QS);')
+sub('join=max(-1.f,(k.even*(hit-luck)-miss)/max(1.f,k.even*(hit-luck)+miss));','join=qz(max(-1.f,(k.even*(hit-luck)-miss)/max(1.f,k.even*(hit-luck)+miss)),QS);')
+sub('return k.off>0?max(0.f,I):I; }','return qz(k.off>0?max(0.f,I):I,QP); }')
+sub('if(d<t1) t1=d,kind=4','d=qt(d); if(d<t1) t1=d,kind=4')
+sub('back_.push({now+k.back,i,b.a})','back_.push({qt(now+k.back),i,b.a})')
+sub('due.push_back({now+t,a})','due.push_back({qt(now+t),a})')
+s=s.replace('x*=1-k.dim','x=qz(x*(1-k.dim),QS)').replace('o.lit*=1-k.dim','o.lit=qz(o.lit*(1-k.dim),QS)').replace('x.lit*=1-k.dim,x.nlit*=1-k.dim','x.lit=qz(x.lit*(1-k.dim),QS),x.nlit=qz(x.nlit*(1-k.dim),QS)')
+s+='\nextern "C" void fx(int b,int p,int t,int z){ QB=b;QP=p;QT=t;QS=z; }\n'
+open('fixed.cpp','w').write(s)
+s=open('fixed.cpp').read()
+sub('else x.w=min(1.f,x.w+wv*jolt(k.up));','else x.w=qz(min(1.f,x.w+wv*jolt(k.up)),QB);')
+sub('else x.w-=q_*jolt(k.up);','else x.w=qz(x.w-q_*jolt(k.up),QB);')
+# 접점마다 들어온 신호와 앞뒤 상태를 적는다 (LOG가 켜졌을 때만)
+sub('static float RN=0','static FILE*LG=nullptr; static float RN=0')
+a='for(int s=2*l.g;s<2*l.g+2;s++){ auto&x=c.line[s]; if(l.has(x.e)){'
+sub(a,'for(int s=2*l.g;s<2*l.g+2;s++){ auto&x=c.line[s]; struct Rec{ Word o; Word&n; bool on; int v[8]; float q; ~Rec(){ if(on&&LG) fprintf(LG,"%d %d %d %d %d %d %d %d %d %d %d %d %d %d\\n",o.e>=0,(int)(o.w*64+.5f),o.by,o.no<0?16:o.no,v[0],v[1],v[2],v[3],(int)(q*16+.5f),n.e>=0,(int)(n.w*64+.5f),n.e>=0?n.by:0,n.e<0||n.no<0?16:n.no,v[4]); } } rec{x,x,LG&&x.e>=0,{l.has(x.e),fresh>=k.pair,l.quiet,tg(a),s},!yes||l.said(s,name)?share:k.hush}; if(l.has(x.e)){')
+s+='\nextern "C" void logto(const char*p){ if(LG) fclose(LG); LG=*p?fopen(p,"w"):nullptr; }\n'
+open('fixed.cpp','w').write(s)

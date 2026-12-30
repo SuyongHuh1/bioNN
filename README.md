@@ -1,6 +1,6 @@
 # bioNN · 경험이 연산 회로에 남는 조건
 
-> **Q3 갈래의 현재 · 2026-12-30** — [논문의 기여점과 약한 곳](docs/CONTRIBUTIONS.md) · [Q3의 다음과 새 세션 프롬프트](docs/Q3-NEXT.md)
+> **Q3 갈래의 현재 · 2026-12-30** — [논문의 기여점과 약한 곳](docs/CONTRIBUTIONS.md) · [선행 연구 표](docs/PRIOR-ART.md) · [FPGA 결과](experiments/bioF7Q3Board/) · [Q3의 다음과 새 세션 프롬프트](docs/Q3-NEXT.md)
 
 > **현재 연구 계획 · 2026-12-27** — [전체 우선순위와 판정 기준](docs/ROADMAP.md) · [다음 작업 · L18 재현과 선택 효과 검증](docs/VALIDATION.md)
 >

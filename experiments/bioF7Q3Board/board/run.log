@@ -1,0 +1,74 @@
+> c:/intelfpga_lite/20.1/quartus/bin64/jtagconfig
+1) DE-SoC [USB-1]
+  4BA00477   SOCVHPS
+  02D020DD   5CSEBA6(.|ES)/5CSEMA6/..
+
+= 0
+> c:/intelfpga_lite/20.1/quartus/bin64/quartus_stp -t board.tcl
+Info: *******************************************************************
+Info: Running Quartus Prime Signal Tap
+    Info: Version 20.1.0 Build 711 06/05/2020 SJ Lite Edition
+    Info: Copyright (C) 2020  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and any partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details, at
+    Info: https://fpgasoftware.intel.com/eula.
+    Info: Processing started: Wed Dec 30 15:15:41 2026
+Info: Command: quartus_stp -t board.tcl
+ë³´ë: DE-SoC [USB-1] / @2: 5CSEBA6(.|ES)/5CSEMA6/.. (0x02D020DD)
+Info: *******************************************************************
+Info: Running Quartus Prime Programmer
+    Info: Version 20.1.0 Build 711 06/05/2020 SJ Lite Edition
+    Info: Copyright (C) 2020  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and any partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details, at
+    Info: https://fpgasoftware.intel.com/eula.
+    Info: Processing started: Wed Dec 30 15:15:42 2026
+Info: Command: quartus_pgm -c "DE-SoC [USB-1]" -m jtag -o p;output_files/q3.sof@2
+Info (213045): Using programming cable "DE-SoC [USB-1]"
+Info (213011): Using programming file output_files/q3.sof with checksum 0x0C7F1081 for device 5CSEBA6U23@2
+Info (209060): Started Programmer operation at Wed Dec 30 15:15:43 2026
+Info (209016): Configuring device index 2
+Info (209017): Device 2 contains JTAG ID code 0x02D020DD
+Info (209007): Configuration succeeded -- 1 device(s) configured
+Info (209011): Successfully performed operation(s)
+Info (209061): Ended Programmer operation at Wed Dec 30 15:15:45 2026
+Info: Quartus Prime Programmer was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 4452 megabytes
+    Info: Processing ended: Wed Dec 30 15:15:45 2026
+    Info: Elapsed time: 00:00:03
+    Info: Total CPU time (on all processors): 00:00:01
+{0 98304 32 RW ROM/RAM STIM} {1 16384 32 RW ROM/RAM BEAT} {2 4096 32 RW ROM/RAM LAST}
+PROBE 0 1000000001101100110101110000001010000000000000000001000110101000100000000000000000010001110110000
+PROBE 1 1000000001101110010101100000111000000000000000000001000111100111100000000000000000010001111001110
+PROBE 2 1000000001101100101100001111100100000000000000000001000110100000000000000000000000010010000001001
+PROBE 3 1000000001101111001101101110111000000000000000000001001000001011000000000000000000010010001101111
+PROBE 4 1000000001101110000011111010010000000000000000000001000111011011000000000000000000010010000100100
+ë
+Info (23030): Evaluation of Tcl script board.tcl was successful
+Info: Quartus Prime Signal Tap was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 4645 megabytes
+    Info: Processing ended: Wed Dec 30 15:16:18 2026
+    Info: Elapsed time: 00:00:37
+    Info: Total CPU time (on all processors): 00:00:02
+= 0
+DONE

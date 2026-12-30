@@ -1,0 +1,26 @@
+
+3. Printing statistics.
+
+=== word ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      153 wires
+      327 wire bits
+      153 public wires
+      327 public wire bits
+       20 ports
+       42 port bits
+      158 cells
+        7   MISTRAL_ALUT2
+        5   MISTRAL_ALUT3
+       16   MISTRAL_ALUT4
+       12   MISTRAL_ALUT5
+       12   MISTRAL_ALUT6
+       41   MISTRAL_ALUT_ARITH
+        1   MISTRAL_CLKBUF
+       21   MISTRAL_FF
+       27   MISTRAL_IB
+        1   MISTRAL_NOT
+       15   MISTRAL_OB
+

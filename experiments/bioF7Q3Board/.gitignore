@@ -1,0 +1,11 @@
+solo.cpp
+*.so
+__pycache__/
+t.log
+t.hex
+expect.json
+stim*
+sim*.txt
+rtl/obj_dir/
+rtl/sim
+quartus/stim*.mif
