@@ -16,7 +16,7 @@ def one_life(j):
     return dict(y=W['y'],c=W['c'],S=senses(W),W=dict(s=s),**dict(zip(NAMES,(none(W),exact(W),own(W),near(W,20),answer(W,m),dated(W,m,Vo)))))
 def run(name, lo, a, b):
     with ProcessPoolExecutor(os.cpu_count()) as ex: R = list(ex.map(one_life,[(lo+i,WORLD[name]) for i in range(a+b)]))
-    print('==',name,flush=True); T = table(R,a,names=NAMES); return {n:{k:(v.astype(float).tolist() if v.dtype != object else v.tolist()) for k,v in t.items()} for n,t in T.items()}
+    print('==',name,flush=True); T = table(R,a,names=NAMES); return {n:{k:(v.tolist() if v.dtype.kind in 'OUS' else v.astype(float).tolist()) for k,v in t.items()} for n,t in T.items()}
 if __name__ == '__main__':
     w,lo,a,b = sys.argv[1],*map(int,sys.argv[2:5]); D = {n:run(n,lo,a,b) for n in (WORLD if w == '모두' else w.split(','))}
     if len(sys.argv) > 5: json.dump(D,open(sys.argv[5],'w'),ensure_ascii=False)
