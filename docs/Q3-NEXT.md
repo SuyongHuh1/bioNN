@@ -20,7 +20,7 @@ docs/CONTRIBUTIONS.md와 docs/Q3-NEXT.md부터 읽어줘.
 ## 지켜 온 것
 - 채택된 회로는 `experiments/bioF7Q3Work/work.cpp`의 `fair=1`. **셀은 고정이다.** 새 기법은 기존 것을 대신할 때만 넣고, 무거워지면 기각한다.
 - 문제가 안 풀렸으면 원인부터 찾는다. 회로로 되고 국소적인 해법을 찾는다.
-- 개발 시드로 살피고, 기준을 먼저 푸시하고, 새 시드로 확인한다. 다음 확인 시드 1350000, 뽑는 세계 2120. (1310000~159와 1320000~39는 [Q3-Gain](../experiments/bioF7Q3Gain/)이, 1330000~111과 1340000~39는 [Q3-Pulse](../experiments/bioF7Q3Pulse/)가, 1300000~3은 Q3-Energy가, 1300000~15와 1400000~7, 1410000~3, 1420000~31은 [Q3-Math](../experiments/bioF7Q3Math/)가 썼다.)
+- 개발 시드로 살피고, 기준을 먼저 푸시하고, 새 시드로 확인한다. 다음 확인 시드 1360000, 뽑는 세계 2120. (1310000~159와 1320000~39는 [Q3-Gain](../experiments/bioF7Q3Gain/)이, 1330000~111과 1340000~39는 [Q3-Pulse](../experiments/bioF7Q3Pulse/)가, 1350000~139는 [Q3-Spice](../experiments/bioF7Q3Spice/)가, 1300000~3은 Q3-Energy가, 1300000~15와 1400000~7, 1410000~3, 1420000~31은 [Q3-Math](../experiments/bioF7Q3Math/)가 썼다.)
 - 이상적 소자와 실제 소자를 모두 확인하고, 버리는 기준에 AlOx와 숫자 그림을 넣는다.
 - 보류: H-B(줄어드는 메모리)는 사용자가 꺼낼 때까지. 두 얼굴의 해법은 기교가 많으면 신중히.
 
@@ -29,7 +29,7 @@ docs/CONTRIBUTIONS.md와 docs/Q3-NEXT.md부터 읽어줘.
 |---|---|---|
 |소자|세포 몇 개짜리 회로를 SPICE로. 묶임과 빈칸 추론이 전압과 전류만으로 일어나는가|기여 1, 4|
 |소자|기준 소자를 저항이 높은 쪽(FeFET 또는 PCMO)으로. 종류가 48이면 EpiRAM은 65로 모자람. [소자별 값](../experiments/bioF7Q3Math/drop.md). 사용자의 결정이 남음|AlOx는 맥락 128에서 82.4, EpiRAM은 97.8|
-|소자|p와 **때의 흔적**을 담는 소자. 답을 펄스로 내보내는 회로는 [Q3-Pulse](../experiments/bioF7Q3Pulse/)에서 정했고 SPICE로 풀 차례. 흔적을 빼면 3.7점을 잃음|기여 1, 5|
+|소자|p와 **때의 흔적**을 담는 소자. 답을 펄스로 내보내는 회로는 [Q3-Pulse](../experiments/bioF7Q3Pulse/)에서 정하고 [Q3-Spice](../experiments/bioF7Q3Spice/)에서 풀었음(흔적은 FPGA가 대신함). 흔적을 빼면 3.7점을 잃음|기여 1, 5|
 |회로|경주가 끝난 다음에 쓰기는 [시험하고 버림](../experiments/bioF7Q3After/). 저항이 낮은 소자를 꼭 써야 할 때의 후보로만 남김|AlOx에서 40 → 84지만 저장이 늚. FeFET은 회로를 안 바꾸고 88|
 |보드|제 접점과 밤의 되울림을 FPGA에 올려 메모리 전체가 보드에서 스스로 살게|[Q3-Board](../experiments/bioF7Q3Board/)는 세포의 말과 묶임까지만|
 |기여|~~선행 연구와 기여별로 견준 표~~ [끝남](PRIOR-ART.md)|기여 전체|
