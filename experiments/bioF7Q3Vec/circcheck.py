@@ -1,5 +1,6 @@
 """8번 확인. python3 circcheck.py 결과.csv [시드 수]"""
 import sys, os; ARG=sys.argv[1:]; sys.argv=['x']
+from pathlib import Path; sys.path.insert(0,str(Path(__file__).resolve().parent))
 import circ, numpy as np, pandas as pd, warnings; from concurrent.futures import ProcessPoolExecutor
 REAL=dict(err='exact',vos=.12,vg=.05,slip=.1,own=True,free=1.2); CFG={'formula':dict(err='exact'),'circuit':REAL}; DEVS=('FeFET (HZO)','AlOx/HfO2','EpiRAM (SiGe)'); C=['lived','unlived','exception','news heard','news unheard']
 def f(job):
