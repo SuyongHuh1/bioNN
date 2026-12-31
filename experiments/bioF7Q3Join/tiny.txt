@@ -1,0 +1,29 @@
+ideal cues 4 contexts 3 cells 4 nights 12 changed 44 exception 100 | steps about 416
+ideal cues 4 contexts 3 cells 4 nights 20 changed 44 exception 100 | steps about 512
+ideal cues 4 contexts 4 cells 6 nights 12 changed 67 exception 100 | steps about 544
+ideal cues 4 contexts 4 cells 6 nights 20 changed 66 exception 100 | steps about 672
+ideal cues 6 contexts 4 cells 4 nights 12 changed 96 exception 100 | steps about 816
+ideal cues 6 contexts 4 cells 4 nights 20 changed 98 exception 100 | steps about 1008
+ideal cues 6 contexts 4 cells 6 nights 12 changed 100 exception 100 | steps about 816
+ideal cues 6 contexts 4 cells 6 nights 20 changed 100 exception 100 | steps about 1008
+ideal cues 6 contexts 4 cells 8 nights 12 changed 100 exception 100 | steps about 816
+ideal cues 6 contexts 4 cells 8 nights 20 changed 100 exception 100 | steps about 1008
+ideal cues 8 contexts 4 cells 8 nights 12 changed 100 exception 100 | steps about 1088
+ideal cues 8 contexts 4 cells 8 nights 20 changed 100 exception 100 | steps about 1344
+ideal cues 8 contexts 6 cells 8 nights 12 changed 100 exception 100 | steps about 1600
+ideal cues 8 contexts 6 cells 8 nights 20 changed 100 exception 100 | steps about 1984
+FeFET (HZO) cues 4 contexts 3 cells 4 nights 12 changed 32 exception 100 | steps about 416
+FeFET (HZO) cues 4 contexts 3 cells 4 nights 20 changed 24 exception 99 | steps about 512
+FeFET (HZO) cues 4 contexts 4 cells 6 nights 12 changed 42 exception 100 | steps about 544
+FeFET (HZO) cues 4 contexts 4 cells 6 nights 20 changed 44 exception 99 | steps about 672
+FeFET (HZO) cues 6 contexts 4 cells 4 nights 12 changed 92 exception 100 | steps about 816
+FeFET (HZO) cues 6 contexts 4 cells 4 nights 20 changed 94 exception 100 | steps about 1008
+FeFET (HZO) cues 6 contexts 4 cells 6 nights 12 changed 96 exception 100 | steps about 816
+FeFET (HZO) cues 6 contexts 4 cells 6 nights 20 changed 98 exception 100 | steps about 1008
+FeFET (HZO) cues 6 contexts 4 cells 8 nights 12 changed 100 exception 100 | steps about 816
+FeFET (HZO) cues 6 contexts 4 cells 8 nights 20 changed 98 exception 100 | steps about 1008
+FeFET (HZO) cues 8 contexts 4 cells 8 nights 12 changed 100 exception 100 | steps about 1088
+FeFET (HZO) cues 8 contexts 4 cells 8 nights 20 changed 100 exception 100 | steps about 1344
+FeFET (HZO) cues 8 contexts 6 cells 8 nights 12 changed 100 exception 100 | steps about 1600
+FeFET (HZO) cues 8 contexts 6 cells 8 nights 20 changed 100 exception 100 | steps about 1984
+ 
