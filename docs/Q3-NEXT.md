@@ -20,7 +20,7 @@ docs/CONTRIBUTIONS.md와 docs/Q3-NEXT.md부터 읽어줘.
 ## 지켜 온 것
 - 채택된 회로는 `experiments/bioF7Q3Work/work.cpp`의 `fair=1`. **셀은 고정이다.** 새 기법은 기존 것을 대신할 때만 넣고, 무거워지면 기각한다.
 - 문제가 안 풀렸으면 원인부터 찾는다. 회로로 되고 국소적인 해법을 찾는다.
-- 개발 시드로 살피고, 기준을 먼저 푸시하고, 새 시드로 확인한다. 다음 확인 시드 1380000, 뽑는 세계 2120. (1310000~159와 1320000~39는 [Q3-Gain](../experiments/bioF7Q3Gain/)이, 1330000~111과 1340000~39는 [Q3-Pulse](../experiments/bioF7Q3Pulse/)가, 1350000~139는 [Q3-Spice](../experiments/bioF7Q3Spice/)가, 1370000~39는 [Q3-Map](../experiments/bioF7Q3Map/)이, 1360000~199는 [Q3-Learn](../experiments/bioF7Q3Learn/)이, 1300000~3은 Q3-Energy가, 1300000~15와 1400000~7, 1410000~3, 1420000~31은 [Q3-Math](../experiments/bioF7Q3Math/)가 썼다.)
+- 개발 시드로 살피고, 기준을 먼저 푸시하고, 새 시드로 확인한다. 다음 확인 시드 1390000, 뽑는 세계 2120. (1310000~159와 1320000~39는 [Q3-Gain](../experiments/bioF7Q3Gain/)이, 1330000~111과 1340000~39는 [Q3-Pulse](../experiments/bioF7Q3Pulse/)가, 1350000~139는 [Q3-Spice](../experiments/bioF7Q3Spice/)가, 1380000~143은 [Q3-Three](../experiments/bioF7Q3Three/)가, 1370000~39는 [Q3-Map](../experiments/bioF7Q3Map/)이, 1360000~199는 [Q3-Learn](../experiments/bioF7Q3Learn/)이, 1300000~3은 Q3-Energy가, 1300000~15와 1400000~7, 1410000~3, 1420000~31은 [Q3-Math](../experiments/bioF7Q3Math/)가 썼다.)
 - 이상적 소자와 실제 소자를 모두 확인하고, 버리는 기준에 AlOx와 숫자 그림을 넣는다.
 - 보류: H-B(줄어드는 메모리)는 사용자가 꺼낼 때까지. 두 얼굴의 해법은 기교가 많으면 신중히.
 
@@ -34,7 +34,7 @@ docs/CONTRIBUTIONS.md와 docs/Q3-NEXT.md부터 읽어줘.
 |회로|경주가 끝난 다음에 쓰기는 [시험하고 버림](../experiments/bioF7Q3After/). 저항이 낮은 소자를 꼭 써야 할 때의 후보로만 남김|AlOx에서 40 → 84지만 저장이 늚. FeFET은 회로를 안 바꾸고 88|
 |보드|제 접점과 밤의 되울림을 FPGA에 올려 메모리 전체가 보드에서 스스로 살게|[Q3-Board](../experiments/bioF7Q3Board/)는 세포의 말과 묶임까지만|
 |기여|~~선행 연구와 기여별로 견준 표~~ [끝남](PRIOR-ART.md)|기여 전체|
-|기여|~~인지 지도 + 예외 목록을 정식 상대로 세우기~~ [끝남](../experiments/bioF7Q3Map/). 다음은 인지 지도가 맥락 메모리의 세 조건을 만족하는지|정의가 우리 회로만의 것이 아님을 보임|
+|기여|~~인지 지도와 여러 메모리를 세 조건에 대 보기~~ [끝남](../experiments/bioF7Q3Three/). 다음은 "관계가 만드는 몫"(1 − 어긋남/맞음)이 이득을 미리 말해 주는지 새로 확인|조건을 채우고도 돕지 못한 메모리를 설명할 수 있음|
 |기여|ART와 CRP를 Q3의 세계(규칙 바뀜, 소식 퍼짐, 예외, 거짓)에 걸기. 까닭은 [04-related](q3-math/04-related.md)|실제 자료의 빈칸에서 CRP 76.5, ART 74.1, Q3 70.4로 짐. 기억을 고치는 곳에서는 아직 안 잼|
 |**기여**|**AI의 이득을 확인하는 시험 여섯.** ~~이론의 예측을 새 시드로~~, 맥락의 양과 이득, 더 센 상대, ~~언어 모델~~, ~~신호로 넘기기~~, 비용. [06의 5절](q3-math/06-ai-benefit.md)|논문의 여섯째 단계. 셋은 끝남([Gain](../experiments/bioF7Q3Gain/), [Pulse](../experiments/bioF7Q3Pulse/)), 셋 남음|
 |기여|옮기는 양, 크기, 동시 물음. 상대에 CAM을 넣음|시험해 볼 새 기여|
