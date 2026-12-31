@@ -1,0 +1,54 @@
+-- exception or change
+  FeFET (HZO)    Q3                         | 0: both  48.2 ± 3.3 (ch 74 ex 72 qu 100; 33 92 19) | 0.2: both  50.7 ± 3.7 (ch 58 ex 92 qu 99; 22 67 62)
+  FeFET (HZO)    Q3 fixed                   | 0: both  85.8 ± 2.9 (ch 86 ex 100 qu 100; 68 95 95) | 0.2: both  72.1 ± 3.7 (ch 74 ex 98 qu 99; 48 85 84)
+  FeFET (HZO)    Vec 8                      | 0: both  81.4 ± 4.3 (ch 82 ex 99 qu 100; 82 83 79) | 0.2: both  62.1 ± 4.8 (ch 67 ex 94 qu 100; 55 64 67)
+  FeFET (HZO)    Join 2                     | 0: both  93.1 ± 2.4 (ch 93 ex 100 qu 100; 93 94 92) | 0.2: both  74.6 ± 3.6 (ch 83 ex 91 qu 99; 74 81 69)
+  FeFET (HZO)    Vec 8, 32 g.2              | 0: both  89.9 ± 3.0 (ch 93 ex 97 qu 100; 91 88 91) | 0.2: both  66.5 ± 4.1 (ch 84 ex 82 qu 99; 70 70 60)
+  FeFET (HZO)    Join 2, no chance          | 0: both  92.6 ± 2.8 (ch 93 ex 100 qu 100; 88 93 97) | 0.2: both  74.4 ± 3.7 (ch 80 ex 94 qu 99; 62 83 78)
+  AlOx/HfO2      Q3                         | 0: both  56.7 ± 3.3 (ch 59 ex 97 qu 100; 9 73 88) | 0.2: both  36.9 ± 3.9 (ch 38 ex 98 qu 100; 6 35 70)
+  AlOx/HfO2      Q3 fixed                   | 0: both  57.5 ± 5.3 (ch 58 ex 99 qu 99; 30 75 68) | 0.2: both  43.5 ± 4.7 (ch 44 ex 99 qu 98; 16 57 57)
+  AlOx/HfO2      Vec 8                      | 0: both  89.0 ± 4.0 (ch 91 ex 98 qu 100; 87 90 90) | 0.2: both  65.8 ± 4.5 (ch 74 ex 91 qu 99; 62 69 66)
+  AlOx/HfO2      Join 2                     | 0: both  95.6 ± 1.8 (ch 96 ex 100 qu 100; 95 96 96) | 0.2: both  76.4 ± 3.4 (ch 84 ex 92 qu 99; 68 86 75)
+  AlOx/HfO2      Vec 8, 32 g.2              | 0: both  91.9 ± 2.1 (ch 97 ex 95 qu 100; 96 91 89) | 0.2: both  68.5 ± 3.9 (ch 86 ex 81 qu 99; 72 70 62)
+  AlOx/HfO2      Join 2, no chance          | 0: both  94.3 ± 2.4 (ch 94 ex 100 qu 100; 89 96 98) | 0.2: both  74.7 ± 3.8 (ch 80 ex 94 qu 99; 62 82 80)
+  EpiRAM (SiGe)  Q3                         | 0: both  49.7 ± 3.0 (ch 71 ex 77 qu 100; 27 90 32) | 0.2: both  49.4 ± 3.9 (ch 56 ex 94 qu 99; 21 64 63)
+  EpiRAM (SiGe)  Q3 fixed                   | 0: both  83.6 ± 3.2 (ch 84 ex 100 qu 100; 65 92 93) | 0.2: both  69.0 ± 3.8 (ch 70 ex 99 qu 99; 43 81 82)
+  EpiRAM (SiGe)  Vec 8                      | 0: both  79.6 ± 4.5 (ch 80 ex 99 qu 100; 80 79 80) | 0.2: both  62.8 ± 4.8 (ch 67 ex 95 qu 100; 57 65 67)
+  EpiRAM (SiGe)  Join 2                     | 0: both  92.8 ± 2.8 (ch 93 ex 100 qu 100; 92 95 91) | 0.2: both  74.7 ± 3.5 (ch 84 ex 90 qu 99; 74 82 68)
+  EpiRAM (SiGe)  Vec 8, 32 g.2              | 0: both  90.8 ± 2.4 (ch 94 ex 97 qu 100; 92 89 92) | 0.2: both  68.9 ± 3.3 (ch 85 ex 82 qu 99; 72 67 68)
+  EpiRAM (SiGe)  Join 2, no chance          | 0: both  95.4 ± 1.9 (ch 96 ex 100 qu 100; 93 95 98) | 0.2: both  72.1 ± 3.6 (ch 82 ex 89 qu 99; 70 79 68)
+   0 FeFET (HZO): Join 2 minus Q3 fixed +7.2 ± 3.2 | minus Vec 8 +11.7 ± 3.9 | minus Vec 8 32 g.2 +3.2 ± 2.0
+   0 AlOx/HfO2: Join 2 minus Q3 fixed +38.1 ± 5.1 | minus Vec 8 +6.5 ± 3.7 | minus Vec 8 32 g.2 +3.6 ± 2.4
+   0 EpiRAM (SiGe): Join 2 minus Q3 fixed +9.2 ± 3.1 | minus Vec 8 +13.2 ± 4.0 | minus Vec 8 32 g.2 +1.9 ± 3.1
+   0.2 FeFET (HZO): Join 2 minus Q3 fixed +2.5 ± 4.6 | minus Vec 8 +12.5 ± 4.9 | minus Vec 8 32 g.2 +8.1 ± 3.6
+   0.2 AlOx/HfO2: Join 2 minus Q3 fixed +32.9 ± 5.4 | minus Vec 8 +10.6 ± 4.1 | minus Vec 8 32 g.2 +7.9 ± 4.4
+   0.2 EpiRAM (SiGe): Join 2 minus Q3 fixed +5.7 ± 4.5 | minus Vec 8 +11.9 ± 5.3 | minus Vec 8 32 g.2 +5.8 ± 3.0
+-- eight worlds || made: unlived, exception, unheard
+  FeFET  Q3                         all  80.9 | 겪음 94.4 안 겪음 70.4 예외 81.2 소식, 들음 94.9 소식, 못 들음 62.5 | writes nan || same 96.8 76.7 91.8 | traits 72.8 79.0 64.5 | face 61.6 86.5 52.9 || -1.1 ± 0.3
+  FeFET  Vec 8                      all  82.0 | 겪음 94.8 안 겪음 71.4 예외 83.6 소식, 들음 94.6 소식, 못 들음 64.4 | writes 5 || same 97.0 86.2 89.6 | traits 92.5 85.8 86.6 | face 73.9 83.4 59.2
+  FeFET  Join 2                     all  83.3 | 겪음 95.9 안 겪음 72.5 예외 90.7 소식, 들음 94.7 소식, 못 들음 64.7 | writes 6 || same 97.0 91.2 87.7 | traits 92.9 91.6 84.9 | face 73.8 91.2 54.5 || +1.3 ± 0.2
+  FeFET  Vec 8, 32 g.2              all  82.6 | 겪음 94.7 안 겪음 72.1 예외 84.4 소식, 들음 94.5 소식, 못 들음 65.8 | writes 6 || same 96.6 87.4 87.7 | traits 91.9 87.0 85.1 | face 72.0 84.7 56.9 || +0.6 ± 0.3
+  FeFET  Join 2, no chance          all  80.7 | 겪음 95.8 안 겪음 68.1 예외 91.3 소식, 들음 94.5 소식, 못 들음 57.0 | writes 7 || same 95.6 91.0 83.9 | traits 91.7 91.5 82.8 | face 68.7 90.9 49.2 || -1.3 ± 0.3
+  AlOx/H Q3                         all  80.5 | 겪음 95.1 안 겪음 69.0 예외 86.7 소식, 들음 94.9 소식, 못 들음 58.9 | writes nan || same 92.3 85.8 82.8 | traits 64.8 89.0 51.5 | face 47.0 91.3 35.0 || -0.4 ± 0.4
+  AlOx/H Vec 8                      all  80.9 | 겪음 94.9 안 겪음 69.7 예외 84.1 소식, 들음 94.1 소식, 못 들음 61.2 | writes 10 || same 94.4 83.4 83.0 | traits 92.2 83.6 87.1 | face 67.9 82.2 51.8
+  AlOx/H Join 2                     all  82.1 | 겪음 96.0 안 겪음 70.4 예외 91.9 소식, 들음 94.6 소식, 못 들음 60.4 | writes 11 || same 93.6 91.0 78.5 | traits 91.5 92.0 80.2 | face 67.1 91.8 46.3 || +1.1 ± 0.3
+  AlOx/H Vec 8, 32 g.2              all  81.0 | 겪음 94.4 안 겪음 69.9 예외 83.1 소식, 들음 94.0 소식, 못 들음 62.0 | writes 11 || same 93.0 83.6 83.4 | traits 90.7 85.8 83.1 | face 66.1 81.9 49.4 || +0.1 ± 0.3
+  AlOx/H Join 2, no chance          all  80.3 | 겪음 95.6 안 겪음 67.5 예외 90.4 소식, 들음 94.4 소식, 못 들음 56.3 | writes 16 || same 88.2 89.4 76.0 | traits 88.9 90.5 80.2 | face 62.7 89.9 43.3 || -0.6 ± 0.3
+  EpiRAM Q3                         all  81.3 | 겪음 94.9 안 겪음 70.3 예외 84.1 소식, 들음 94.9 소식, 못 들음 62.7 | writes nan || same 97.5 77.8 93.2 | traits 72.9 82.7 63.5 | face 60.9 88.7 50.2 || -0.1 ± 0.4
+  EpiRAM Vec 8                      all  81.5 | 겪음 94.7 안 겪음 70.5 예외 81.2 소식, 들음 94.3 소식, 못 들음 64.3 | writes 13 || same 96.2 83.8 88.8 | traits 92.1 83.2 87.3 | face 70.6 81.7 57.6
+  EpiRAM Join 2                     all  83.1 | 겪음 95.8 안 겪음 71.9 예외 90.2 소식, 들음 94.6 소식, 못 들음 64.5 | writes 16 || same 95.7 90.9 85.6 | traits 91.3 91.4 83.5 | face 70.4 90.7 51.2 || +1.6 ± 0.3
+  EpiRAM Vec 8, 32 g.2              all  82.2 | 겪음 94.5 안 겪음 71.4 예외 82.7 소식, 들음 94.1 소식, 못 들음 66.1 | writes 16 || same 95.2 85.2 88.3 | traits 91.0 85.0 84.5 | face 69.5 82.8 56.6 || +0.8 ± 0.3
+  EpiRAM Join 2, no chance          all  81.6 | 겪음 95.0 안 겪음 69.7 예외 88.8 소식, 들음 94.2 소식, 못 들음 61.8 | writes 29 || same 91.6 87.7 84.8 | traits 87.5 89.8 81.4 | face 64.9 88.2 50.0 || +0.1 ± 0.4
+   FeFET (HZO) Join 2 minus Q3 | all +2.4 ± 0.3 | 겪음 +1.5 ± 0.1 안 겪음 +2.1 ± 0.4 예외 +9.5 ± 1.8 소식, 들음 -0.2 ± 0.2 소식, 못 들음 +2.2 ± 0.8 | made unlived: same +0.2 ± 0.4 traits +20.1 ± 1.5 face +12.2 ± 1.8
+   FeFET (HZO) Join 2 minus Vec 8 | all +1.3 ± 0.2 | 겪음 +1.1 ± 0.1 안 겪음 +1.1 ± 0.3 예외 +7.1 ± 1.5 소식, 들음 +0.1 ± 0.2 소식, 못 들음 +0.4 ± 0.6 | made unlived: same -0.0 ± 0.5 traits +0.3 ± 0.5 face -0.0 ± 1.5
+   FeFET (HZO) Join 2 minus Vec 8, 32 g.2 | all +0.7 ± 0.2 | 겪음 +1.2 ± 0.1 안 겪음 +0.4 ± 0.2 예외 +6.3 ± 1.2 소식, 들음 +0.1 ± 0.2 소식, 못 들음 -1.1 ± 0.5 | made unlived: same +0.4 ± 0.4 traits +1.0 ± 0.5 face +1.8 ± 1.0
+   FeFET (HZO) no chance minus Join 2 | all -2.6 ± 0.2
+   AlOx/HfO2 Join 2 minus Q3 | all +1.5 ± 0.3 | 겪음 +0.9 ± 0.1 안 겪음 +1.4 ± 0.4 예외 +5.1 ± 1.2 소식, 들음 -0.3 ± 0.2 소식, 못 들음 +1.5 ± 1.0 | made unlived: same +1.3 ± 1.0 traits +26.7 ± 1.9 face +20.1 ± 1.8
+   AlOx/HfO2 Join 2 minus Vec 8 | all +1.1 ± 0.3 | 겪음 +1.1 ± 0.1 안 겪음 +0.6 ± 0.3 예외 +7.7 ± 1.8 소식, 들음 +0.5 ± 0.3 소식, 못 들음 -0.8 ± 0.8 | made unlived: same -0.8 ± 0.4 traits -0.7 ± 0.6 face -0.8 ± 1.2
+   AlOx/HfO2 Join 2 minus Vec 8, 32 g.2 | all +1.1 ± 0.3 | 겪음 +1.6 ± 0.1 안 겪음 +0.5 ± 0.2 예외 +8.7 ± 1.7 소식, 들음 +0.6 ± 0.2 소식, 못 들음 -1.6 ± 0.7 | made unlived: same +0.7 ± 0.5 traits +0.8 ± 0.8 face +1.0 ± 0.7
+   AlOx/HfO2 no chance minus Join 2 | all -1.8 ± 0.2
+   EpiRAM (SiGe) Join 2 minus Q3 | all +1.7 ± 0.3 | 겪음 +0.9 ± 0.1 안 겪음 +1.6 ± 0.4 예외 +6.1 ± 1.5 소식, 들음 -0.3 ± 0.2 소식, 못 들음 +1.7 ± 0.9 | made unlived: same -1.8 ± 0.7 traits +18.5 ± 1.3 face +9.4 ± 1.2
+   EpiRAM (SiGe) Join 2 minus Vec 8 | all +1.6 ± 0.3 | 겪음 +1.1 ± 0.1 안 겪음 +1.5 ± 0.3 예외 +9.0 ± 1.7 소식, 들음 +0.3 ± 0.2 소식, 못 들음 +0.1 ± 0.6 | made unlived: same -0.5 ± 0.6 traits -0.7 ± 0.5 face -0.2 ± 1.1
+   EpiRAM (SiGe) Join 2 minus Vec 8, 32 g.2 | all +0.8 ± 0.2 | 겪음 +1.3 ± 0.1 안 겪음 +0.5 ± 0.3 예외 +7.5 ± 1.2 소식, 들음 +0.5 ± 0.2 소식, 못 들음 -1.7 ± 0.6 | made unlived: same +0.5 ± 0.5 traits +0.3 ± 0.4 face +0.8 ± 0.9
+   EpiRAM (SiGe) no chance minus Join 2 | all -1.5 ± 0.2
+ 

@@ -1,0 +1,78 @@
+FeFET (HZO)   (unlived, exception, unheard)
+   Q3-Vec                  same  98.6  88.8  92.8 | traits  94.8  86.2  89.4 | face  79.2  84.4  68.0
+   Join 48                 same  94.2  90.2  84.1 | traits  90.8  90.2  80.2 | face  70.1  91.0  41.9
+   timed .25               same  45.6  92.5  22.8 | traits  41.4  91.8  21.6 | face  35.1  92.6  16.4
+   timed .15               same  48.3  92.3  31.1 | traits  41.9  91.4  26.3 | face  35.1  92.3  16.6
+   timed .15 gate .2       same  47.0  92.2  31.4 | traits  35.0  91.5  24.4 | face  35.7  92.4  15.5
+   timed .25 gate .15      same  48.8  92.4  27.6 | traits  40.5  91.8  23.0 | face  35.1  92.4  16.0
+   timed .15, 24           same  43.0  92.7  27.6 | traits  32.2  91.8  22.2 | face  34.0  92.7  14.7
+   timed .25, 24           same  42.0  92.7  21.3 | traits  31.3  91.7  17.3 | face  33.8  92.6  15.3
+AlOx/HfO2   (unlived, exception, unheard)
+   Q3-Vec                  same  96.4  86.1  89.0 | traits  94.3  85.0  88.9 | face  71.9  82.4  56.6
+   Join 48                 same  91.0  90.0  79.2 | traits  90.1  91.2  77.4 | face  65.5  92.2  35.8
+   timed .25               same  59.7  92.5  29.5 | traits  49.7  91.5  22.9 | face  38.5  92.3  19.3
+   timed .15               same  62.9  92.6  33.1 | traits  51.5  91.8  29.1 | face  38.1  92.4  21.2
+   timed .15 gate .2       same  63.0  92.6  33.5 | traits  51.3  91.8  29.3 | face  38.1  92.4  21.2
+   timed .25 gate .15      same  60.7  92.5  30.8 | traits  53.8  91.5  26.2 | face  38.0  92.4  19.4
+   timed .15, 24           same  50.3  92.6  28.2 | traits  40.5  91.5  21.1 | face  38.1  92.5  19.5
+   timed .25, 24           same  54.5  92.5  28.3 | traits  41.6  91.6  21.6 | face  38.5  92.8  19.6
+EpiRAM (SiGe)   (unlived, exception, unheard)
+   Q3-Vec                  same  97.6  87.6  90.5 | traits  94.2  86.5  87.7 | face  74.9  84.6  63.2
+   Join 48                 same  93.0  89.0  83.6 | traits  90.4  90.2  78.8 | face  68.0  91.3  37.4
+   timed .25               same  57.3  92.6  29.7 | traits  54.6  91.6  24.5 | face  34.5  92.4  17.5
+   timed .15               same  67.2  92.3  42.0 | traits  54.7  91.4  33.2 | face  34.6  92.4  16.4
+   timed .15 gate .2       same  63.6  92.3  41.2 | traits  52.8  91.5  31.3 | face  35.4  92.2  17.3
+   timed .25 gate .15      same  61.3  92.4  32.8 | traits  49.1  91.6  25.4 | face  34.4  92.4  16.4
+   timed .15, 24           same  59.0  92.7  37.7 | traits  48.9  91.7  31.1 | face  34.0  92.6  16.4
+   timed .25, 24           same  54.3  92.6  29.3 | traits  44.1  91.6  21.3 | face  33.7  92.6  16.6
+-- eight worlds
+  FeFET (HZO)    Q3-Vec                     all  83.8 | 겪음 95.4 안 겪음 75.0 예외 87.6 소식, 들음 93.2 소식, 못 들음 68.3 | writes 6
+  FeFET (HZO)    Join 48                    all  82.4 | 겪음 94.8 안 겪음 72.5 예외 89.3 소식, 들음 93.9 소식, 못 들음 63.0 | writes 7 | -1.4 ± 0.8
+  FeFET (HZO)    timed .25                  all  77.5 | 겪음 95.4 안 겪음 64.1 예외 92.2 소식, 들음 93.2 소식, 못 들음 46.0 | writes 4 | -6.3 ± 1.2
+  FeFET (HZO)    timed .15                  all  80.1 | 겪음 95.2 안 겪음 66.9 예외 91.5 소식, 들음 93.8 소식, 못 들음 55.3 | writes 5 | -3.6 ± 1.1
+  FeFET (HZO)    timed .15 gate .2          all  80.1 | 겪음 95.4 안 겪음 67.3 예외 91.1 소식, 들음 93.8 소식, 못 들음 54.8 | writes 5 | -3.7 ± 1.0
+  FeFET (HZO)    timed .25 gate .15         all  78.2 | 겪음 95.3 안 겪음 64.2 예외 91.7 소식, 들음 93.5 소식, 못 들음 49.0 | writes 4 | -5.6 ± 1.0
+  FeFET (HZO)    timed .15, 24              all  78.7 | 겪음 95.8 안 겪음 62.4 예외 92.4 소식, 들음 93.5 소식, 못 들음 52.2 | writes 3 | -5.1 ± 1.4
+  FeFET (HZO)    timed .25, 24              all  76.4 | 겪음 95.8 안 겪음 60.2 예외 92.3 소식, 들음 93.2 소식, 못 들음 44.4 | writes 3 | -7.4 ± 1.4
+  AlOx/HfO2      Q3-Vec                     all  82.4 | 겪음 95.7 안 겪음 71.9 예외 85.8 소식, 들음 92.0 소식, 못 들음 66.1 | writes 11
+  AlOx/HfO2      Join 48                    all  82.2 | 겪음 95.4 안 겪음 71.1 예외 91.4 소식, 들음 94.2 소식, 못 들음 61.3 | writes 15 | -0.2 ± 1.0
+  AlOx/HfO2      timed .25                  all  77.3 | 겪음 96.0 안 겪음 64.3 예외 92.2 소식, 들음 93.3 소식, 못 들음 44.5 | writes 9 | -5.1 ± 1.2
+  AlOx/HfO2      timed .15                  all  78.8 | 겪음 95.7 안 겪음 64.5 예외 91.9 소식, 들음 93.6 소식, 못 들음 50.6 | writes 10 | -3.6 ± 0.7
+  AlOx/HfO2      timed .15 gate .2          all  78.8 | 겪음 95.7 안 겪음 65.0 예외 92.1 소식, 들음 93.6 소식, 못 들음 50.3 | writes 10 | -3.5 ± 0.8
+  AlOx/HfO2      timed .25 gate .15         all  77.9 | 겪음 95.8 안 겪음 64.5 예외 91.9 소식, 들음 92.9 소식, 못 들음 47.3 | writes 9 | -4.5 ± 1.0
+  AlOx/HfO2      timed .15, 24              all  77.5 | 겪음 95.5 안 겪음 61.7 예외 92.2 소식, 들음 93.6 소식, 못 들음 47.9 | writes 5 | -4.8 ± 1.0
+  AlOx/HfO2      timed .25, 24              all  76.0 | 겪음 95.7 안 겪음 61.3 예외 92.3 소식, 들음 93.0 소식, 못 들음 41.7 | writes 5 | -6.4 ± 1.0
+  EpiRAM (SiGe)  Q3-Vec                     all  83.0 | 겪음 95.2 안 겪음 71.9 예외 87.1 소식, 들음 93.0 소식, 못 들음 68.0 | writes 15
+  EpiRAM (SiGe)  Join 48                    all  82.4 | 겪음 94.7 안 겪음 70.8 예외 89.1 소식, 들음 94.1 소식, 못 들음 64.8 | writes 18 | -0.6 ± 0.6
+  EpiRAM (SiGe)  timed .25                  all  78.3 | 겪음 95.6 안 겪음 67.8 예외 92.4 소식, 들음 93.1 소식, 못 들음 46.4 | writes 12 | -4.6 ± 1.1
+  EpiRAM (SiGe)  timed .15                  all  80.2 | 겪음 95.6 안 겪음 68.3 예외 91.5 소식, 들음 93.8 소식, 못 들음 54.2 | writes 13 | -2.7 ± 0.8
+  EpiRAM (SiGe)  timed .15 gate .2          all  80.1 | 겪음 95.4 안 겪음 66.3 예외 91.8 소식, 들음 93.8 소식, 못 들음 55.5 | writes 13 | -2.8 ± 0.8
+  EpiRAM (SiGe)  timed .25 gate .15         all  78.8 | 겪음 95.6 안 겪음 66.1 예외 92.3 소식, 들음 93.2 소식, 못 들음 49.9 | writes 13 | -4.2 ± 1.0
+  EpiRAM (SiGe)  timed .15, 24              all  78.8 | 겪음 95.7 안 겪음 63.9 예외 92.3 소식, 들음 93.5 소식, 못 들음 51.5 | writes 7 | -4.2 ± 1.0
+  EpiRAM (SiGe)  timed .25, 24              all  76.9 | 겪음 95.8 안 겪음 62.6 예외 92.1 소식, 들음 93.2 소식, 못 들음 44.9 | writes 7 | -6.0 ± 1.0
+-- exception or change
+  FeFET (HZO)    Q3-Vec                     | 0: both  81.9 ± 4.7 (ch 83 ex 99 qu 100; 82 84 79) | 0.2: both  62.2 ± 4.9 (ch 67 ex 95 qu 100; 51 68 68)
+  FeFET (HZO)    Join 48                    | 0: both  88.1 ± 5.8 (ch 88 ex 100 qu 100; 88 86 90) | 0.2: both  65.6 ± 7.0 (ch 68 ex 97 qu 100; 64 60 72)
+  FeFET (HZO)    timed .25                  | 0: both  64.2 ± 6.4 (ch 64 ex 100 qu 100; 43 67 82) | 0.2: both  42.8 ± 5.2 (ch 43 ex 99 qu 100; 16 38 74)
+  FeFET (HZO)    timed .15                  | 0: both  89.7 ± 5.0 (ch 90 ex 100 qu 100; 87 92 90) | 0.2: both  66.9 ± 5.0 (ch 70 ex 97 qu 100; 49 75 77)
+  FeFET (HZO)    timed .15 gate .2          | 0: both  94.2 ± 3.2 (ch 96 ex 98 qu 100; 94 97 92) | 0.2: both  76.9 ± 3.9 (ch 83 ex 94 qu 99; 66 87 78)
+  FeFET (HZO)    timed .25 gate .15         | 0: both  86.1 ± 3.8 (ch 86 ex 100 qu 100; 69 93 96) | 0.2: both  62.5 ± 3.8 (ch 63 ex 99 qu 100; 28 71 89)
+  FeFET (HZO)    timed .15, 24              | 0: both  94.7 ± 3.8 (ch 95 ex 100 qu 100; 92 96 97) | 0.2: both  77.2 ± 5.7 (ch 79 ex 98 qu 99; 57 88 88)
+  FeFET (HZO)    timed .25, 24              | 0: both  69.7 ± 5.4 (ch 70 ex 100 qu 100; 41 78 91) | 0.2: both  43.6 ± 5.0 (ch 44 ex 100 qu 99; 16 38 78)
+  AlOx/HfO2      Q3-Vec                     | 0: both  93.6 ± 4.5 (ch 94 ex 100 qu 100; 94 95 92) | 0.2: both  68.6 ± 4.3 (ch 76 ex 92 qu 100; 59 77 70)
+  AlOx/HfO2      Join 48                    | 0: both  98.3 ± 1.8 (ch 98 ex 100 qu 100; 98 99 98) | 0.2: both  72.8 ± 4.3 (ch 78 ex 92 qu 100; 69 79 70)
+  AlOx/HfO2      timed .25                  | 0: both  63.6 ± 4.4 (ch 64 ex 100 qu 100; 31 70 90) | 0.2: both  39.2 ± 4.4 (ch 39 ex 100 qu 100; 8 37 72)
+  AlOx/HfO2      timed .15                  | 0: both  91.7 ± 2.8 (ch 92 ex 100 qu 100; 82 96 97) | 0.2: both  68.6 ± 4.0 (ch 71 ex 98 qu 100; 43 80 82)
+  AlOx/HfO2      timed .15 gate .2          | 0: both  93.6 ± 2.7 (ch 94 ex 99 qu 100; 86 99 96) | 0.2: both  70.6 ± 4.5 (ch 74 ex 96 qu 100; 47 82 82)
+  AlOx/HfO2      timed .25 gate .15         | 0: both  81.4 ± 3.3 (ch 82 ex 100 qu 100; 52 95 98) | 0.2: both  58.1 ± 3.7 (ch 59 ex 99 qu 99; 16 68 90)
+  AlOx/HfO2      timed .15, 24              | 0: both  90.3 ± 2.8 (ch 91 ex 100 qu 100; 76 97 98) | 0.2: both  68.3 ± 5.1 (ch 70 ex 98 qu 99; 39 78 88)
+  AlOx/HfO2      timed .25, 24              | 0: both  65.0 ± 4.6 (ch 65 ex 100 qu 100; 25 78 92) | 0.2: both  44.7 ± 4.6 (ch 45 ex 100 qu 100; 9 43 82)
+  EpiRAM (SiGe)  Q3-Vec                     | 0: both  82.8 ± 5.2 (ch 83 ex 100 qu 100; 83 83 82) | 0.2: both  60.6 ± 5.1 (ch 67 ex 93 qu 100; 55 62 64)
+  EpiRAM (SiGe)  Join 48                    | 0: both  91.7 ± 4.2 (ch 92 ex 100 qu 100; 91 91 93) | 0.2: both  66.1 ± 3.6 (ch 68 ex 98 qu 99; 65 69 64)
+  EpiRAM (SiGe)  timed .25                  | 0: both  64.4 ± 4.8 (ch 64 ex 100 qu 100; 35 72 87) | 0.2: both  41.9 ± 4.1 (ch 42 ex 100 qu 100; 9 38 79)
+  EpiRAM (SiGe)  timed .15                  | 0: both  86.7 ± 5.0 (ch 87 ex 100 qu 100; 88 88 85) | 0.2: both  66.4 ± 5.8 (ch 70 ex 96 qu 100; 47 78 74)
+  EpiRAM (SiGe)  timed .15 gate .2          | 0: both  95.0 ± 2.7 (ch 96 ex 99 qu 100; 91 97 98) | 0.2: both  74.2 ± 5.0 (ch 82 ex 92 qu 100; 60 89 73)
+  EpiRAM (SiGe)  timed .25 gate .15         | 0: both  86.1 ± 3.9 (ch 86 ex 100 qu 100; 66 94 98) | 0.2: both  60.8 ± 3.4 (ch 62 ex 99 qu 100; 23 72 88)
+  EpiRAM (SiGe)  timed .15, 24              | 0: both  94.2 ± 2.7 (ch 94 ex 100 qu 100; 89 98 96) | 0.2: both  74.7 ± 4.7 (ch 78 ex 97 qu 99; 58 84 82)
+  EpiRAM (SiGe)  timed .25, 24              | 0: both  70.0 ± 4.2 (ch 70 ex 100 qu 100; 41 79 90) | 0.2: both  43.6 ± 2.7 (ch 44 ex 99 qu 100; 11 42 78)
+ 

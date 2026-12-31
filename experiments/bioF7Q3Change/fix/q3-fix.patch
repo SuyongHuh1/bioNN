@@ -1,0 +1,39 @@
+--- work.cpp
++++ work2.cpp
+@@ -2,6 +2,7 @@
+ // A cue whose cell surely says the same lets go of its own contact and keeps one bit: here I have been. From then on that line sounds through the cell.
+ #include <bits/stdc++.h>
+ using namespace std;
++static float TAKE=.4f, FADE=1.f; extern "C" void tune(float a,float b){ TAKE=a; FADE=b; }      // the copy's two changes: how strong a contact is when it is taken back, and how much of its age a lived contact is read with
+ struct Knob{ int d1,d2,by,side,pair,raw,verify,calm,form,even,whole; float up,leak,say,step,trust,grain,blank,span,back,spread,shake,fail,first,stretch,tire,crowd,tick,firm,rho,idle,offs,fade,near_,hush, lev,nu,nd,skew,c2c,d2d,off,tau,rhow, born,down,tie, odds,part,fair,aim,echo,dim,later,age,stale,wow,calm_,gain; };
+ struct Word{ int e=-1; float w=0; int by=-1; float z=1; int no=-1; float lit=1,nlit=0; };
+ struct Cell{ vector<Word> line; set<int> mem; bool on=false; float brim=1,offs=0; };
+@@ -38,7 +39,7 @@
+       it->second=h; if(h<=0){ q[i].mem.erase(a); it=hold[a].erase(it); if(q[i].mem.empty()) q[i].on=false,slept++; } else ++it; }
+     if(k.stale>0&&fired.size()){ int i=-1; float h=0; for(int c:fired){ auto t_=hold[a].find(c); if(t_!=hold[a].end()&&t_->second>h) h=t_->second,i=c; }
+       if(i>=0){ float sum=0,n=0; auto age_=[&](Lit&l){ float x=l.lit; for(int s=2*l.g;s<2*l.g+2;s++) if(been[a][s]) x=max(x,when[a][s]); return x; }; for(auto&l:O) if(match(i,l)) sum+=age_(l),n++; if(n>=k.pair) for(auto&l:O) if(!l.quiet&&full(i,l.g)&&!match(i,l)&&l.lit<k.stale*sum/n) for(size_t j=own[a].size();j--;) if(own[a][j].s/2==l.g){ auto&o=own[a][j]; pulse<1>(o.w,-k.fade,o.z); if(o.w<.1f){ int s=o.s; float t_=o.lit; own[a].erase(own[a].begin()+j); been[a][s]=1; when[a][s]=t_; } } } }      // compared with what now agrees between us, this is long ago: it fades, and the cell speaks here from now on
+-    for(int g=0;g<G;g++){ bool go[2]={false,false}; int e[2]; for(int d=0;d<2;d++) if(been[a][2*g+d]){ float v=0; e[d]=voice(a,2*g+d,nullptr,&v); go[d]=e[d]>=0&&(v<=k.firm||split(a,g)); } if(k.whole&&(go[0]||go[1])) for(int d=0;d<2;d++) go[d]=been[a][2*g+d]&&e[d]>=0; for(int d=0;d<2;d++) if(go[d]){ float z=site(); own[a].push_back({2*g+d,e[d],fresh_<1>(k.born,z),1,z,when[a][2*g+d]}); been[a][2*g+d]=0; took++; } }      // the voice it trusted grows faint on this line, or there are two that disagree: the whole line is taken back while it can still be heard
++    for(int g=0;g<G;g++){ bool go[2]={false,false}; int e[2]; for(int d=0;d<2;d++) if(been[a][2*g+d]){ float v=0; e[d]=voice(a,2*g+d,nullptr,&v); go[d]=e[d]>=0&&(v<=k.firm||split(a,g)); } if(k.whole&&(go[0]||go[1])) for(int d=0;d<2;d++) go[d]=been[a][2*g+d]&&e[d]>=0; for(int d=0;d<2;d++) if(go[d]){ float z=site(); own[a].push_back({2*g+d,e[d],fresh_<1>(TAKE,z),1,z,when[a][2*g+d]}); been[a][2*g+d]=0; took++; } }      // the voice it trusted grows faint on this line, or there are two that disagree: the whole line is taken back while it can still be heard
+     for(int g=0;g<G;g++){ float top=loud(a,g); int n=0,same=0; auto is=[&](const Own&o){ return o.s/2==g&&o.w>k.near_*top; }; for(auto&o:own[a]) if(is(o)){ float v=0; n++; same+=voice(a,o.s,nullptr,&v)==o.e&&v>=k.firm; } if(n&&n==same&&!split(a,g)) for(size_t j=own[a].size();j--;) if(is(own[a][j])) been[a][own[a][j].s]=1,when[a][own[a][j].s]=own[a][j].lit,own[a].erase(own[a].begin()+j),let++; }      // the cell surely says everything that I sound here: let go of the whole line, leave the mark
+     if(self) for(int g=0;g<G;g++){ float top=loud(a,g); for(size_t j=own[a].size();j--;){ auto&o=own[a][j]; if(o.s/2!=g) continue; if(o.w<=k.near_*top&&(pulse<1>(o.w,-k.fade,o.z),o.w<.1f)) own[a].erase(own[a].begin()+j); } } }      // tidying is done when it lights of itself, not while something is being lived. a contact too faint to sound beside what I lived leaks away. one that only disagrees with the cell does not: it is evidence
+   struct Beat{ int a; double end; vector<Lit> O; vector<int> C,at; vector<float> V,I; vector<char> done; vector<int> fired; float volt=1; bool self=false; vector<int> ord; vector<float> dist,vz; float at_(size_t z)const{ return vz.empty()?volt:volt*vz[z]; } }; vector<Beat> lit; vector<pair<double,int>> due; double now=0; struct Ans{ double t; int i,a; bool operator>(const Ans&o)const{return t>o.t;} }; priority_queue<Ans,vector<Ans>,greater<Ans>> back_; vector<int> at_;
+--- speak.cpp
++++ speak2.cpp
+@@ -1,6 +1,6 @@
+ // The memory speaks for itself. A question lights the cue and one context. Whatever contact is lit lets its charge go onto the line of its answer; the lines leak; as long as a line stands above a threshold it holds its wire up. The length of that pulse is the message.
+ // Nothing here writes: it only reads the state that work.cpp has grown.
+-#include "../bioF7Q3Work/work.cpp"
++#include "work2.cpp"
+ struct Say{ float own,mark,mem,rate,quantum,tau,theta,win,read,thr,leak,fresh,most,held; };
+ static float still(unsigned x){ x^=x>>16; x*=0x7feb352du; x^=x>>15; x*=0x846ca68bu; x^=x>>16; float a=(x&0xffff)/65536.f,b=(x>>16)/65536.f; return sqrt(-2*log(a+1e-6f))*cos(6.2831853f*b); }      // a part is a little off, and stays so
+ extern "C" int speak(Net*m,int a,int g,const float*f,int seed,int*ev,float*len,double*stat,int most){
+@@ -8,7 +8,8 @@
+   auto noisy=[&](float x){ return p.read>0?max(0.f,x*(1+p.read*N(rng))):x; }; auto thr=[&](unsigned id){ return max(.2f,1+p.thr*still(chip^id*2654435761u)); }; auto age=[&](float l){ return p.fresh>0?l:1.f; };
+   map<int,float> Q; map<int,int> up; struct Cell_{ int i; float tie,v=0,th; }; vector<Cell_> C; for(auto&h:m->hold[a]) C.push_back({h.first,h.second,0,thr(1000003u+h.first)}); map<int,float> vb; long pulses=0;
+   auto mine=[&](int e,float x){ Q[e]+=noisy(x); };
+-  auto lets=[&](int b,float gain,bool self){ for(auto&x:m->own[b]) if(x.s/2==g) mine(x.e,gain*(self?p.own:1)*(self?x.w:min(x.w,p.held))*age(x.lit)); for(int s=2*g;s<2*g+2;s++) if(m->been[b][s]){ float v=0; int e=m->voice(b,s,nullptr,&v); if(e>=0) mine(e,gain*(self?p.mark*p.held:min(v,p.held))*age(m->when[b][s])); } };
++  float mineLit=0; for(auto&x:m->own[a]) if(x.s/2==g&&x.w>=.3f) mineLit=max(mineLit,x.lit); auto aged=[&](const Own&x){ return x.w>=.3f&&mineLit>0?x.lit/mineLit*pow(mineLit,FADE):x.lit; };      // among my own the newest still counts most; against the others a contact I lived does not fade
++  auto lets=[&](int b,float gain,bool self){ for(auto&x:m->own[b]) if(x.s/2==g) mine(x.e,gain*(self?p.own:1)*(self?x.w:min(x.w,p.held))*age(self?aged(x):x.lit)); for(int s=2*g;s<2*g+2;s++) if(m->been[b][s]){ float v=0; int e=m->voice(b,s,nullptr,&v); if(e>=0) mine(e,gain*(self?p.mark*p.held:min(v,p.held))*age(m->when[b][s])); } };
+   int W=p.win,t=0; float keep=exp(-1/p.tau);
+   for(;t<p.most;t++){ if(t<W){ lets(a,1.f/W,true); for(auto&c:C){ c.v+=c.tie*p.rate/W; if(c.v>=c.th){ c.v-=c.th; pulses++; for(int b:m->q[c.i].mem) if(b!=a){ float&v=vb[b]; v+=m->hold[b][c.i]; float th=p.quantum*thr(b); while(v>=th){ v-=th; pulses++; lets(b,p.mem*p.quantum/p.rate,false); } } } } }
+     bool any=false; for(auto&q:Q){ float th=p.theta*thr(2000003u+q.first*64u+g); q.second*=p.leak>0?exp(-1/(p.tau*max(.5f,1+p.leak*still(chip^(3000017u+q.first*64u+g))))):keep; if(q.second>th) up[q.first]++,any=true; } if(t>=W&&!any) break; }

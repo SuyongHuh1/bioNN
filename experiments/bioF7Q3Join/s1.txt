@@ -1,0 +1,99 @@
+-- eight worlds
+  ideal          vec                        all  84.7 | 겪음 95.4 안 겪음 75.5 예외 89.1 소식, 들음 93.2 소식, 못 들음 71.6 | writes 0
+  ideal          no chance write            all  84.7 | 겪음 95.4 안 겪음 75.5 예외 89.1 소식, 들음 93.2 소식, 못 들음 71.6 | writes 0 | +0.0 ± 0.0
+  ideal          race m.7                   all  81.3 | 겪음 94.6 안 겪음 73.2 예외 86.6 소식, 들음 89.6 소식, 못 들음 63.3 | writes 0 | -3.5 ± 0.4
+  ideal          race m1.5                  all  82.9 | 겪음 94.1 안 겪음 73.3 예외 85.5 소식, 들음 92.6 소식, 못 들음 68.6 | writes 0 | -1.8 ± 0.7
+  ideal          race m2.5                  all  82.6 | 겪음 93.8 안 겪음 74.5 예외 82.7 소식, 들음 91.6 소식, 못 들음 68.8 | writes 0 | -2.1 ± 0.7
+  ideal          race m1.5 full             all  78.3 | 겪음 92.8 안 겪음 66.0 예외 77.7 소식, 들음 89.9 소식, 못 들음 61.4 | writes 0 | -6.4 ± 0.4
+  ideal          contact                    all  84.4 | 겪음 95.6 안 겪음 75.3 예외 92.1 소식, 들음 94.4 소식, 못 들음 67.3 | writes 0 | -0.3 ± 0.3
+  ideal          contact, yields            all  82.3 | 겪음 93.2 안 겪음 74.0 예외 88.9 소식, 들음 92.8 소식, 못 들음 63.4 | writes 0 | -2.4 ± 0.7
+  ideal          contact, taken back        all  84.3 | 겪음 95.7 안 겪음 75.5 예외 92.2 소식, 들음 94.5 소식, 못 들음 66.2 | writes 0 | -0.4 ± 0.3
+  ideal          race+contact               all  83.0 | 겪음 94.8 안 겪음 73.3 예외 89.8 소식, 들음 93.8 소식, 못 들음 64.7 | writes 0 | -1.8 ± 0.7
+  ideal          race+contact, yields       all  80.9 | 겪음 92.7 안 겪음 71.8 예외 84.6 소식, 들음 93.2 소식, 못 들음 61.1 | writes 0 | -3.9 ± 0.7
+  ideal          same, no chance write      all  80.9 | 겪음 92.7 안 겪음 71.8 예외 84.6 소식, 들음 93.2 소식, 못 들음 61.1 | writes 0 | -3.9 ± 0.7
+  FeFET (HZO)    vec                        all  83.8 | 겪음 95.4 안 겪음 75.0 예외 87.6 소식, 들음 93.2 소식, 못 들음 68.3 | writes 6
+  FeFET (HZO)    no chance write            all  81.0 | 겪음 95.1 안 겪음 70.9 예외 86.5 소식, 들음 91.7 소식, 못 들음 62.0 | writes 6 | -2.8 ± 0.7
+  FeFET (HZO)    race m.7                   all  80.6 | 겪음 94.7 안 겪음 72.1 예외 84.2 소식, 들음 91.0 소식, 못 들음 60.9 | writes 6 | -3.2 ± 0.8
+  FeFET (HZO)    race m1.5                  all  81.7 | 겪음 94.2 안 겪음 71.4 예외 82.7 소식, 들음 92.1 소식, 못 들음 66.5 | writes 7 | -2.1 ± 0.8
+  FeFET (HZO)    race m2.5                  all  81.8 | 겪음 93.9 안 겪음 72.5 예외 79.6 소식, 들음 91.9 소식, 못 들음 67.8 | writes 8 | -2.0 ± 0.7
+  FeFET (HZO)    race m1.5 full             all  75.5 | 겪음 90.9 안 겪음 63.7 예외 68.0 소식, 들음 89.4 소식, 못 들음 57.4 | writes 10 | -8.3 ± 0.9
+  FeFET (HZO)    contact                    all  83.8 | 겪음 95.6 안 겪음 74.7 예외 91.8 소식, 들음 94.7 소식, 못 들음 65.0 | writes 6 | +0.1 ± 0.9
+  FeFET (HZO)    contact, yields            all  81.9 | 겪음 93.6 안 겪음 73.6 예외 88.0 소식, 들음 93.2 소식, 못 들음 62.1 | writes 6 | -1.8 ± 1.0
+  FeFET (HZO)    contact, taken back        all  83.8 | 겪음 95.6 안 겪음 75.3 예외 92.1 소식, 들음 94.7 소식, 못 들음 64.4 | writes 6 | +0.1 ± 0.8
+  FeFET (HZO)    race+contact               all  82.4 | 겪음 94.8 안 겪음 72.5 예외 89.3 소식, 들음 93.9 소식, 못 들음 63.0 | writes 7 | -1.4 ± 0.8
+  FeFET (HZO)    race+contact, yields       all  80.2 | 겪음 93.1 안 겪음 69.7 예외 80.3 소식, 들음 93.3 소식, 못 들음 62.0 | writes 7 | -3.5 ± 0.9
+  FeFET (HZO)    same, no chance write      all  79.2 | 겪음 92.8 안 겪음 68.3 예외 83.9 소식, 들음 93.3 소식, 못 들음 57.2 | writes 8 | -4.6 ± 0.9
+  AlOx/HfO2      vec                        all  82.4 | 겪음 95.7 안 겪음 71.9 예외 85.8 소식, 들음 92.0 소식, 못 들음 66.1 | writes 11
+  AlOx/HfO2      no chance write            all  81.5 | 겪음 95.7 안 겪음 70.4 예외 86.8 소식, 들음 91.5 소식, 못 들음 63.7 | writes 17 | -0.8 ± 0.7
+  AlOx/HfO2      race m.7                   all  78.7 | 겪음 94.9 안 겪음 68.2 예외 83.6 소식, 들음 90.4 소식, 못 들음 56.1 | writes 13 | -3.7 ± 0.7
+  AlOx/HfO2      race m1.5                  all  80.9 | 겪음 95.3 안 겪음 69.4 예외 84.0 소식, 들음 91.5 소식, 못 들음 63.4 | writes 15 | -1.4 ± 0.9
+  AlOx/HfO2      race m2.5                  all  80.3 | 겪음 94.7 안 겪음 69.8 예외 76.4 소식, 들음 91.7 소식, 못 들음 64.1 | writes 17 | -2.1 ± 0.9
+  AlOx/HfO2      race m1.5 full             all  65.9 | 겪음 80.1 안 겪음 57.5 예외 55.9 소식, 들음 74.5 소식, 못 들음 48.3 | writes 21 | -16.4 ± 1.0
+  AlOx/HfO2      contact                    all  82.4 | 겪음 95.6 안 겪음 71.3 예외 91.5 소식, 들음 94.3 소식, 못 들음 61.6 | writes 11 | +0.0 ± 0.8
+  AlOx/HfO2      contact, yields            all  80.8 | 겪음 93.2 안 겪음 69.8 예외 88.8 소식, 들음 93.1 소식, 못 들음 60.2 | writes 12 | -1.6 ± 0.7
+  AlOx/HfO2      contact, taken back        all  82.7 | 겪음 95.6 안 겪음 72.7 예외 91.5 소식, 들음 94.5 소식, 못 들음 61.2 | writes 11 | +0.3 ± 0.7
+  AlOx/HfO2      race+contact               all  82.2 | 겪음 95.4 안 겪음 71.1 예외 91.4 소식, 들음 94.2 소식, 못 들음 61.3 | writes 15 | -0.2 ± 1.0
+  AlOx/HfO2      race+contact, yields       all  79.3 | 겪음 93.1 안 겪음 67.4 예외 82.9 소식, 들음 92.4 소식, 못 들음 59.2 | writes 15 | -3.0 ± 0.8
+  AlOx/HfO2      same, no chance write      all  79.0 | 겪음 93.0 안 겪음 67.4 예외 79.4 소식, 들음 93.8 소식, 못 들음 58.0 | writes 26 | -3.4 ± 0.7
+  EpiRAM (SiGe)  vec                        all  83.0 | 겪음 95.2 안 겪음 71.9 예외 87.1 소식, 들음 93.0 소식, 못 들음 68.0 | writes 15
+  EpiRAM (SiGe)  no chance write            all  81.9 | 겪음 94.7 안 겪음 72.4 예외 84.5 소식, 들음 92.4 소식, 못 들음 65.0 | writes 27 | -1.1 ± 0.8
+  EpiRAM (SiGe)  race m.7                   all  79.5 | 겪음 94.2 안 겪음 69.1 예외 85.7 소식, 들음 90.0 소식, 못 들음 59.5 | writes 16 | -3.5 ± 0.6
+  EpiRAM (SiGe)  race m1.5                  all  80.9 | 겪음 94.3 안 겪음 70.7 예외 81.4 소식, 들음 92.1 소식, 못 들음 64.0 | writes 18 | -2.1 ± 0.8
+  EpiRAM (SiGe)  race m2.5                  all  80.8 | 겪음 94.2 안 겪음 71.5 예외 78.1 소식, 들음 91.7 소식, 못 들음 64.7 | writes 21 | -2.2 ± 0.8
+  EpiRAM (SiGe)  race m1.5 full             all  70.8 | 겪음 84.3 안 겪음 59.2 예외 60.0 소식, 들음 82.2 소식, 못 들음 56.2 | writes 22 | -12.2 ± 0.9
+  EpiRAM (SiGe)  contact                    all  83.1 | 겪음 95.6 안 겪음 71.9 예외 91.4 소식, 들음 94.4 소식, 못 들음 64.6 | writes 15 | +0.1 ± 0.8
+  EpiRAM (SiGe)  contact, yields            all  81.5 | 겪음 93.6 안 겪음 71.1 예외 87.9 소식, 들음 92.3 소식, 못 들음 63.0 | writes 16 | -1.5 ± 0.8
+  EpiRAM (SiGe)  contact, taken back        all  83.4 | 겪음 95.8 안 겪음 72.8 예외 91.7 소식, 들음 94.6 소식, 못 들음 64.7 | writes 15 | +0.4 ± 0.9
+  EpiRAM (SiGe)  race+contact               all  82.4 | 겪음 94.7 안 겪음 70.8 예외 89.1 소식, 들음 94.1 소식, 못 들음 64.8 | writes 18 | -0.6 ± 0.6
+  EpiRAM (SiGe)  race+contact, yields       all  79.8 | 겪음 92.6 안 겪음 69.4 예외 82.4 소식, 들음 92.4 소식, 못 들음 60.7 | writes 19 | -3.2 ± 0.9
+  EpiRAM (SiGe)  same, no chance write      all  79.2 | 겪음 92.4 안 겪음 67.6 예외 80.3 소식, 들음 92.7 소식, 못 들음 60.4 | writes 34 | -3.8 ± 1.0
+-- exception or change
+  ideal          vec                        | 0: both  88.9 ± 5.8 (ch 89 ex 100 qu 100; 91 89 87) | 0.2: both  67.8 ± 5.7 (ch 74 ex 93 qu 100; 62 74 68)
+  ideal          no chance write            | 0: both  88.9 ± 5.8 (ch 89 ex 100 qu 100; 91 89 87) | 0.2: both  67.8 ± 5.7 (ch 74 ex 93 qu 100; 62 74 68)
+  ideal          race m.7                   | 0: both  58.6 ± 7.9 (ch 59 ex 100 qu 100; 50 59 67) | 0.2: both  34.7 ± 6.1 (ch 35 ex 100 qu 100; 21 35 48)
+  ideal          race m1.5                  | 0: both  87.2 ± 5.7 (ch 87 ex 100 qu 100; 88 86 88) | 0.2: both  59.4 ± 5.6 (ch 61 ex 98 qu 100; 57 57 63)
+  ideal          race m2.5                  | 0: both  91.9 ± 4.4 (ch 92 ex 100 qu 100; 94 92 89) | 0.2: both  64.7 ± 5.2 (ch 72 ex 91 qu 100; 58 65 71)
+  ideal          race m1.5 full             | 0: both  91.9 ± 4.1 (ch 92 ex 100 qu 100; 93 89 93) | 0.2: both  66.4 ± 4.4 (ch 68 ex 98 qu 99; 60 72 68)
+  ideal          contact                    | 0: both  88.9 ± 5.8 (ch 89 ex 100 qu 100; 91 89 87) | 0.2: both  69.2 ± 6.2 (ch 74 ex 95 qu 100; 62 78 68)
+  ideal          contact, yields            | 0: both  88.9 ± 5.8 (ch 89 ex 100 qu 100; 91 89 87) | 0.2: both  67.2 ± 6.2 (ch 72 ex 95 qu 100; 61 76 65)
+  ideal          contact, taken back        | 0: both  76.4 ± 5.6 (ch 76 ex 100 qu 100; 82 75 72) | 0.2: both  58.6 ± 5.7 (ch 62 ex 97 qu 100; 51 65 60)
+  ideal          race+contact               | 0: both  87.2 ± 5.7 (ch 87 ex 100 qu 100; 88 86 88) | 0.2: both  59.4 ± 5.6 (ch 61 ex 98 qu 100; 57 57 63)
+  ideal          race+contact, yields       | 0: both  87.2 ± 5.7 (ch 87 ex 100 qu 100; 88 86 88) | 0.2: both  60.3 ± 6.2 (ch 62 ex 98 qu 100; 57 59 64)
+  ideal          same, no chance write      | 0: both  87.2 ± 5.7 (ch 87 ex 100 qu 100; 88 86 88) | 0.2: both  60.3 ± 6.2 (ch 62 ex 98 qu 100; 57 59 64)
+  FeFET (HZO)    vec                        | 0: both  81.9 ± 4.7 (ch 83 ex 99 qu 100; 82 84 79) | 0.2: both  62.2 ± 4.9 (ch 67 ex 95 qu 100; 51 68 68)
+  FeFET (HZO)    no chance write            | 0: both  84.7 ± 5.2 (ch 87 ex 98 qu 100; 79 84 91) | 0.2: both  55.8 ± 4.8 (ch 67 ex 87 qu 100; 42 61 65)
+  FeFET (HZO)    race m.7                   | 0: both  81.4 ± 4.3 (ch 81 ex 100 qu 100; 82 81 82) | 0.2: both  52.8 ± 6.4 (ch 53 ex 98 qu 99; 48 52 58)
+  FeFET (HZO)    race m1.5                  | 0: both  90.6 ± 4.9 (ch 91 ex 100 qu 100; 92 92 88) | 0.2: both  63.3 ± 5.3 (ch 67 ex 96 qu 100; 60 63 67)
+  FeFET (HZO)    race m2.5                  | 0: both  94.4 ± 4.0 (ch 94 ex 100 qu 100; 94 96 93) | 0.2: both  71.9 ± 5.4 (ch 78 ex 94 qu 100; 66 74 76)
+  FeFET (HZO)    race m1.5 full             | 0: both  94.7 ± 3.2 (ch 95 ex 100 qu 100; 94 96 94) | 0.2: both  74.4 ± 3.1 (ch 78 ex 95 qu 98; 76 70 78)
+  FeFET (HZO)    contact                    | 0: both  83.9 ± 4.9 (ch 84 ex 100 qu 100; 80 88 84) | 0.2: both  62.2 ± 4.8 (ch 66 ex 96 qu 100; 48 70 68)
+  FeFET (HZO)    contact, yields            | 0: both  85.8 ± 4.3 (ch 87 ex 99 qu 100; 82 88 87) | 0.2: both  65.8 ± 3.8 (ch 70 ex 95 qu 100; 52 73 72)
+  FeFET (HZO)    contact, taken back        | 0: both  70.0 ± 5.3 (ch 70 ex 100 qu 100; 67 78 66) | 0.2: both  51.9 ± 6.5 (ch 55 ex 97 qu 100; 37 61 58)
+  FeFET (HZO)    race+contact               | 0: both  88.1 ± 5.8 (ch 88 ex 100 qu 100; 88 86 90) | 0.2: both  65.6 ± 7.0 (ch 68 ex 97 qu 100; 64 60 72)
+  FeFET (HZO)    race+contact, yields       | 0: both  90.3 ± 4.2 (ch 90 ex 100 qu 100; 91 89 91) | 0.2: both  63.1 ± 4.6 (ch 65 ex 98 qu 100; 61 63 65)
+  FeFET (HZO)    same, no chance write      | 0: both  86.1 ± 4.6 (ch 87 ex 99 qu 100; 88 84 87) | 0.2: both  59.7 ± 6.1 (ch 62 ex 96 qu 99; 54 60 65)
+  AlOx/HfO2      vec                        | 0: both  93.6 ± 4.5 (ch 94 ex 100 qu 100; 94 95 92) | 0.2: both  68.6 ± 4.3 (ch 76 ex 92 qu 100; 59 77 70)
+  AlOx/HfO2      no chance write            | 0: both  90.8 ± 3.1 (ch 94 ex 97 qu 100; 92 86 94) | 0.2: both  68.1 ± 6.0 (ch 81 ex 87 qu 100; 56 78 70)
+  AlOx/HfO2      race m.7                   | 0: both  85.0 ± 2.9 (ch 85 ex 99 qu 100; 68 92 95) | 0.2: both  55.6 ± 6.0 (ch 59 ex 95 qu 99; 41 64 62)
+  AlOx/HfO2      race m1.5                  | 0: both  96.7 ± 1.8 (ch 97 ex 100 qu 100; 94 98 98) | 0.2: both  75.3 ± 4.6 (ch 78 ex 97 qu 99; 73 78 75)
+  AlOx/HfO2      race m2.5                  | 0: both  97.5 ± 2.0 (ch 99 ex 99 qu 100; 95 99 98) | 0.2: both  73.9 ± 4.1 (ch 83 ex 90 qu 100; 72 73 77)
+  AlOx/HfO2      race m1.5 full             | 0: both  95.6 ± 2.4 (ch 98 ex 98 qu 100; 92 98 98) | 0.2: both  64.7 ± 4.8 (ch 78 ex 82 qu 98; 70 60 64)
+  AlOx/HfO2      contact                    | 0: both  92.5 ± 3.3 (ch 92 ex 100 qu 100; 89 95 93) | 0.2: both  71.1 ± 5.0 (ch 76 ex 95 qu 100; 61 78 75)
+  AlOx/HfO2      contact, yields            | 0: both  90.6 ± 4.2 (ch 91 ex 99 qu 100; 88 92 92) | 0.2: both  64.4 ± 5.4 (ch 70 ex 94 qu 100; 55 72 67)
+  AlOx/HfO2      contact, taken back        | 0: both  78.3 ± 6.4 (ch 78 ex 100 qu 100; 77 82 77) | 0.2: both  57.5 ± 5.9 (ch 60 ex 97 qu 100; 52 65 56)
+  AlOx/HfO2      race+contact               | 0: both  98.3 ± 1.8 (ch 98 ex 100 qu 100; 98 99 98) | 0.2: both  72.8 ± 4.3 (ch 78 ex 92 qu 100; 69 79 70)
+  AlOx/HfO2      race+contact, yields       | 0: both  97.8 ± 1.5 (ch 98 ex 99 qu 100; 96 98 100) | 0.2: both  71.9 ± 4.6 (ch 78 ex 94 qu 99; 72 78 66)
+  AlOx/HfO2      same, no chance write      | 0: both  94.2 ± 2.7 (ch 94 ex 100 qu 100; 92 94 96) | 0.2: both  66.4 ± 5.0 (ch 71 ex 93 qu 99; 62 68 69)
+  EpiRAM (SiGe)  vec                        | 0: both  82.8 ± 5.2 (ch 83 ex 100 qu 100; 83 83 82) | 0.2: both  60.6 ± 5.1 (ch 67 ex 93 qu 100; 55 62 64)
+  EpiRAM (SiGe)  no chance write            | 0: both  84.7 ± 4.8 (ch 86 ex 99 qu 100; 81 87 87) | 0.2: both  63.1 ± 3.7 (ch 70 ex 92 qu 100; 56 68 66)
+  EpiRAM (SiGe)  race m.7                   | 0: both  77.8 ± 4.5 (ch 78 ex 100 qu 100; 74 78 81) | 0.2: both  50.0 ± 5.4 (ch 51 ex 98 qu 100; 40 54 56)
+  EpiRAM (SiGe)  race m1.5                  | 0: both  91.1 ± 4.1 (ch 91 ex 100 qu 100; 92 88 92) | 0.2: both  61.7 ± 3.3 (ch 64 ex 96 qu 100; 64 65 56)
+  EpiRAM (SiGe)  race m2.5                  | 0: both  93.9 ± 3.4 (ch 94 ex 100 qu 100; 94 95 92) | 0.2: both  68.9 ± 4.2 (ch 75 ex 93 qu 100; 63 70 73)
+  EpiRAM (SiGe)  race m1.5 full             | 0: both  95.0 ± 2.1 (ch 96 ex 99 qu 100; 92 98 95) | 0.2: both  64.4 ± 4.9 (ch 72 ex 91 qu 95; 62 68 62)
+  EpiRAM (SiGe)  contact                    | 0: both  83.6 ± 4.7 (ch 84 ex 100 qu 100; 86 83 82) | 0.2: both  60.3 ± 5.0 (ch 64 ex 96 qu 100; 49 68 63)
+  EpiRAM (SiGe)  contact, yields            | 0: both  81.9 ± 5.2 (ch 82 ex 100 qu 100; 82 85 78) | 0.2: both  57.5 ± 6.2 (ch 62 ex 94 qu 100; 54 66 52)
+  EpiRAM (SiGe)  contact, taken back        | 0: both  69.7 ± 5.8 (ch 70 ex 100 qu 100; 70 71 68) | 0.2: both  46.1 ± 5.9 (ch 48 ex 98 qu 99; 35 52 52)
+  EpiRAM (SiGe)  race+contact               | 0: both  91.7 ± 4.2 (ch 92 ex 100 qu 100; 91 91 93) | 0.2: both  66.1 ± 3.6 (ch 68 ex 98 qu 99; 65 69 64)
+  EpiRAM (SiGe)  race+contact, yields       | 0: both  91.9 ± 3.6 (ch 92 ex 100 qu 100; 92 92 91) | 0.2: both  64.7 ± 5.0 (ch 67 ex 98 qu 100; 63 65 66)
+  EpiRAM (SiGe)  same, no chance write      | 0: both  90.3 ± 4.0 (ch 90 ex 100 qu 100; 90 92 89) | 0.2: both  61.7 ± 6.4 (ch 64 ex 97 qu 100; 62 62 62)
+ 

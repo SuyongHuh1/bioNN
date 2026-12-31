@@ -1,0 +1,27 @@
+== companions differ with chance 0
+  ideal          Q3        both  44.0 ±  3.1 | changed  73.8 exception  69.7 quiet 100.0 | 1/1:28 2/2:94 4/3:10
+  ideal          Q3 fixed  both  88.0 ±  2.9 | changed  88.0 exception  99.8 quiet 100.0 | 1/1:71 2/2:95 4/3:98
+  ideal          Q3-Vec    both  83.3 ±  6.8 | changed  83.3 exception 100.0 quiet 100.0 | 1/1:83 2/2:83 4/3:84
+  FeFET (HZO)    Q3        both  44.2 ±  2.8 | changed  75.2 exception  68.3 quiet 100.0 | 1/1:31 2/2:92 4/3:10
+  FeFET (HZO)    Q3 fixed  both  85.6 ±  4.2 | changed  85.9 exception  99.5 quiet 100.0 | 1/1:67 2/2:94 4/3:97
+  FeFET (HZO)    Q3-Vec    both  78.2 ±  6.9 | changed  78.5 exception  99.8 quiet 100.0 | 1/1:80 2/2:78 4/3:77
+  AlOx/HfO2      Q3        both  55.3 ±  2.9 | changed  57.2 exception  96.5 quiet 100.0 | 1/1:9 2/2:71 4/3:86
+  AlOx/HfO2      Q3 fixed  both  61.8 ±  4.8 | changed  61.8 exception  99.5 quiet  99.3 | 1/1:33 2/2:77 4/3:75
+  AlOx/HfO2      Q3-Vec    both  91.0 ±  2.9 | changed  92.1 exception  98.8 quiet 100.0 | 1/1:91 2/2:91 4/3:91
+  EpiRAM (SiGe)  Q3        both  48.1 ±  4.5 | changed  72.9 exception  74.1 quiet 100.0 | 1/1:24 2/2:94 4/3:26
+  EpiRAM (SiGe)  Q3 fixed  both  84.3 ±  3.3 | changed  84.5 exception  99.8 quiet 100.0 | 1/1:65 2/2:92 4/3:96
+  EpiRAM (SiGe)  Q3-Vec    both  77.8 ±  5.4 | changed  78.0 exception  99.8 quiet 100.0 | 1/1:81 2/2:78 4/3:75
+== companions differ with chance 0.2
+  ideal          Q3        both  52.5 ±  4.9 | changed  60.9 exception  91.0 quiet  99.5 | 1/1:20 2/2:72 4/3:65
+  ideal          Q3 fixed  both  72.9 ±  4.1 | changed  73.8 exception  99.1 quiet  97.7 | 1/1:50 2/2:85 4/3:84
+  ideal          Q3-Vec    both  67.8 ±  6.4 | changed  70.4 exception  97.0 quiet  98.6 | 1/1:63 2/2:72 4/3:68
+  FeFET (HZO)    Q3        both  50.0 ±  4.2 | changed  59.7 exception  89.1 quiet  99.8 | 1/1:22 2/2:66 4/3:62
+  FeFET (HZO)    Q3 fixed  both  70.8 ±  4.2 | changed  71.8 exception  98.8 quiet  96.5 | 1/1:49 2/2:83 4/3:81
+  FeFET (HZO)    Q3-Vec    both  58.8 ±  5.6 | changed  63.4 exception  94.9 quiet 100.0 | 1/1:54 2/2:63 4/3:59
+  AlOx/HfO2      Q3        both  37.3 ±  4.1 | changed  37.5 exception  98.4 quiet  99.5 | 1/1:6 2/2:30 4/3:76
+  AlOx/HfO2      Q3 fixed  both  42.8 ±  5.4 | changed  43.1 exception  99.5 quiet  98.4 | 1/1:11 2/2:56 4/3:62
+  AlOx/HfO2      Q3-Vec    both  65.5 ±  4.0 | changed  74.1 exception  89.6 quiet  98.8 | 1/1:69 2/2:64 4/3:63
+  EpiRAM (SiGe)  Q3        both  47.0 ±  3.6 | changed  54.2 exception  91.9 quiet  99.1 | 1/1:15 2/2:62 4/3:64
+  EpiRAM (SiGe)  Q3 fixed  both  68.5 ±  5.0 | changed  69.4 exception  98.6 quiet  98.1 | 1/1:43 2/2:81 4/3:81
+  EpiRAM (SiGe)  Q3-Vec    both  57.6 ±  5.7 | changed  63.0 exception  93.3 quiet  99.3 | 1/1:50 2/2:66 4/3:57
+ 

@@ -1,0 +1,18 @@
+-- companions differ with chance 0
+  as it was                  both  35.2 ±  3.5 | changed  73.1 exception  61.5 quiet 100.0 | 1/1:31 1/3:0 2/2:95 4/1:42 4/3:8
+  weaker .12, half fading    both  88.5 ±  3.2 | changed  89.0 exception  99.6 quiet 100.0 | 1/1:74 1/3:76 2/2:97 4/1:97 4/3:99
+  weaker .12, 3/4 fading     both  73.8 ±  2.5 | changed  92.7 exception  81.0 quiet 100.0 | 1/1:73 1/3:4 2/2:97 4/1:97 4/3:98
+  weaker .2, 3/4 fading      both  69.4 ±  2.9 | changed  88.8 exception  80.4 quiet 100.0 | 1/1:64 1/3:1 2/2:96 4/1:88 4/3:99
+-- companions differ with chance 0.2
+  as it was                  both  45.6 ±  5.4 | changed  64.0 exception  80.8 quiet  99.2 | 1/1:28 1/3:7 2/2:76 4/1:39 4/3:78
+  weaker .12, half fading    both  71.7 ±  4.6 | changed  72.3 exception  99.2 quiet  98.1 | 1/1:50 1/3:57 2/2:91 4/1:77 4/3:83
+  weaker .12, 3/4 fading     both  63.5 ±  3.7 | changed  76.2 exception  86.7 quiet  98.1 | 1/1:50 1/3:17 2/2:91 4/1:77 4/3:83
+  weaker .2, 3/4 fading      both  57.3 ±  4.5 | changed  69.6 exception  86.5 quiet  98.3 | 1/1:36 1/3:21 2/2:86 4/1:57 4/3:85
+-- the old worlds, the memory alone
+  as it was                  all 82.4 | 겪음 95.6 안 겪음 70.8 예외 81.8 소식, 들음 96.9 소식, 못 들음 66.1 | 기본 81 사물 384 86 상황 32 88 성김 70 버섯 82 콩 병해 82 손글씨 숫자 85 동물원 86
+  weaker .12, half fading    all 81.1 | 겪음 94.0 안 겪음 68.8 예외 86.5 소식, 들음 96.4 소식, 못 들음 62.1 | 기본 77 사물 384 88 상황 32 85 성김 70 버섯 81 콩 병해 80 손글씨 숫자 80 동물원 87
+  weaker .12, 3/4 fading     all 81.7 | 겪음 94.0 안 겪음 68.8 예외 85.4 소식, 들음 96.6 소식, 못 들음 64.8 | 기본 77 사물 384 88 상황 32 86 성김 70 버섯 82 콩 병해 81 손글씨 숫자 80 동물원 88
+  weaker .2, 3/4 fading      all 81.8 | 겪음 94.5 안 겪음 69.3 예외 87.2 소식, 들음 96.6 소식, 못 들음 63.7 | 기본 80 사물 384 89 상황 32 87 성김 69 버섯 80 콩 병해 81 손글씨 숫자 83 동물원 86
+     weaker .12, half fading minus as it was: -1.3 ± 1.1
+     weaker .12, 3/4 fading minus as it was: -0.7 ± 1.3
+     weaker .2, 3/4 fading minus as it was: -0.7 ± 0.5

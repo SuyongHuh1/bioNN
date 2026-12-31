@@ -1,0 +1,81 @@
+-- eight worlds
+  FeFET (HZO)    vec                        all  83.8 | 겪음 95.4 안 겪음 75.0 예외 87.6 소식, 들음 93.2 소식, 못 들음 68.3 | writes 6
+  FeFET (HZO)    join                       all  82.4 | 겪음 94.8 안 겪음 72.5 예외 89.3 소식, 들음 93.9 소식, 못 들음 63.0 | writes 7 | -1.4 ± 0.8
+  FeFET (HZO)    m2.5                       all  82.0 | 겪음 94.4 안 겪음 72.2 예외 85.4 소식, 들음 93.7 소식, 못 들음 64.2 | writes 8 | -1.7 ± 0.7
+  FeFET (HZO)    m2 h.3                     all  80.2 | 겪음 94.9 안 겪음 71.9 예외 90.5 소식, 들음 93.2 소식, 못 들음 52.4 | writes 6 | -3.6 ± 0.7
+  FeFET (HZO)    m2.5 h.3                   all  80.0 | 겪음 94.8 안 겪음 71.7 예외 90.5 소식, 들음 93.4 소식, 못 들음 51.8 | writes 6 | -3.8 ± 0.7
+  FeFET (HZO)    let .5                     all  78.9 | 겪음 91.5 안 겪음 68.9 예외 69.9 소식, 들음 92.7 소식, 못 들음 63.7 | writes 7 | -4.9 ± 0.6
+  FeFET (HZO)    let 1.5                    all  83.0 | 겪음 95.6 안 겪음 73.7 예외 92.1 소식, 들음 94.5 소식, 못 들음 62.1 | writes 7 | -0.8 ± 0.8
+  FeFET (HZO)    m2.5 h.3 let .5            all  78.3 | 겪음 90.0 안 겪음 69.1 예외 83.1 소식, 들음 93.0 소식, 못 들음 55.4 | writes 6 | -5.5 ± 0.8
+  FeFET (HZO)    24 cells                   all  83.3 | 겪음 95.6 안 겪음 72.7 예외 91.0 소식, 들음 94.3 소식, 못 들음 65.0 | writes 5 | -0.5 ± 0.7
+  FeFET (HZO)    24 cells m2.5 h.3          all  80.8 | 겪음 95.8 안 겪음 73.5 예외 92.4 소식, 들음 93.0 소식, 못 들음 51.8 | writes 4 | -3.0 ± 0.9
+  FeFET (HZO)    m2.5 h.3 lr.07             all  79.2 | 겪음 94.9 안 겪음 70.1 예외 91.8 소식, 들음 93.5 소식, 못 들음 48.9 | writes 5 | -4.6 ± 1.0
+  FeFET (HZO)    m2.5 h.3 lr.14             all  80.2 | 겪음 94.3 안 겪음 72.2 예외 90.4 소식, 들음 93.0 소식, 못 들음 53.1 | writes 7 | -3.6 ± 1.1
+  FeFET (HZO)    m2.5 h.3 jitter .4         all  82.8 | 겪음 94.1 안 겪음 73.4 예외 87.9 소식, 들음 93.9 소식, 못 들음 65.2 | writes 8 | -1.0 ± 0.7
+  AlOx/HfO2      vec                        all  82.4 | 겪음 95.7 안 겪음 71.9 예외 85.8 소식, 들음 92.0 소식, 못 들음 66.1 | writes 11
+  AlOx/HfO2      join                       all  82.2 | 겪음 95.4 안 겪음 71.1 예외 91.4 소식, 들음 94.2 소식, 못 들음 61.3 | writes 15 | -0.2 ± 1.0
+  AlOx/HfO2      m2.5                       all  81.0 | 겪음 95.3 안 겪음 69.2 예외 85.8 소식, 들음 92.9 소식, 못 들음 62.0 | writes 17 | -1.3 ± 0.9
+  AlOx/HfO2      m2 h.3                     all  78.3 | 겪음 95.6 안 겪음 66.5 예외 92.2 소식, 들음 93.2 소식, 못 들음 46.9 | writes 12 | -4.1 ± 0.9
+  AlOx/HfO2      m2.5 h.3                   all  78.5 | 겪음 95.6 안 겪음 67.1 예외 92.2 소식, 들음 93.1 소식, 못 들음 47.4 | writes 13 | -3.8 ± 0.8
+  AlOx/HfO2      let .5                     all  78.1 | 겪음 92.2 안 겪음 67.3 예외 72.4 소식, 들음 91.0 소식, 못 들음 61.3 | writes 15 | -4.3 ± 0.8
+  AlOx/HfO2      let 1.5                    all  81.5 | 겪음 95.7 안 겪음 69.5 예외 92.2 소식, 들음 94.3 소식, 못 들음 59.0 | writes 15 | -0.9 ± 1.1
+  AlOx/HfO2      m2.5 h.3 let .5            all  77.5 | 겪음 92.3 안 겪음 64.8 예외 90.2 소식, 들음 92.8 소식, 못 들음 50.4 | writes 13 | -4.8 ± 0.9
+  AlOx/HfO2      24 cells                   all  81.1 | 겪음 95.4 안 겪음 68.9 예외 89.8 소식, 들음 93.8 소식, 못 들음 59.6 | writes 9 | -1.3 ± 1.0
+  AlOx/HfO2      24 cells m2.5 h.3          all  78.5 | 겪음 95.6 안 겪음 66.3 예외 92.2 소식, 들음 93.4 소식, 못 들음 48.2 | writes 7 | -3.8 ± 0.9
+  AlOx/HfO2      m2.5 h.3 lr.07             all  76.9 | 겪음 95.6 안 겪음 63.0 예외 92.1 소식, 들음 93.0 소식, 못 들음 44.4 | writes 10 | -5.5 ± 0.9
+  AlOx/HfO2      m2.5 h.3 lr.14             all  79.4 | 겪음 95.1 안 겪음 68.9 예외 91.9 소식, 들음 92.6 소식, 못 들음 51.0 | writes 16 | -2.9 ± 1.0
+  AlOx/HfO2      m2.5 h.3 jitter .4         all  81.6 | 겪음 94.4 안 겪음 69.7 예외 88.5 소식, 들음 93.7 소식, 못 들음 62.4 | writes 16 | -0.8 ± 0.7
+  EpiRAM (SiGe)  vec                        all  83.0 | 겪음 95.2 안 겪음 71.9 예외 87.1 소식, 들음 93.0 소식, 못 들음 68.0 | writes 15
+  EpiRAM (SiGe)  join                       all  82.4 | 겪음 94.7 안 겪음 70.8 예외 89.1 소식, 들음 94.1 소식, 못 들음 64.8 | writes 18 | -0.6 ± 0.6
+  EpiRAM (SiGe)  m2.5                       all  81.5 | 겪음 94.8 안 겪음 70.2 예외 82.4 소식, 들음 93.6 소식, 못 들음 64.6 | writes 21 | -1.5 ± 0.8
+  EpiRAM (SiGe)  m2 h.3                     all  79.9 | 겪음 95.2 안 겪음 71.5 예외 91.7 소식, 들음 93.0 소식, 못 들음 50.8 | writes 15 | -3.1 ± 0.8
+  EpiRAM (SiGe)  m2.5 h.3                   all  80.2 | 겪음 95.4 안 겪음 71.4 예외 91.5 소식, 들음 93.0 소식, 못 들음 52.1 | writes 16 | -2.7 ± 0.8
+  EpiRAM (SiGe)  let .5                     all  76.6 | 겪음 89.5 안 겪음 66.0 예외 64.5 소식, 들음 92.1 소식, 못 들음 61.1 | writes 18 | -6.4 ± 1.1
+  EpiRAM (SiGe)  let 1.5                    all  82.4 | 겪음 95.6 안 겪음 71.2 예외 92.3 소식, 들음 94.2 소식, 못 들음 61.9 | writes 18 | -0.6 ± 0.7
+  EpiRAM (SiGe)  m2.5 h.3 let .5            all  76.2 | 겪음 88.0 안 겪음 65.4 예외 80.2 소식, 들음 92.5 소식, 못 들음 53.6 | writes 16 | -6.8 ± 0.9
+  EpiRAM (SiGe)  24 cells                   all  82.2 | 겪음 95.5 안 겪음 71.7 예외 90.0 소식, 들음 93.4 소식, 못 들음 62.5 | writes 12 | -0.7 ± 0.7
+  EpiRAM (SiGe)  24 cells m2.5 h.3          all  79.7 | 겪음 95.8 안 겪음 70.2 예외 92.3 소식, 들음 93.0 소식, 못 들음 50.1 | writes 10 | -3.2 ± 1.1
+  EpiRAM (SiGe)  m2.5 h.3 lr.07             all  78.6 | 겪음 95.7 안 겪음 68.1 예외 91.8 소식, 들음 93.2 소식, 못 들음 47.1 | writes 13 | -4.4 ± 0.9
+  EpiRAM (SiGe)  m2.5 h.3 lr.14             all  79.6 | 겪음 93.9 안 겪음 69.4 예외 90.1 소식, 들음 93.0 소식, 못 들음 53.4 | writes 19 | -3.4 ± 0.8
+  EpiRAM (SiGe)  m2.5 h.3 jitter .4         all  82.2 | 겪음 93.2 안 겪음 70.8 예외 88.0 소식, 들음 94.3 소식, 못 들음 65.0 | writes 21 | -0.8 ± 0.4
+-- exception or change
+  FeFET (HZO)    vec                        | 0: both  81.9 ± 4.7 (ch 83 ex 99 qu 100; 82 84 79) | 0.2: both  62.2 ± 4.9 (ch 67 ex 95 qu 100; 51 68 68)
+  FeFET (HZO)    join                       | 0: both  88.1 ± 5.8 (ch 88 ex 100 qu 100; 88 86 90) | 0.2: both  65.6 ± 7.0 (ch 68 ex 97 qu 100; 64 60 72)
+  FeFET (HZO)    m2.5                       | 0: both  91.4 ± 4.1 (ch 92 ex 99 qu 100; 91 92 91) | 0.2: both  69.4 ± 5.4 (ch 73 ex 96 qu 100; 63 68 77)
+  FeFET (HZO)    m2 h.3                     | 0: both  79.2 ± 3.9 (ch 82 ex 97 qu 100; 57 89 91) | 0.2: both  51.7 ± 5.1 (ch 57 ex 94 qu 98; 33 53 68)
+  FeFET (HZO)    m2.5 h.3                   | 0: both  79.4 ± 4.7 (ch 82 ex 97 qu 100; 61 88 89) | 0.2: both  50.6 ± 5.5 (ch 56 ex 94 qu 97; 28 57 67)
+  FeFET (HZO)    let .5                     | 0: both  91.7 ± 4.2 (ch 92 ex 100 qu 100; 92 92 92) | 0.2: both  65.8 ± 5.3 (ch 70 ex 95 qu 99; 56 72 69)
+  FeFET (HZO)    let 1.5                    | 0: both  90.3 ± 5.3 (ch 90 ex 100 qu 100; 91 89 91) | 0.2: both  65.8 ± 6.2 (ch 67 ex 98 qu 99; 61 66 71)
+  FeFET (HZO)    m2.5 h.3 let .5            | 0: both  62.5 ± 5.8 (ch 90 ex 71 qu 100; 64 64 59) | 0.2: both  43.1 ± 4.7 (ch 73 ex 65 qu 94; 47 53 29)
+  FeFET (HZO)    24 cells                   | 0: both  93.9 ± 3.2 (ch 94 ex 100 qu 100; 96 95 91) | 0.2: both  72.5 ± 4.6 (ch 78 ex 94 qu 99; 68 71 79)
+  FeFET (HZO)    24 cells m2.5 h.3          | 0: both  79.4 ± 4.8 (ch 81 ex 99 qu 100; 56 87 96) | 0.2: both  50.3 ± 4.6 (ch 56 ex 94 qu 96; 26 56 69)
+  FeFET (HZO)    m2.5 h.3 lr.07             | 0: both  48.1 ± 4.7 (ch 48 ex 100 qu 100; 10 47 88) | 0.2: both  28.3 ± 4.4 (ch 29 ex 99 qu 99; 5 23 57)
+  FeFET (HZO)    m2.5 h.3 lr.14             | 0: both  83.9 ± 4.3 (ch 96 ex 88 qu 100; 92 85 75) | 0.2: both  54.7 ± 4.2 (ch 77 ex 77 qu 94; 58 66 40)
+  FeFET (HZO)    m2.5 h.3 jitter .4         | 0: both  85.6 ± 4.6 (ch 94 ex 91 qu 100; 91 80 86) | 0.2: both  59.4 ± 5.1 (ch 83 ex 75 qu 98; 68 60 51)
+  AlOx/HfO2      vec                        | 0: both  93.6 ± 4.5 (ch 94 ex 100 qu 100; 94 95 92) | 0.2: both  68.6 ± 4.3 (ch 76 ex 92 qu 100; 59 77 70)
+  AlOx/HfO2      join                       | 0: both  98.3 ± 1.8 (ch 98 ex 100 qu 100; 98 99 98) | 0.2: both  72.8 ± 4.3 (ch 78 ex 92 qu 100; 69 79 70)
+  AlOx/HfO2      m2.5                       | 0: both  98.3 ± 1.4 (ch 99 ex 100 qu 100; 98 99 98) | 0.2: both  72.5 ± 5.6 (ch 81 ex 90 qu 100; 74 68 75)
+  AlOx/HfO2      m2 h.3                     | 0: both  77.5 ± 3.9 (ch 78 ex 99 qu 100; 46 91 96) | 0.2: both  50.8 ± 5.8 (ch 53 ex 98 qu 98; 15 55 82)
+  AlOx/HfO2      m2.5 h.3                   | 0: both  78.3 ± 4.9 (ch 80 ex 98 qu 100; 52 88 95) | 0.2: both  48.1 ± 5.3 (ch 52 ex 96 qu 98; 15 47 82)
+  AlOx/HfO2      let .5                     | 0: both  95.8 ± 2.7 (ch 96 ex 99 qu 100; 94 96 98) | 0.2: both  68.3 ± 4.5 (ch 79 ex 88 qu 99; 68 66 72)
+  AlOx/HfO2      let 1.5                    | 0: both  96.1 ± 2.5 (ch 96 ex 100 qu 100; 92 99 97) | 0.2: both  70.8 ± 5.9 (ch 74 ex 96 qu 99; 61 79 72)
+  AlOx/HfO2      m2.5 h.3 let .5            | 0: both  76.9 ± 5.7 (ch 91 ex 86 qu 100; 83 82 66) | 0.2: both  43.9 ± 4.4 (ch 67 ex 73 qu 98; 45 53 33)
+  AlOx/HfO2      24 cells                   | 0: both  97.8 ± 1.5 (ch 98 ex 99 qu 100; 98 99 97) | 0.2: both  71.7 ± 3.6 (ch 81 ex 89 qu 99; 76 75 64)
+  AlOx/HfO2      24 cells m2.5 h.3          | 0: both  71.4 ± 3.6 (ch 72 ex 99 qu 100; 32 86 97) | 0.2: both  45.0 ± 5.6 (ch 47 ex 98 qu 97; 10 44 81)
+  AlOx/HfO2      m2.5 h.3 lr.07             | 0: both  46.7 ± 4.2 (ch 47 ex 100 qu 100; 6 42 92) | 0.2: both  30.6 ± 4.0 (ch 31 ex 100 qu 100; 2 22 68)
+  AlOx/HfO2      m2.5 h.3 lr.14             | 0: both  88.6 ± 3.4 (ch 97 ex 92 qu 100; 91 92 82) | 0.2: both  56.1 ± 4.9 (ch 73 ex 82 qu 98; 56 66 47)
+  AlOx/HfO2      m2.5 h.3 jitter .4         | 0: both  85.6 ± 3.9 (ch 96 ex 89 qu 100; 96 88 72) | 0.2: both  55.3 ± 4.8 (ch 78 ex 76 qu 99; 62 61 43)
+  EpiRAM (SiGe)  vec                        | 0: both  82.8 ± 5.2 (ch 83 ex 100 qu 100; 83 83 82) | 0.2: both  60.6 ± 5.1 (ch 67 ex 93 qu 100; 55 62 64)
+  EpiRAM (SiGe)  join                       | 0: both  91.7 ± 4.2 (ch 92 ex 100 qu 100; 91 91 93) | 0.2: both  66.1 ± 3.6 (ch 68 ex 98 qu 99; 65 69 64)
+  EpiRAM (SiGe)  m2.5                       | 0: both  97.2 ± 1.9 (ch 98 ex 100 qu 100; 98 96 98) | 0.2: both  70.0 ± 4.6 (ch 75 ex 95 qu 100; 68 69 72)
+  EpiRAM (SiGe)  m2 h.3                     | 0: both  78.3 ± 5.9 (ch 80 ex 98 qu 100; 54 88 92) | 0.2: both  48.3 ± 5.5 (ch 53 ex 95 qu 97; 22 53 69)
+  EpiRAM (SiGe)  m2.5 h.3                   | 0: both  78.1 ± 4.6 (ch 79 ex 99 qu 100; 53 86 95) | 0.2: both  47.5 ± 5.3 (ch 53 ex 93 qu 98; 19 53 70)
+  EpiRAM (SiGe)  let .5                     | 0: both  92.8 ± 3.4 (ch 93 ex 100 qu 100; 94 91 93) | 0.2: both  64.2 ± 5.1 (ch 67 ex 96 qu 99; 62 68 62)
+  EpiRAM (SiGe)  let 1.5                    | 0: both  92.2 ± 2.9 (ch 92 ex 100 qu 100; 92 89 95) | 0.2: both  65.8 ± 3.6 (ch 67 ex 98 qu 100; 67 66 65)
+  EpiRAM (SiGe)  m2.5 h.3 let .5            | 0: both  69.4 ± 4.2 (ch 89 ex 78 qu 100; 71 76 62) | 0.2: both  41.9 ± 4.8 (ch 70 ex 66 qu 96; 48 47 32)
+  EpiRAM (SiGe)  24 cells                   | 0: both  96.7 ± 2.1 (ch 97 ex 100 qu 100; 98 98 93) | 0.2: both  72.8 ± 5.1 (ch 78 ex 94 qu 99; 72 72 74)
+  EpiRAM (SiGe)  24 cells m2.5 h.3          | 0: both  75.0 ± 4.4 (ch 76 ex 99 qu 100; 44 87 94) | 0.2: both  44.2 ± 5.7 (ch 50 ex 94 qu 96; 19 42 72)
+  EpiRAM (SiGe)  m2.5 h.3 lr.07             | 0: both  56.1 ± 5.6 (ch 56 ex 100 qu 100; 16 60 92) | 0.2: both  30.3 ± 3.7 (ch 31 ex 99 qu 99; 2 22 66)
+  EpiRAM (SiGe)  m2.5 h.3 lr.14             | 0: both  85.6 ± 3.1 (ch 96 ex 89 qu 100; 90 85 82) | 0.2: both  48.6 ± 5.0 (ch 73 ex 72 qu 94; 52 57 36)
+  EpiRAM (SiGe)  m2.5 h.3 jitter .4         | 0: both  86.4 ± 4.1 (ch 96 ex 91 qu 100; 89 82 88) | 0.2: both  57.5 ± 5.5 (ch 84 ex 72 qu 98; 68 53 52)
+ 

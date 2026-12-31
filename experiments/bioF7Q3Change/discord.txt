@@ -1,0 +1,33 @@
+== companions differ with chance 0
+  vector, lets go                      both  96.9 ±  2.7 | changed  97.1 exception  99.8 quiet 100.0 | both by history 1/1:97 1/3:97 2/2:97 4/1:96 4/3:97
+  vector, never lets go                both   0.0 ±  0.0 | changed   0.0 exception 100.0 quiet 100.0 | both by history 1/1:0 1/3:0 2/2:0 4/1:0 4/3:0
+  vector, no records                   both   0.0 ±  0.0 | changed  51.9 exception   7.9 quiet  99.2 | both by history 1/1:0 1/3:0 2/2:0 4/1:0 4/3:0
+  vector, never lets go but yields     both  37.3 ±  2.2 | changed  37.7 exception  99.7 quiet 100.0 | both by history 1/1:15 1/3:1 2/2:86 4/1:0 4/3:84
+  vector, both fixes                   both  84.2 ±  2.6 | changed  98.1 exception  86.1 quiet 100.0 | both by history 1/1:96 1/3:93 2/2:76 4/1:81 4/3:75
+  vector, lets go, 16 cells            both  97.7 ±  2.4 | changed  97.8 exception  99.9 quiet 100.0 | both by history 1/1:98 1/3:98 2/2:98 4/1:97 4/3:97
+  Q3                                   both  36.7 ±  2.7 | changed  72.1 exception  63.9 quiet 100.0 | both by history 1/1:31 1/3:0 2/2:92 4/1:44 4/3:16
+  table, latest words of companions    both   0.0 ±  0.0 | changed  99.4 exception   0.0 quiet  99.4 | both by history 1/1:0 1/3:0 2/2:0 4/1:0 4/3:0
+  table, one bit                       both  99.4 ±  1.1 | changed  99.4 exception 100.0 quiet 100.0 | both by history 1/1:99 1/3:99 2/2:99 4/1:99 4/3:99
+  log                                  both  99.4 ±  1.1 | changed  99.4 exception 100.0 quiet 100.0 | both by history 1/1:99 1/3:99 2/2:99 4/1:99 4/3:99
+== companions differ with chance 0.2
+  vector, lets go                      both  76.9 ±  3.0 | changed  86.1 exception  90.0 quiet  99.1 | both by history 1/1:79 1/3:78 2/2:84 4/1:76 4/3:68
+  vector, never lets go                both   0.0 ±  0.0 | changed   0.0 exception 100.0 quiet 100.0 | both by history 1/1:0 1/3:0 2/2:0 4/1:0 4/3:0
+  vector, no records                   both   0.4 ±  0.5 | changed  38.7 exception  14.2 quiet  94.0 | both by history 1/1:1 1/3:2 2/2:0 4/1:0 4/3:0
+  vector, never lets go but yields     both  23.9 ±  3.1 | changed  25.0 exception  98.0 quiet 100.0 | both by history 1/1:24 1/3:14 2/2:46 4/1:0 4/3:36
+  vector, both fixes                   both  69.7 ±  3.2 | changed  88.3 exception  80.3 quiet  98.4 | both by history 1/1:81 1/3:79 2/2:69 4/1:63 4/3:57
+  vector, lets go, 16 cells            both  75.8 ±  3.7 | changed  86.7 exception  89.0 quiet  99.0 | both by history 1/1:78 1/3:77 2/2:84 4/1:75 4/3:66
+  Q3                                   both  42.8 ±  2.6 | changed  59.2 exception  80.4 quiet  99.7 | both by history 1/1:24 1/3:22 2/2:69 4/1:34 4/3:65
+  table, latest words of companions    both   2.0 ±  1.4 | changed  92.8 exception   2.1 quiet  92.9 | both by history 1/1:2 1/3:3 2/2:2 4/1:1 4/3:2
+  table, one bit                       both  86.0 ±  3.4 | changed  91.1 exception  94.3 quiet  93.6 | both by history 1/1:86 1/3:88 2/2:83 4/1:89 4/3:84
+  log                                  both  92.2 ±  2.5 | changed  93.2 exception  98.8 quiet  97.3 | both by history 1/1:86 1/3:95 2/2:94 4/1:91 4/3:96
+== companions differ with chance 0.4
+  vector, lets go                      both  45.9 ±  3.8 | changed  55.2 exception  86.7 quiet  93.1 | both by history 1/1:34 1/3:48 2/2:57 4/1:41 4/3:49
+  vector, never lets go                both   0.0 ±  0.0 | changed   0.0 exception 100.0 quiet 100.0 | both by history 1/1:0 1/3:0 2/2:0 4/1:0 4/3:0
+  vector, no records                   both   2.0 ±  0.9 | changed  33.2 exception  23.2 quiet  83.8 | both by history 1/1:3 1/3:2 2/2:2 4/1:1 4/3:2
+  vector, never lets go but yields     both  13.7 ±  2.5 | changed  15.1 exception  95.0 quiet  99.8 | both by history 1/1:17 1/3:9 2/2:22 4/1:1 4/3:19
+  vector, both fixes                   both  41.6 ±  4.1 | changed  60.6 exception  71.8 quiet  89.4 | both by history 1/1:42 1/3:48 2/2:48 4/1:33 4/3:36
+  vector, lets go, 16 cells            both  44.4 ±  3.1 | changed  55.0 exception  84.1 quiet  90.9 | both by history 1/1:37 1/3:41 2/2:53 4/1:42 4/3:49
+  Q3                                   both  29.6 ±  3.4 | changed  37.2 exception  86.7 quiet  96.6 | both by history 1/1:12 1/3:24 2/2:34 4/1:23 4/3:54
+  table, latest words of companions    both   5.0 ±  1.2 | changed  73.0 exception   6.7 quiet  76.1 | both by history 1/1:5 1/3:4 2/2:7 4/1:4 4/3:5
+  table, one bit                       both  53.9 ±  4.8 | changed  66.6 exception  82.0 quiet  78.2 | both by history 1/1:53 1/3:48 2/2:57 4/1:57 4/3:54
+  log                                  both  67.0 ±  4.3 | changed  69.6 exception  95.4 quiet  87.4 | both by history 1/1:53 1/3:63 2/2:73 4/1:68 4/3:79

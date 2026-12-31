@@ -1,0 +1,80 @@
+== small | 1 days before, 1 days of news
+   vector                           changed->u  100  exception=v  100  both  100  slip=v  100 | order: u late  100 u early    0
+   vector, no yielding              changed->u  100  exception=v  100  both  100  slip=v  100 | order: u late  100 u early    0
+   vector, old rehearsed as before  changed->u  100  exception=v  100  both  100  slip=v  100 | order: u late  100 u early    0
+   vector, neither                  changed->u  100  exception=v  100  both  100  slip=v  100 | order: u late  100 u early    0
+   Q3                               changed->u   38  exception=v   98  both   38  slip=v  100 | order: u late    8 u early    0
+   search, newer counts more        changed->u  100  exception=v    0  both    0  slip=v  100 | order: u late  100 u early    0
+   own word first                   changed->u    0  exception=v  100  both    0  slip=v  100 | order: u late    0 u early    0
+== small | 1 days before, 3 days of news
+   vector                           changed->u  100  exception=v  100  both  100  slip=v  100 | order: u late  100 u early    0
+   vector, no yielding              changed->u  100  exception=v  100  both  100  slip=v  100 | order: u late  100 u early    0
+   vector, old rehearsed as before  changed->u  100  exception=v  100  both  100  slip=v  100 | order: u late  100 u early    0
+   vector, neither                  changed->u  100  exception=v  100  both  100  slip=v  100 | order: u late  100 u early    0
+   Q3                               changed->u   32  exception=v   88  both   32  slip=v  100 | order: u late    8 u early    0
+   search, newer counts more        changed->u  100  exception=v    0  both    0  slip=v  100 | order: u late  100 u early    0
+   own word first                   changed->u    0  exception=v  100  both    0  slip=v  100 | order: u late    0 u early    0
+== small | 2 days before, 2 days of news
+   vector                           changed->u  100  exception=v   90  both   90  slip=v  100 | order: u late  100 u early    0
+   vector, no yielding              changed->u  100  exception=v  100  both  100  slip=v  100 | order: u late  100 u early    0
+   vector, old rehearsed as before  changed->u  100  exception=v  100  both  100  slip=v  100 | order: u late  100 u early    0
+   vector, neither                  changed->u  100  exception=v  100  both  100  slip=v  100 | order: u late  100 u early    0
+   Q3                               changed->u    2  exception=v  100  both    2  slip=v  100 | order: u late    0 u early    0
+   search, newer counts more        changed->u  100  exception=v    0  both    0  slip=v  100 | order: u late  100 u early    0
+   own word first                   changed->u    0  exception=v  100  both    0  slip=v  100 | order: u late    0 u early    0
+== small | 4 days before, 1 days of news
+   vector                           changed->u  100  exception=v   82  both   82  slip=v  100 | order: u late  100 u early    0
+   vector, no yielding              changed->u  100  exception=v  100  both  100  slip=v  100 | order: u late  100 u early    0
+   vector, old rehearsed as before  changed->u  100  exception=v  100  both  100  slip=v  100 | order: u late  100 u early    0
+   vector, neither                  changed->u  100  exception=v  100  both  100  slip=v  100 | order: u late  100 u early    0
+   Q3                               changed->u    5  exception=v  100  both    5  slip=v  100 | order: u late    0 u early    0
+   search, newer counts more        changed->u    0  exception=v    0  both    0  slip=v  100 | order: u late  100 u early    0
+   own word first                   changed->u    0  exception=v  100  both    0  slip=v  100 | order: u late    0 u early    0
+== small | 4 days before, 3 days of news
+   vector                           changed->u  100  exception=v   85  both   85  slip=v  100 | order: u late  100 u early    0
+   vector, no yielding              changed->u  100  exception=v   92  both   92  slip=v  100 | order: u late  100 u early    0
+   vector, old rehearsed as before  changed->u  100  exception=v  100  both  100  slip=v  100 | order: u late  100 u early    0
+   vector, neither                  changed->u  100  exception=v  100  both  100  slip=v  100 | order: u late  100 u early    0
+   Q3                               changed->u    0  exception=v   98  both    0  slip=v  100 | order: u late    0 u early    0
+   search, newer counts more        changed->u  100  exception=v    0  both    0  slip=v  100 | order: u late  100 u early    0
+   own word first                   changed->u    0  exception=v  100  both    0  slip=v  100 | order: u late    0 u early    0
+== big | 1 days before, 1 days of news
+   vector                           changed->u  100  exception=v  100  both  100  slip=v  100 | order: u late  100 u early    0
+   vector, no yielding              changed->u  100  exception=v  100  both  100  slip=v  100 | order: u late  100 u early    0
+   vector, old rehearsed as before  changed->u  100  exception=v  100  both  100  slip=v  100 | order: u late  100 u early    0
+   vector, neither                  changed->u  100  exception=v  100  both  100  slip=v  100 | order: u late  100 u early    0
+   Q3                               changed->u   35  exception=v  100  both   35  slip=v  100 | order: u late   42 u early    0
+   search, newer counts more        changed->u  100  exception=v    0  both    0  slip=v  100 | order: u late  100 u early    0
+   own word first                   changed->u    0  exception=v  100  both    0  slip=v  100 | order: u late    0 u early    0
+== big | 1 days before, 3 days of news
+   vector                           changed->u  100  exception=v   85  both   85  slip=v  100 | order: u late  100 u early    0
+   vector, no yielding              changed->u  100  exception=v  100  both  100  slip=v  100 | order: u late  100 u early    0
+   vector, old rehearsed as before  changed->u  100  exception=v  100  both  100  slip=v  100 | order: u late  100 u early    0
+   vector, neither                  changed->u  100  exception=v  100  both  100  slip=v  100 | order: u late  100 u early    0
+   Q3                               changed->u  100  exception=v    0  both    0  slip=v  100 | order: u late   42 u early    0
+   search, newer counts more        changed->u  100  exception=v    0  both    0  slip=v  100 | order: u late  100 u early    0
+   own word first                   changed->u    0  exception=v  100  both    0  slip=v  100 | order: u late    0 u early    0
+== big | 2 days before, 2 days of news
+   vector                           changed->u  100  exception=v   88  both   88  slip=v  100 | order: u late  100 u early    0
+   vector, no yielding              changed->u  100  exception=v  100  both  100  slip=v  100 | order: u late  100 u early    0
+   vector, old rehearsed as before  changed->u  100  exception=v  100  both  100  slip=v  100 | order: u late  100 u early    0
+   vector, neither                  changed->u  100  exception=v  100  both  100  slip=v  100 | order: u late  100 u early    0
+   Q3                               changed->u   88  exception=v  100  both   88  slip=v  100 | order: u late   95 u early    0
+   search, newer counts more        changed->u  100  exception=v    0  both    0  slip=v  100 | order: u late  100 u early    0
+   own word first                   changed->u    0  exception=v  100  both    0  slip=v  100 | order: u late    0 u early    0
+== big | 4 days before, 1 days of news
+   vector                           changed->u  100  exception=v   92  both   92  slip=v  100 | order: u late  100 u early    0
+   vector, no yielding              changed->u  100  exception=v  100  both  100  slip=v  100 | order: u late  100 u early    0
+   vector, old rehearsed as before  changed->u   98  exception=v  100  both   98  slip=v  100 | order: u late  100 u early    0
+   vector, neither                  changed->u   98  exception=v  100  both   98  slip=v  100 | order: u late  100 u early    0
+   Q3                               changed->u   45  exception=v  100  both   45  slip=v  100 | order: u late  100 u early    0
+   search, newer counts more        changed->u    0  exception=v    0  both    0  slip=v  100 | order: u late  100 u early    0
+   own word first                   changed->u    0  exception=v  100  both    0  slip=v  100 | order: u late    0 u early    0
+== big | 4 days before, 3 days of news
+   vector                           changed->u  100  exception=v   68  both   68  slip=v  100 | order: u late  100 u early    0
+   vector, no yielding              changed->u  100  exception=v   68  both   68  slip=v  100 | order: u late  100 u early    0
+   vector, old rehearsed as before  changed->u   98  exception=v  100  both   98  slip=v  100 | order: u late  100 u early    0
+   vector, neither                  changed->u   98  exception=v  100  both   98  slip=v  100 | order: u late  100 u early    0
+   Q3                               changed->u  100  exception=v   10  both   10  slip=v  100 | order: u late  100 u early    0
+   search, newer counts more        changed->u  100  exception=v    0  both    0  slip=v  100 | order: u late  100 u early    0
+   own word first                   changed->u    0  exception=v  100  both    0  slip=v  100 | order: u late    0 u early    0

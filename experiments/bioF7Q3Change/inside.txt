@@ -1,0 +1,40 @@
+== 1 days together, 1 days of news   (own contact on v: share that has one, its strength | mark left | what my cells say: v, u | companions sharing a cell with me | pulse v, u | answers u)
+  changed   before news: own v  31% (0.12)  own u   0%  mark  69% | cells v 0.95 u 0.00 | mates  97% | pulse v   429 u     2 | u   0%
+  changed   after news : own v  69% (0.28)  own u   2%  mark  28% | cells v 0.02 u 0.80 | mates  96% | pulse v   262 u   358 | u  31%
+  exception before news: own v 100% (0.40)  own u   0%  mark   0% | cells v 0.00 u 0.92 | mates  97% | pulse v   410 u   350 | u   0%
+  exception after news : own v 100% (0.40)  own u   0%  mark   0% | cells v 0.01 u 0.93 | mates  96% | pulse v   376 u   358 | u   1%
+     changed, had let go before the news: 125 cases, answers u 44%, holds own v afterwards 55%
+     changed, still held its own contact before the news: 55 cases, answers u 2%, holds own v afterwards 100%
+     exception, still held its own contact before the news: 180 cases, answers u 1%, holds own v afterwards 100%
+== 1 days together, 3 days of news   (own contact on v: share that has one, its strength | mark left | what my cells say: v, u | companions sharing a cell with me | pulse v, u | answers u)
+  changed   before news: own v  28% (0.11)  own u   0%  mark  72% | cells v 0.95 u 0.00 | mates  97% | pulse v   428 u     2 | u   0%
+  changed   after news : own v  68% (0.27)  own u   0%  mark  32% | cells v 0.02 u 0.93 | mates  97% | pulse v   211 u   365 | u  96%
+  exception before news: own v 100% (0.40)  own u   0%  mark   0% | cells v 0.00 u 0.91 | mates  97% | pulse v   410 u   349 | u   0%
+  exception after news : own v 100% (0.40)  own u   0%  mark   0% | cells v 0.01 u 0.93 | mates  96% | pulse v   309 u   358 | u  97%
+     changed, had let go before the news: 129 cases, answers u 98%, holds own v afterwards 55%
+     changed, still held its own contact before the news: 51 cases, answers u 92%, holds own v afterwards 100%
+     exception, still held its own contact before the news: 180 cases, answers u 97%, holds own v afterwards 100%
+== 2 days together, 2 days of news   (own contact on v: share that has one, its strength | mark left | what my cells say: v, u | companions sharing a cell with me | pulse v, u | answers u)
+  changed   before news: own v   4% (0.03)  own u   0%  mark  96% | cells v 0.96 u 0.00 | mates  97% | pulse v   431 u     1 | u   0%
+  changed   after news : own v  64% (0.27)  own u   0%  mark  36% | cells v 0.03 u 0.92 | mates  96% | pulse v   226 u   371 | u  92%
+  exception before news: own v 100% (0.80)  own u   0%  mark   0% | cells v 0.01 u 0.93 | mates  96% | pulse v   454 u   360 | u   0%
+  exception after news : own v 100% (0.80)  own u   0%  mark   0% | cells v 0.01 u 0.93 | mates  96% | pulse v   387 u   359 | u   0%
+     changed, had let go before the news: 172 cases, answers u 97%, holds own v afterwards 63%
+     changed, still held its own contact before the news: 8 cases, answers u 0%, holds own v afterwards 100%
+     exception, still held its own contact before the news: 180 cases, answers u 0%, holds own v afterwards 100%
+== 4 days together, 1 days of news   (own contact on v: share that has one, its strength | mark left | what my cells say: v, u | companions sharing a cell with me | pulse v, u | answers u)
+  changed   before news: own v   1% (0.00)  own u   0%  mark  99% | cells v 0.97 u 0.00 | mates  97% | pulse v   430 u     1 | u   0%
+  changed   after news : own v  53% (0.21)  own u   4%  mark  42% | cells v 0.05 u 0.78 | mates  97% | pulse v   211 u   366 | u  45%
+  exception before news: own v 100% (1.00)  own u   0%  mark   0% | cells v 0.01 u 0.93 | mates  96% | pulse v   468 u   358 | u   0%
+  exception after news : own v 100% (1.00)  own u   0%  mark   0% | cells v 0.01 u 0.93 | mates  96% | pulse v   435 u   358 | u   0%
+     changed, had let go before the news: 179 cases, answers u 45%, holds own v afterwards 53%
+     changed, still held its own contact before the news: 1 cases, answers u 0%, holds own v afterwards 100%
+     exception, still held its own contact before the news: 180 cases, answers u 0%, holds own v afterwards 100%
+== 4 days together, 3 days of news   (own contact on v: share that has one, its strength | mark left | what my cells say: v, u | companions sharing a cell with me | pulse v, u | answers u)
+  changed   before news: own v   2% (0.02)  own u   0%  mark  98% | cells v 0.96 u 0.00 | mates  97% | pulse v   431 u     1 | u   0%
+  changed   after news : own v  57% (0.24)  own u   0%  mark  43% | cells v 0.02 u 0.92 | mates  96% | pulse v   177 u   365 | u  96%
+  exception before news: own v 100% (1.00)  own u   0%  mark   0% | cells v 0.01 u 0.92 | mates  97% | pulse v   468 u   360 | u   0%
+  exception after news : own v 100% (1.00)  own u   0%  mark   0% | cells v 0.01 u 0.93 | mates  96% | pulse v   367 u   360 | u  82%
+     changed, had let go before the news: 176 cases, answers u 97%, holds own v afterwards 56%
+     changed, still held its own contact before the news: 4 cases, answers u 25%, holds own v afterwards 100%
+     exception, still held its own contact before the news: 180 cases, answers u 82%, holds own v afterwards 100%
