@@ -2,7 +2,7 @@
 
 > **Q3 갈래의 현재 · 2026-12-30** — [논문의 기여점과 약한 곳](CONTRIBUTIONS.md) · [Q3의 다음과 새 세션 프롬프트](Q3-NEXT.md)
 >
-> **2027-01-01 새 후보** — [Q3-Join](../experiments/bioF7Q3Join/): Q3의 직접 접점과 Q3-Vec의 공유 세포, 확률로 쓰기를 합친 것. 소자 셋 모두에서 여섯 기준을 넘음. 예외와 변화를 가리는 시험과 정의는 [Q3-Change](../experiments/bioF7Q3Change/).
+> **2027-01-01 새 후보** — [Q3-Join](../experiments/bioF7Q3Join/): Q3의 직접 접점과 Q3-Vec의 공유 세포, 확률로 쓰기를 합친 것. 소자 셋 모두에서 여섯 기준을 넘음. 작은 한 벌은 [통째로 SPICE로](../experiments/bioF7Q3Join/spice/) 확인. [장점과 발전 과정](Q3-JOIN.md). 예외와 변화를 가리는 시험과 정의는 [Q3-Change](../experiments/bioF7Q3Change/).
 
 > **현재 연구 계획 · 2026-12-27** — [전체 우선순위와 판정 기준](ROADMAP.md) · [다음 작업 · L18 재현과 선택 효과 검증](VALIDATION.md)
 >
