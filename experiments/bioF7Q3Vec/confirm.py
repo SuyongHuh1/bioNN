@@ -1,4 +1,4 @@
-"""확인 시험을 다시 돌린다. python3 confirm.py relation|vector|life|news|device [시드 수]. 표는 다시 내기만 하고 저장된 csv를 덮지 않는다."""
+"""확인 시험을 다시 돌린다. python3 confirm.py relation|vector|life|news|device|spill [시드 수]. 표는 다시 내기만 하고 저장된 csv를 덮지 않는다."""
 import sys, os; ARG=sys.argv[1:]; sys.argv=['x']
 from pathlib import Path; sys.path.insert(0,str(Path(__file__).resolve().parent))
 from concurrent.futures import ProcessPoolExecutor
@@ -24,6 +24,6 @@ if __name__=='__main__':
         import newsmix as n, eight2 as e; Y=dict(kind='rel',yield_=True,dn=1/6,up=1/12); C={'before':{},'new':Y,'new, 24 cells':dict(Y,D=24)}
         for w in ({},dict(calm=True)): print(w); n.brief(n.table(['same','traits','face'],range(9500,9500+N),C,w))
         eight(pool(e.f,[(w,1460000+i,C) for w in e.WORLD for i in range(N)]))
-    if part=='device':
-        import devcheck as d; J=[('made',k,9600+i) for i in range(N) for k in ('same','traits','face')]+[('repo',w,1470000+i) for i in range(N) for w in d.WORLD]; R=[x for r in pool(d.f,J) for x in r]
+    if part in ('device','spill'):
+        import devcheck as d; J=[('made',k,9600+i) for i in range(N) for k in ('same','traits','face')]+[('repo',w,1470000+i) for i in range(N) for w in d.WORLD]; J=[(p,w,s-9600+9700 if p=='made' else s+20000,d.SPILL) for p,w,s in J] if part=='spill' else J; R=[x for r in pool(d.f,J) for x in r]
         for k in dict.fromkeys((x[1],x[3],x[4]) for x in R): print(*k,np.nanmean([x[5:] for x in R if (x[1],x[3],x[4])==k],0).round(1))
