@@ -133,6 +133,7 @@ struct Circuit{
     cout<<",0,0,0,"<<ev<<','<<rel<<','<<fin<<','<<all<<','<<hit<<','<<rare<<'\n';
  }
 };
+#ifndef FOLLOW
 int main(int argc,char**argv){
  if(argc==1){
     vector<float> s[4];
@@ -165,4 +166,6 @@ int main(int argc,char**argv){
         b.eval(t,"P",q);
     }
  }
+ return 0;
 }
+#endif
