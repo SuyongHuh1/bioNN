@@ -96,7 +96,8 @@ optional<Path> choose(NetRun&h,int id,int arm,int bit){
  int best=-1,n=0;optional<Path> out;
  for(int a=0;a<4;a++)for(int d=0;d<4;d++)if(a!=d)for(int v=0;v<2;v++){
     auto q=decode(c,g,a,d,v);
-    if(bit>=0&&traceBit(h,q)!=bit)continue;
+    if((arm==8||arm==9)&&v!=bit)continue;
+    if(arm!=8&&arm!=9&&bit>=0&&traceBit(h,q)!=bit)continue;
     State z{};int hits=0;
     for(int j=0;j<(arm==1?6:12);j++)hits+=h.m.step(q.a(j),g,z)==q.at(j+1);
     if(arm==1&&hits!=6)continue;
@@ -105,18 +106,18 @@ optional<Path> choose(NetRun&h,int id,int arm,int bit){
  if((arm==1||arm==3)&&n!=1)return {};
  return out;
 }
-void internal(int seed,NetRun b,const Paths&t){
- int bits[21],index[21];
+void internal(bool extra,int seed,NetRun b,const Paths&t){
+ int phase[21],bits[21],index[21];
  for(int i=0;i<21;i++){
     auto&p=t[i];b.trainPath(p);b.finish();
-    int id=7*p.c+p.g;index[id]=i;bits[id]=traceBit(b,p);
+    int id=7*p.c+p.g;index[id]=i;phase[id]=p.at(2)>p.at(5);bits[id]=traceBit(b,p);
  }
  scorePath(seed,-1,b,t,0,0);
- for(int arm=0;arm<=6;arm++){
+ for(int arm:extra?vector<int>{2,8,9,10}:vector<int>{0,1,2,3,4,5,6}){
     auto h=b;int used=0,ok=0;
     for(int j=0;j<21;j++){
-        int id=arm>=5?7*t[j].c+t[j].g:j;
-        auto q=arm==4?optional<Path>(t[index[id]]):choose(h,id,arm,arm==6?bits[id]:-1);
+        int id=(arm==5||arm==6)?7*t[j].c+t[j].g:j;
+        auto q=arm==4?optional<Path>(t[index[id]]):choose(h,id,arm,arm==8?phase[id]:arm==9?phase[(id+1)%21]:(arm==6||arm==10)?bits[id]:-1);
         if(!q)continue;
         used++;ok+=q->p==t[index[id]].p;readout(h,*q);
     }
@@ -124,5 +125,5 @@ void internal(int seed,NetRun b,const Paths&t){
  }
 }
 void later(char m,int seed,NetRun b,Paths t){
- if(m=='2')reduce(seed,b,t);else if(m=='M')mix(seed,b);else internal(seed,b,t);
+ if(m=='2')reduce(seed,b,t);else if(m=='M')mix(seed,b);else internal(m=='4',seed,b,t);
 }

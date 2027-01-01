@@ -2,7 +2,7 @@ import csv,statistics as st,math
 def ci(xs):
  x=list(xs)
  return '%.2f±%.2f'%(st.mean(x),1.96*st.stdev(x)/len(x)**.5)
-for name in ['2','M','3']:
+for name in ['2','M','3','4']:
  data={}
  for row in csv.reader(open(name+'.csv')):
     seed,k,e,r,f,y,g,u,*more=map(int,row)
