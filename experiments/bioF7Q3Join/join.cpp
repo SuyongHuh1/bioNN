@@ -48,4 +48,5 @@ struct Net{ Knob k; int A,G,D; mt19937 r; normal_distribution<float> N{0,1}; vec
 extern "C"{ Net* make(int A,int G,int seed,float*f){ Knob k; memcpy(&k,f,sizeof k); return new Net(A,G,seed,k); } int size_(){ return sizeof(Knob)/4; } Net* copy_(Net*m,int seed){ auto n=new Net(*m); n->r.seed(seed*2654435761u+77); return n; } void gone(Net*m){ delete m; }
  void live(Net*m,int*e,int n,int naps){ for(int i=0;i<n;i++){ m->event(e[3*i],e[3*i+1],e[3*i+2]); for(int z=i*naps/n;z<(i+1)*naps/n;z++) m->night(); } if(!n) for(int z=0;z<naps;z++) m->night(); }
  void out(Net*m,int*o){ for(int a=0;a<m->A;a++) for(int g=0;g<m->G;g++) o[a*m->G+g]=m->ask(a,g); }
+ void tell(Net*m,int a,int g,float*o){ m->logits(a,g,o,m->k.readb<.5f); auto&q=m->m[a*m->G+g]; int b=q.best(); bool h=b>=0&&q.c[b]>m->k.theta; for(int v=0;v<4;v++) o[4+v]=h?q.c[v]:0; }      // what the memory hands on: the cells' voltages and the own contact
  void count(Net*m,double*o){ double own=0,gone=0; for(auto&q:m->m) own+=q.val>=0||q.best()>=0,gone+=q.gone; o[0]=own; o[1]=gone; o[2]=m->writes; o[3]=m->ownw; } }
