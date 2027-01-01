@@ -17,4 +17,4 @@ if __name__=='__main__':
     with ProcessPoolExecutor(os.cpu_count()) as ex:
         for f in as_completed([ex.submit(life,s,ROUGH if 'rough' in sys.argv else {}) for s in range(a,b) if s not in done]):
             o=f.result(); print(o['seed'],'base %.2f (지움 %d)'%(o['base'],o['base_wipes']),*[f"| {w}: {'맞음' if o[w+' right'] else '틀림'} 접점 {o[w+' before'][0]:.2f}->{o[w+' end']:.2f} 지움 {len(o[w+' wipes'])}(소식 {o[w+' wipes news']}) 오차 {o[w+' wipe err']}" for w in ('changed','exception')],'| e %.3f'%o['changed err'][0],'%.0fs'%o['seconds'],flush=True)
-            if out: out.open('a').write(json.dumps(o)+'\n')
+            if out: out.open('a').write(json.dumps(o,default=lambda x: x.item())+'\n')
