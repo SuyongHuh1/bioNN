@@ -1,0 +1,32 @@
+seeds 4 rows 6888
+hard all 1.000000 [1.000000,1.000000] ge 0.90 True Wilson=[0.51011,1.00000]
+hard all-minus-A3 1.000000 [1.000000,1.000000] gt 0.00 True Wilson=[0.51011,1.00000]
+hard all-minus-A20 1.000000 [1.000000,1.000000] gt 0.00 True Wilson=[0.51011,1.00000]
+seq clean 1.000000 [1.000000,1.000000] ge 0.90 True Wilson=[0.51011,1.00000]
+seq choose 1.000000 [1.000000,1.000000] ge 0.95 True Wilson=[0.51011,1.00000]
+seq seq3 1.000000 [1.000000,1.000000] ge 0.95 True Wilson=[0.51011,1.00000]
+seq full 1.000000 [1.000000,1.000000] ge 0.95 True Wilson=[0.51011,1.00000]
+mix clean 1.000000 [1.000000,1.000000] ge 0.90 True Wilson=[0.51011,1.00000]
+mix choose 1.000000 [1.000000,1.000000] ge 0.95 True Wilson=[0.51011,1.00000]
+mix seq3 1.000000 [1.000000,1.000000] ge 0.95 True Wilson=[0.51011,1.00000]
+mix full 1.000000 [1.000000,1.000000] ge 0.95 True Wilson=[0.51011,1.00000]
+seq choose-minus-A20 0.031250 [0.020833,0.041667] ge 0.00 True
+seq seq3-minus-A20 0.031250 [0.020833,0.041667] ge 0.00 True
+open all 1.000000 [1.000000,1.000000] ge 0.90 True Wilson=[0.51011,1.00000]
+open first-minus-X 0.500000 [0.500000,0.500000] gt 0.00 True
+open first-minus-random 0.750000 [0.500000,1.000000] gt 0.00 True
+open first-minus-K 0.875000 [0.625000,1.000000] gt 0.00 True
+open first-minus-zero 0.500000 [0.500000,0.500000] gt 0.00 True
+novel pair 1.000000 [1.000000,1.000000] ge 0.90 True Wilson=[0.51011,1.00000]
+novel request 1.000000 [1.000000,1.000000] le 0.01 False Wilson=[0.51011,1.00000]
+hard PASS
+seq PASS
+mix PASS
+open PASS
+novel FAIL
+profile M, 48d T
+hard {'active': 2.0, 'miss': 0.0, 'comp': 575.581395, 'touch': 287.969295, 'clean': 1.0, 'split': 0.0, 'choose': 1.0, 'first': 1.0, 'seq3': 1.0, 'last': 1.0, 'full': 1.0, 'teacher': 1.0, 'mid': nan, 'old': 1.0, 'recent': 1.0, 'request': 0.0, 'allSelect': 1.0, 'allSeq': 1.0, 'allFull': 1.0, 'strong': 1.0, 'pair': 1.0, 'pairChoice': 1.0}
+seq {'active': 12.0, 'miss': 0.0, 'comp': 1871.790698, 'touch': 287.975881, 'clean': 1.0, 'split': 0.0, 'choose': 1.0, 'first': 1.0, 'seq3': 1.0, 'last': 1.0, 'full': 1.0, 'teacher': 1.0, 'mid': nan, 'old': 1.0, 'recent': 1.0, 'request': 0.0, 'allSelect': 1.0, 'allSeq': 1.0, 'allFull': 1.0, 'strong': 1.0, 'pair': 1.0, 'pairChoice': 1.0}
+mix {'active': 12.0, 'miss': 0.0, 'comp': 3453.209302, 'touch': 287.974367, 'clean': 1.0, 'split': 0.0, 'choose': 1.0, 'first': 1.0, 'seq3': 1.0, 'last': 1.0, 'full': 1.0, 'teacher': 1.0, 'mid': nan, 'old': 1.0, 'recent': 1.0, 'request': 0.0, 'allSelect': 1.0, 'allSeq': 1.0, 'allFull': 1.0, 'strong': 1.0, 'pair': 1.0, 'pairChoice': 1.0}
+open {'active': 2.0, 'miss': 0.0, 'comp': 575.581395, 'touch': 287.990552, 'clean': 1.0, 'split': 0.0, 'choose': 1.0, 'first': 1.0, 'seq3': 1.0, 'last': 1.0, 'full': 1.0, 'teacher': 1.0, 'mid': 1.0, 'old': 1.0, 'recent': 1.0, 'request': 0.0, 'allSelect': 1.0, 'allSeq': 1.0, 'allFull': 1.0, 'strong': 1.0, 'pair': 1.0, 'pairChoice': 1.0}
+novel {'active': 2.0, 'miss': 0.0, 'comp': 575.581395, 'touch': 287.990552, 'clean': 1.0, 'split': 0.0, 'choose': 1.0, 'first': 1.0, 'seq3': 1.0, 'last': 1.0, 'full': 1.0, 'teacher': 1.0, 'mid': 1.0, 'old': 1.0, 'recent': 1.0, 'request': 1.0, 'allSelect': 1.0, 'allSeq': 1.0, 'allFull': 1.0, 'strong': 1.0, 'pair': 1.0, 'pairChoice': 1.0}
