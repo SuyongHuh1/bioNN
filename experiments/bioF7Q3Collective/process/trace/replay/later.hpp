@@ -86,6 +86,43 @@ void mix(int seed,NetRun a){
     cout<<seed<<','<<k<<','<<ev<<','<<rel<<','<<fin<<','<<exact<<','<<rareE<<','<<rhit<<','<<rare<<'\n';
  }
 }
+bool traceBit(NetRun&b,const Path&p){
+ State z{};for(int j=0;j<3;j++)b.m.step(p.a(j),p.g,z);
+ float s=0;for(int j=0;j<48;j++)s+=j%2?z[j]:-z[j];return s>0;
+}
+optional<Path> choose(NetRun&h,int id,int arm,int bit){
+ int c=id/7,g=id%7;
+ if(arm==0)return synth(h,c,g,0,nullptr);
+ int best=-1,n=0;optional<Path> out;
+ for(int a=0;a<4;a++)for(int d=0;d<4;d++)if(a!=d)for(int v=0;v<2;v++){
+    auto q=decode(c,g,a,d,v);
+    if(bit>=0&&traceBit(h,q)!=bit)continue;
+    State z{};int hits=0;
+    for(int j=0;j<(arm==1?6:12);j++)hits+=h.m.step(q.a(j),g,z)==q.at(j+1);
+    if(arm==1&&hits!=6)continue;
+    if(hits>best){best=hits;out=q;n=1;}else if(hits==best)n++;
+ }
+ if((arm==1||arm==3)&&n!=1)return {};
+ return out;
+}
+void internal(int seed,NetRun b,const Paths&t){
+ int bits[21],index[21];
+ for(int i=0;i<21;i++){
+    auto&p=t[i];b.trainPath(p);b.finish();
+    int id=7*p.c+p.g;index[id]=i;bits[id]=traceBit(b,p);
+ }
+ scorePath(seed,-1,b,t,0,0);
+ for(int arm=0;arm<=6;arm++){
+    auto h=b;int used=0,ok=0;
+    for(int j=0;j<21;j++){
+        int id=arm>=5?7*t[j].c+t[j].g:j;
+        auto q=arm==4?optional<Path>(t[index[id]]):choose(h,id,arm,arm==6?bits[id]:-1);
+        if(!q)continue;
+        used++;ok+=q->p==t[index[id]].p;readout(h,*q);
+    }
+    scorePath(seed,arm,h,t,ok,used);
+ }
+}
 void later(char m,int seed,NetRun b,Paths t){
- if(m=='2')reduce(seed,b,t);else if(m=='M')mix(seed,b);
+ if(m=='2')reduce(seed,b,t);else if(m=='M')mix(seed,b);else internal(seed,b,t);
 }
