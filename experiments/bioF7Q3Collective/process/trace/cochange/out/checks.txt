@@ -1,0 +1,8 @@
+dev.csv 69d0d0d7b62a12a5ce6a7e0e175a5d29093f692fcfaf3e2a78a0f5db4f2bd49d
+test.csv 95cfa89849714abba93f1a43a5e3b2a1829876f3fefa593588c7ac876a53cf0a
+dev max abs error, fixed features 4.8849360379e-07
+test max abs error, fixed features 7.527638366e-07
+69d0d0d7b62a12a5ce6a7e0e175a5d29093f692fcfaf3e2a78a0f5db4f2bd49d  dev.csv
+95cfa89849714abba93f1a43a5e3b2a1829876f3fefa593588c7ac876a53cf0a  test.csv
+8e6ba2be6f5433fe53c0d45f9456b31a9e73ba15e9e887ddf23015ca1494c3c7  means.csv
+4c9ddafa4ecc15b37616ca6bc16f173f747b8d706d39d5ec0ead75fc2dcea48c  primary.csv
