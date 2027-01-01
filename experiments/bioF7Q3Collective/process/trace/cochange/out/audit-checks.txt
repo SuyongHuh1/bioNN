@@ -1,0 +1,16 @@
+audit-dev.csv eeeb7a8bf9c5674cc20893265d0be1181ee515604f347addc400981cdccbf447
+audit-test.csv f5977f630c2c37e2f84c7fde34a18fc77812cacc9646785fad4494952b761ea7
+dev train calls and mismatches 315072 0 max gap 0 test calls and mismatches 1152 0 max error 1.157137972e-06
+dev reduced pass True
+test train calls and mismatches 20164608 0 max gap 0 test calls and mismatches 73728 0 max error 1.4866176166e-06
+test reduced pass True
+inverse 0 success 254 Wilson 0.9719672316984642 0.9978549096323186 support True
+all 24 trials per seed {'base': 256, 'ctrl': 254, 'pre': 256, 'post': 254, 'hold': 254, 'joint': 254, 'resetPre': 256, 'resetPost': 254, 'resetHold': 254, 'resetJoint': 254}
+directional reset hold 0.9986979166666666
+inverse 1 success 254 Wilson 0.9719672316984642 0.9978549096323186 support True
+all 24 trials per seed {'base': 256, 'ctrl': 254, 'pre': 256, 'post': 254, 'hold': 254, 'joint': 254, 'resetPre': 0, 'resetPost': 0, 'resetHold': 0, 'resetJoint': 0}
+directional reset hold 0.0
+eeeb7a8bf9c5674cc20893265d0be1181ee515604f347addc400981cdccbf447  audit-dev.csv
+f5977f630c2c37e2f84c7fde34a18fc77812cacc9646785fad4494952b761ea7  audit-test.csv
+d96b6232be4f20bbc641c8329d3a9e28741efd8131dd5953e3d4b76894329fc1  audit-means.csv
+3305b1490fe3dde810cbcfa237906e41245da37500e96b8e6b8bd6264af50403  audit-primary.csv
