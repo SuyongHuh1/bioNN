@@ -1,0 +1,63 @@
+dev n 4 rows 10368 paired pre-fork and causal control checks passed
+S.1.Chidden 1.0 1.0 1.0 True
+S.1.d8.pair 1.0 1.0 1.0 True
+S.1.d8.through 1.0 1.0 1.0 True
+S.1.d32.pair 1.0 1.0 1.0 True
+S.1.d32.through 1.0 1.0 1.0 True
+S-T.1.Chidden 0.9285714 0.8571429 1.0 True
+S-T.1.d8.through 1.0 1.0 1.0 True
+S-L.1.Chidden 0.8214286 0.6428571 0.9642857 True
+S-L.1.d8.through 1.0 1.0 1.0 True
+S-J.pair 1.0 1.0 1.0 True
+H1 pass True descriptive joint >=.9 per seed (non-difference endpoints) 4 4 Wilson [0.51010916 1.        ]
+S.2.BCp 1.0 1.0 1.0 True
+BCgain 0.78125 0.75 0.84375 True
+S-L.2.BCp 0.78125 0.75 0.84375 True
+H2 pass True descriptive joint >=.9 per seed (non-difference endpoints) 4 4 Wilson [0.51010916 1.        ]
+Closs -0.25 -0.4375 -0.0625 negative transfer True
+S.+.d8.pair 1.0 1.0 1.0 True
+S.+.d8.ABchain 1.0 1.0 1.0 True
+S.+.d8.Cchain 1.0 1.0 1.0 True
+S.+.d8.ABend 1.0 1.0 1.0 True
+S.+.d8.Cend 1.0 1.0 1.0 True
+S.+.d32.pair 1.0 1.0 1.0 True
+S.+.d32.ABchain 1.0 1.0 1.0 True
+S.+.d32.Cchain 1.0 1.0 1.0 True
+S.+.d32.ABend 1.0 1.0 1.0 True
+S.+.d32.Cend 1.0 1.0 1.0 True
+S.+.r86.ABp 1.0 1.0 1.0 True
+S.+.r86.Cp 1.0 1.0 1.0 True
+H3+ pass True descriptive joint >=.9 per seed (non-difference endpoints) 4 4 Wilson [0.51010916 1.        ]
++saved 430.0 430.0 430.0 positive True
+first mean >=90% + T 1
+first mean >=90% + P 1
+first mean >=90% + X 0
+first mean >=90% + S 0
+first mean >=90% + D 0
+first mean >=90% + C 1
+first mean >=90% + H 0
+first mean >=90% + L None
+first mean >=90% + J 0
+S.-.d8.pair 1.0 1.0 1.0 True
+S.-.d8.ABchain 1.0 1.0 1.0 True
+S.-.d8.Cchain 1.0 1.0 1.0 True
+S.-.d8.ABend 1.0 1.0 1.0 True
+S.-.d8.Cend 1.0 1.0 1.0 True
+S.-.d32.pair 1.0 1.0 1.0 True
+S.-.d32.ABchain 1.0 1.0 1.0 True
+S.-.d32.Cchain 1.0 1.0 1.0 True
+S.-.d32.ABend 1.0 1.0 1.0 True
+S.-.d32.Cend 1.0 1.0 1.0 True
+S.-.r86.ABp 1.0 1.0 1.0 True
+S.-.r86.Cp 1.0 1.0 1.0 True
+H3- pass True descriptive joint >=.9 per seed (non-difference endpoints) 4 4 Wilson [0.51010916 1.        ]
+-saved 86.0 86.0 86.0 positive True
+first mean >=90% - T 1
+first mean >=90% - P 1
+first mean >=90% - X 1
+first mean >=90% - S 1
+first mean >=90% - D 1
+first mean >=90% - C 1
+first mean >=90% - H 1
+first mean >=90% - L 1
+first mean >=90% - J None
