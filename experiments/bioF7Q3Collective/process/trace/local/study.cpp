@@ -58,7 +58,8 @@ struct Writer{
         for(int n=0;n<(single?6:640);n++){
             int first=random()%2;
             for(int side:{0,1})for(int s=0;s<(single?1:2);s++){
-                bool fresh=single||s==first;
+                // release.cpp uses first as the new flag, loop.cpp as its position.
+                bool fresh=single||(loop?s==first:s!=first);
                 int i=fresh?side:1-side, a=p[i].x, o=t.out[2+fresh];
                 auto z=p[i].z,other=p[1-i].z;State empty{};
                 N.at(side).teach(a,g,o,z);
