@@ -1,0 +1,1 @@
+{"wals": {"mode": "[1]", "search": "[20, 1, 1]", "factor": "[3, 32, 1]"}, "grambank": {"mode": "[1]", "search": "[60, 1, 1]", "factor": "[8, 32, 1]"}, "votes": {"mode": "[1]", "search": "[20, 3, 1]", "factor": "[3, 32, 1]"}, "nations": {"mode": "[0.05]", "search": "[60, 1, 0.05]", "factor": "[3, 32, 0.25]"}}
