@@ -1,6 +1,6 @@
 from pathlib import Path
 import lzma,base64,sys,hashlib
-for name in ['raw']:
+for name in ['raw','check']:
     p=Path(name+'.csv')
     if 'unpack' in sys.argv:
         p.write_bytes(lzma.decompress(base64.b64decode(b''.join(s.read_bytes() for s in sorted(Path('.').glob(name+'.xz.*'))))))
