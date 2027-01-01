@@ -1,4 +1,5 @@
 # 공유 세포의 잔류 전하와 과정 기억
+[후속 실험 · 한 상태에서 직전 맥락 복원](reinstate/README.md)
 [후속 실험 · 중요도 1비트와 인출 맥락](priority/README.md)
 [후속 실험 · 연결 수를 유지한 합과 차 읽기](split/README.md)
 [후속 실험 · 잔류 전하와 읽기 연결의 분리 진단](carry/README.md)
