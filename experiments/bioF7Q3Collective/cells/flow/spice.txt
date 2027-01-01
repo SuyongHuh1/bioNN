@@ -1,0 +1,5 @@
+stderr Warning: can't find the initialization file spinit.
+agrees 0.999960674
+conflict 0.01093983
+empty 0.01093983
+handoff 1.0

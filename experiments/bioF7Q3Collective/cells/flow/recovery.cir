@@ -1,0 +1,13 @@
+Local inhibition capacitor and confirmation discharge, one address
+Cdep b 0 10p ic=1
+Rdep b 0 10meg
+Vagree a 0 pulse(0 1 0.99u .1n .1n 10n 10u)
+Vown o 0 1
+Vrival r 0 0
+Vrelease f 0 0
+Bgate g 0 v=(v(f)>0.5 || (v(a)>0.5 && v(o)>0.2 && v(r)<0.2)) ? 1 : 0
+S1 b 0 g 0 sw
+.model sw sw(ron=100 roff=1e12 vt=0.5 vh=0.05)
+Br avail 0 v=1-v(b)
+.tran .2n 1.1u 0 .2n uic
+.end
