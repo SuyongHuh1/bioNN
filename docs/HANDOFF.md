@@ -1,3 +1,11 @@
+> **2027-01-02 · Q3 통합 원리 A** · [시간적 맥락과 장기 관계가 결정하는 학습 범위](../experiments/bioF7Q3Collective/process/trace/scope/README.md) · [수식](../experiments/bioF7Q3Collective/process/trace/scope/analysis.md) · [재현](../experiments/bioF7Q3Collective/process/trace/scope/REPRODUCE.md) · [역할 분화 미해결](../experiments/bioF7Q3Collective/process/trace/roles/OPEN.md)
+
+### 새 경험의 영향이 어디까지 남는가
+
+- e7954b0의 기존 한 블록, Analog 3과 Run H, K 24합·24차를 고정했다. 계획 1c84332, 실행기 a8ba7ef, 512시드 본 결과와 추가 계획 92f53e2, 256시드 수신자 교환 69fc89e. 새 접점·셀·변수 없이 실험했다. R은 입력 순서의 빠른 잔류 전하, W는 여러 결과 불일치가 쌓이는 세포별 전하를 사용한다.
+- W의 동시 성공 72.41%는 일치 시 미관측 B의 실제 전환 44.82%, 불일치 시 보존 100%의 평균이다. 1틱으로 압축하면 순서 구분이 사라졌다. R은 1회 점수 효과가 있고 6회 기능 35.30%로 기준 미달이다. 장기 관계를 교환하면 두 경로의 평균 전이 방향이 모두 반전됐다. 개별 짝에서 양쪽 모두 의도대로 전환된 것은 121/512였다.
+- W 이후 직접 답이 이미 맞아 R의 강한 보정이 꺼진다. 결합의 1→2 판정은 시작부터 두 답이 2라서 성립하지 않는다. 복제본에서 A의 직접 접점 4개를 지운 대조는 원인 진단이며 설계 변경이 아니다. 다음은 같은 현재 출력 뒤 다른 과정이 필요한 경우를 검사한다. 블록 배정 자율화와 역할 분화는 별개다. 실제 하드웨어와 외부 AI 효용은 미검증이다.
+
 > **2027-01-02 · Q3 Collective** — [온라인 블록 선택과 순차 학습](../experiments/bioF7Q3Collective/process/trace/online/README.md) · [역할 분화 미해결](../experiments/bioF7Q3Collective/process/trace/roles/OPEN.md). 이 기록은 Q3 갈래에만 적용한다. L/Org의 다음 실험과 확인 시드 보류는 유지한다.
 
 ### Q3에서 이어갈 곳

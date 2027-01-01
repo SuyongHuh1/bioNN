@@ -1,3 +1,11 @@
+> **2027-01-02 · Q3 통합 원리 A** · [시간적 맥락과 장기 관계가 결정하는 학습 범위](../experiments/bioF7Q3Collective/process/trace/scope/README.md) · [수식](../experiments/bioF7Q3Collective/process/trace/scope/analysis.md) · [재현](../experiments/bioF7Q3Collective/process/trace/scope/REPRODUCE.md) · [역할 분화 미해결](../experiments/bioF7Q3Collective/process/trace/roles/OPEN.md)
+
+### Q3 연구 우선순위 갱신
+
+1. 한 물리적 구조에서 경험이 관계를 만들고 그 관계가 다음 학습을 바꾸는지 검증한다. 시간 순서와 장기 관계를 함께 바꿔 단일 블록에서 두 점수 효과와 일부 공유 출력 전환을 확인했다. 두 단계 통합 및 기능별 자율 분화는 미해결이다.
+2. 다음은 직접 답이 맞을 때도 이후의 다른 행동에 필요한 과거 관계가 읽기 접점에 남는지 본다. 공통 현재 입력과 동일 정답, 서로 다른 비주기 후속 과정을 사용한다. 유익한 전이와 예외 침범, 사건 복원·관계 보존·최종 연산을 분리한다. 현재 시점에 국소적으로 구별할 수 없는 정보는 외부 정답으로 보충하지 않는다.
+3. 기존의 블록 선택·증설·잡음 검증은 구현 과제로 유지한다. 단일 승자 선택의 정확도만으로 중첩된 기억의 품질을 판정하지 않는다. 동일 자원 대조 및 AI에 전달한 효용, 장기적인 역할 자율 분화도 유지한다. 아래 각 분기의 이전 판정은 보존한다.
+
 > **2027-01-02 · Q3 Collective** — [온라인 블록 선택과 순차 학습](../experiments/bioF7Q3Collective/process/trace/online/README.md) · [역할 분화 미해결](../experiments/bioF7Q3Collective/process/trace/roles/OPEN.md). 이 기록은 Q3 갈래에만 적용한다. L/Org의 다음 실험과 확인 시드 보류는 유지한다.
 
 ### Q3 별도 진행 경로

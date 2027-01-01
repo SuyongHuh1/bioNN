@@ -1,0 +1,13 @@
+Before A, B=C=1 (all), total 2048 2048
+Before A, B=C=1 (match), total 1024 1024
+Paired transfers on matched histories. Rows original B, columns swapped C
+col_0  False  True 
+row_0              
+False    192     91
+True     108    121
+Active direct A 912 reopened 910 1024
+B lost, gained after rest 37 22
+W joint by sign (-,+) [1024, 459] total 2048
+W5 joint by sign (-,+) [1024, 405] total 2048
+R joint by sign (-,+) [48, 675] total 2048
+R6 both2 1251
