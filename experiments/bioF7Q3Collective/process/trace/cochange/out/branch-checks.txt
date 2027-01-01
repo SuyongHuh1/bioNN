@@ -1,0 +1,20 @@
+branch-dev.csv d035449305e98f3b930f9884cf423e8243e4ec0c2bf856063ef6cd7affd6db4b
+branch-test.csv 2caf6111dcec9d80593c7e7863d2b0b7946bf93de9e852382de14077fadb2f99
+dev nonconstant gates during six writes (rows) 0
+test nonconstant gates during six writes (rows) 0
+three 0 support False
+two 0 support True
+three 1 support False
+two 1 support True
+conditions with distinct F pulses and failures
+fast 0 distinct 256 intact controls 256 G full with intact controls 0 G full given distinct 0
+fast 1 distinct 256 intact controls 256 G full with intact controls 0 G full given distinct 0
+three 0 distinct 96 intact controls 96 G full with intact controls 96 G full given distinct 96
+three 1 distinct 93 intact controls 93 G full with intact controls 93 G full given distinct 93
+two 0 distinct 256 intact controls 256 G full with intact controls 256 G full given distinct 256
+two 1 distinct 256 intact controls 256 G full with intact controls 256 G full given distinct 256
+d035449305e98f3b930f9884cf423e8243e4ec0c2bf856063ef6cd7affd6db4b  branch-dev.csv
+2caf6111dcec9d80593c7e7863d2b0b7946bf93de9e852382de14077fadb2f99  branch-test.csv
+a4b013949dba2ae60c38338ecccb6a137494007f7f40c8f1f99004ef8b9bcf04  branch-means.csv
+06f0e37c90bbb8edbfdcd0bb0a4c1887fb0c3fb9f81ecc0f140adabf82d056a2  branch-primary.csv
+fb1c7c4f8f89819fb6f0759772488ab568bc5a91b6139e1f4861b3a6716927b2  branch-effects.csv
