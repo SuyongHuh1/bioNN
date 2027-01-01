@@ -1,0 +1,18 @@
+seeds 4 rows 1624 max analytic error 1.0094310626e-07
+All paired direction, no-write, read-zero, write-zero and swap checks passed.
+age L read/swap/lower/pass I6/swap/lower/pass R640/swap/lower/pass gain/low/high/pass
+0 0 1.0 1.0 0.510109 False 0.0 0.0 0.0 False 1.0 1.0 0.510109 False 0.0118920207022 0.00969096738835 0.013234940357250001 True
+0 1 1.0 1.0 0.510109 False 0.0 0.0 0.0 False 1.0 1.0 0.510109 False 0.002366800792525 0.00206048879775 0.002595467492925 True
+0 2 1.0 1.0 0.510109 False 0.0 0.0 0.0 False 0.25 0.25 0.0 False 0.00046653952449249997 0.000317944213745 0.00061513483524 True
+0 4 0.0 0.0 0.0 False 0.0 0.0 0.0 False 0.0 0.0 0.0 False 3.20626422765e-05 2.391915768375e-05 3.6846846342499995e-05 True
+0 8 0.0 0.0 0.0 False 0.0 0.0 0.0 False 0.0 0.0 0.0 False 1.0710209608174999e-07 7.264316082025e-08 1.3317912816999998e-07 True
+0 16 0.0 0.0 0.0 False 0.0 0.0 0.0 False 0.0 0.0 0.0 False -1.8626451492500004e-09 -3.1664967537e-08 2.79396772385e-08 False
+0 32 0.0 0.0 0.0 False 0.0 0.0 0.0 False 0.0 0.0 0.0 False 0.0 0.0 0.0 False
+age L read/swap/lower/pass I6/swap/lower/pass R640/swap/lower/pass gain/low/high/pass
+1 0 1.0 1.0 0.510109 False 0.0 0.0 0.0 False 1.0 1.0 0.510109 False
+1 1 1.0 1.0 0.510109 False 0.0 0.0 0.0 False 1.0 1.0 0.510109 False
+1 2 1.0 1.0 0.510109 False 0.0 0.0 0.0 False 0.25 0.25 0.0 False
+1 4 0.0 0.0 0.0 False 0.0 0.0 0.0 False 0.0 0.0 0.0 False
+1 8 0.0 0.0 0.0 False 0.0 0.0 0.0 False 0.0 0.0 0.0 False
+1 16 0.0 0.0 0.0 False 0.0 0.0 0.0 False 0.0 0.0 0.0 False
+1 32 0.0 0.0 0.0 False 0.0 0.0 0.0 False 0.0 0.0 0.0 False
