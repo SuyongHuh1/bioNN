@@ -1,4 +1,5 @@
 # 공유 세포의 잔류 전하와 과정 기억
+[후속 실험 · 공유 폭 확대와 기억 분리](capacity/README.md)
 [후속 실험 · 합산과 차분 역할의 국소 변경](roles/README.md)
 [후속 실험 · 필요한 경우에만 맥락 복원](choose/README.md)
 [후속 실험 · 한 상태에서 직전 맥락 복원](reinstate/README.md)
