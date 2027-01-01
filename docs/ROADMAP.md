@@ -1,3 +1,13 @@
+> **2027-01-02 · Q3 공통 관계와 늦은 분기** · [통합 결과](../experiments/bioF7Q3Collective/process/trace/common/README.md) · [코드와 재현](../experiments/bioF7Q3Collective/process/trace/common/REPRODUCE.md) · [역할 분화 미해결](../experiments/bioF7Q3Collective/process/trace/roles/OPEN.md)
+
+### 위치 유지가 담당하던 기능을 경험의 과정이 맡을 수 있는가
+
+1. 세 경험의 공통 연산과 늦은 예외를 한 이력에서 평가했다. 위치를 유지하고 다른 위치의 출력에 접근하면 관계를 빌려 쓰고 직접 관측한 예외를 보존했다. 공유의 이득과 잘못된 전이의 손해가 모두 있었다. 추가 읽기 제어와 디지털 표로도 같은 수준에 도달했다.
+2. 핵심 미해결은 공통 과정을 지나는 동안 어떤 물리적 상태가 나중의 학습과 연산을 바꾸느냐이다. 이번 시험은 초기 위치 유지와 직전 출력의 되먹임으로 충분했다. 다음에는 비주기 경험들이 같은 현재 입력으로 합류할 때 초기 위치 유지 여부를 교차하고, 새 관측의 선택적 전이와 예외 보존, 후속 연산, 외부 판단의 이득을 같은 정보·자원 조건에서 함께 판단한다. 과거 정보가 물리적으로 전혀 다른 상태를 남기지 못한 경우의 한계도 구분한다.
+3. 표·검색과 동일한 신호, 읽기 횟수·데이터 이동·접점·이관 표식 감지 비용을 맞춘다. 전하의 필요성이나 표 대비 우위를 전제로 두지 않는다. 블록의 선택과 기억·전달·보호·수용 및 합산·차분 역할의 자율 분화는 별개이며 후자는 장기 핵심 미해결이다.
+
+---
+
 > **2027-01-02 · Q3 과정의 배정과 재사용** · [실험·비교·한계](../experiments/bioF7Q3Collective/process/trace/trajectory/README.md) · [재현](../experiments/bioF7Q3Collective/process/trace/trajectory/REPRODUCE.md) · [장기 과제](../experiments/bioF7Q3Collective/process/trace/roles/OPEN.md)
 
 ### 공통 경험과 서로 다른 후속 과정을 함께 배우는 회로
