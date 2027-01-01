@@ -1,0 +1,63 @@
+test n 128 rows 331776 paired pre-fork and causal control checks passed
+S.1.Chidden 1.0 1.0 1.0 True
+S.1.d8.pair 1.0 1.0 1.0 True
+S.1.d8.through 1.0 1.0 1.0 True
+S.1.d32.pair 1.0 1.0 1.0 True
+S.1.d32.through 1.0 1.0 1.0 True
+S-T.1.Chidden 0.8058036 0.7834821 0.828125 True
+S-T.1.d8.through 0.9959717 0.9901093 1.0 True
+S-L.1.Chidden 0.7566964 0.7310268 0.7823661 True
+S-L.1.d8.through 0.9991455 0.9975586 1.0 True
+S-J.pair 1.0 1.0 1.0 True
+H1 pass True descriptive joint >=.9 per seed (non-difference endpoints) 128 128 Wilson [0.97086304 1.        ]
+S.2.BCp 1.0 1.0 1.0 True
+BCgain 0.7607422 0.7373047 0.7841797 True
+S-L.2.BCp 0.7607422 0.7373047 0.7841797 True
+H2 pass True descriptive joint >=.9 per seed (non-difference endpoints) 128 128 Wilson [0.97086304 1.        ]
+Closs -0.236328125 -0.26953125 -0.205078125 negative transfer True
+S.+.d8.pair 1.0 1.0 1.0 True
+S.+.d8.ABchain 1.0 1.0 1.0 True
+S.+.d8.Cchain 1.0 1.0 1.0 True
+S.+.d8.ABend 1.0 1.0 1.0 True
+S.+.d8.Cend 1.0 1.0 1.0 True
+S.+.d32.pair 1.0 1.0 1.0 True
+S.+.d32.ABchain 1.0 1.0 1.0 True
+S.+.d32.Cchain 1.0 1.0 1.0 True
+S.+.d32.ABend 1.0 1.0 1.0 True
+S.+.d32.Cend 1.0 1.0 1.0 True
+S.+.r86.ABp 1.0 1.0 1.0 True
+S.+.r86.Cp 1.0 1.0 1.0 True
+H3+ pass True descriptive joint >=.9 per seed (non-difference endpoints) 128 128 Wilson [0.97086304 1.        ]
++saved 430.0 430.0 430.0 positive True
+first mean >=90% + T 1
+first mean >=90% + P 1
+first mean >=90% + X 0
+first mean >=90% + S 0
+first mean >=90% + D 0
+first mean >=90% + C 1
+first mean >=90% + H 0
+first mean >=90% + L None
+first mean >=90% + J 0
+S.-.d8.pair 1.0 1.0 1.0 True
+S.-.d8.ABchain 1.0 1.0 1.0 True
+S.-.d8.Cchain 1.0 1.0 1.0 True
+S.-.d8.ABend 1.0 1.0 1.0 True
+S.-.d8.Cend 1.0 1.0 1.0 True
+S.-.d32.pair 1.0 1.0 1.0 True
+S.-.d32.ABchain 1.0 1.0 1.0 True
+S.-.d32.Cchain 1.0 1.0 1.0 True
+S.-.d32.ABend 1.0 1.0 1.0 True
+S.-.d32.Cend 1.0 1.0 1.0 True
+S.-.r86.ABp 1.0 1.0 1.0 True
+S.-.r86.Cp 1.0 1.0 1.0 True
+H3- pass True descriptive joint >=.9 per seed (non-difference endpoints) 128 128 Wilson [0.97086304 1.        ]
+-saved 86.0 86.0 86.0 positive True
+first mean >=90% - T 1
+first mean >=90% - P 1
+first mean >=90% - X 1
+first mean >=90% - S 1
+first mean >=90% - D 1
+first mean >=90% - C 1
+first mean >=90% - H 1
+first mean >=90% - L 1
+first mean >=90% - J None
