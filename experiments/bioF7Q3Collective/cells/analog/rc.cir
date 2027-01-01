@@ -1,0 +1,22 @@
+Q3 single active cell, one old and one new line, open loop
+.param Rleak=4meg Cstore=10p area=100u trip=0.260
+* input packet charge = 1 pC; 1 tick = 1 us
+Iold 0 ho pulse(0 {area} 1u .1n .1n 9.9n 1u 3)
+Inew 0 hn pulse(0 {area} 1u .1n .1n 9.9n 1u 3)
+Ro ho 0 {Rleak}
+Rn hn 0 {Rleak}
+Co ho 0 {Cstore} ic=0
+Cn hn 0 {Cstore} ic=0
+Vst st 0 pulse(0 1 3.03u .1n .1n 9.9n 10u)
+Bdrive wr 0 v= (v(ho)>{trip}) && (v(hn)>{trip}) ? 0.8*v(st) : 0
+* symmetric idealized voltage-threshold devices for one opposing write
+Bneg neg 0 v=-v(wr)
+Xup wr 0 wu mem
+Xdown neg 0 wd mem
+.subckt mem p n state
+Cs state 0 1p ic=0.5
+Bchange 0 state i=(v(p,n)>0.5 ? (v(p,n)-0.5)*100u : (v(p,n)< -0.5 ? (v(p,n)+0.5)*100u : 0))
+Bcond p n i=v(p,n)*(10u+90u*min(1,max(0,v(state))))
+.ends mem
+.tran 0.5n 3.1u 0 0.5n uic
+.end

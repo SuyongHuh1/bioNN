@@ -1,0 +1,7 @@
+stderr Warning: can't find the initialization file spinit.
+case ho hn Vwrite Wup Wdown
+both 0.292434 0.292434 0.8 0.79807 0.20193
+weak_dest 0.292434 0.192509 0.0 0.5 0.5
+minus10 0.263191 0.263191 0.8 0.79807 0.20193
+minus15 0.248569 0.248569 0.0 0.5 0.5
+plus10 0.321678 0.321678 0.8 0.79807 0.20193
