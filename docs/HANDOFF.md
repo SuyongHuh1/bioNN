@@ -1,3 +1,11 @@
+> **2027-01-02 · Q3 같은 관계의 전이와 선택적 수정** · [분석](../experiments/bioF7Q3Collective/process/trace/selective/README.md) · [실행과 자료](../experiments/bioF7Q3Collective/process/trace/selective/REPRODUCE.md)
+
+- 고정된 시간표는 계획 9b1be9a, 구현 b65e1df, 결과 f176962다. 자기 예측 재입력은 계획 367c416, 구현 46bfb42, 결과 2ef20b0이다. 별도 빌드에서 개발·본 시험 원자료 및 요약 해시가 일치했다. 05629be의 L,T 접점 규칙을 유지했다.
+- 같은 x,G에서 A에만 1을 관측시켜 B로 전이한 뒤 한쪽에만 예외 2를 6회 관측했다. 최초 전이와 예외의 원천을 모두 뒤집었다. L E2는 합류 직후 전이 251/256, 공통 한 단계 뒤 252/256이지만 양쪽 결과 및 후속 연산의 동시 성공은 각각 0/256이었다. 동일한 학습 방향에서 처음의 전이 계수가 나중의 간섭도 결정했다.
+- 별도 시드 Q22에서 자기 예측을 되돌리자 한 경로의 12회 학습 특징 랭크가 대조 1에서 3으로 늘었으나 동시 성공은 여전히 0/256이다. 과거에 양쪽을 추가로 32회씩 관측했을 때 합류 직후 1회 수정은 Q22 28.91%, 기저 응답 대조 53.52%, 6회 뒤 모두 0%다. 이전 관계의 변경 이력이 전이와 보호의 방향을 구분할 수 있을지 보자는 제안이다. 아래는 이전 기록이다.
+
+---
+
 > **2027-01-02 · Q3 초기 경험 및 휴식부터 국소학습** · [전체 분석](../experiments/bioF7Q3Collective/process/trace/local/README.md) · [재현](../experiments/bioF7Q3Collective/process/trace/local/REPRODUCE.md) · [판정](../experiments/bioF7Q3Collective/process/trace/local/out/gates.csv)
 
 - 계획 b531ba6, 구현 eb45a77, 기존 관측 순서 검산·수정 8aa2f7e, 본 결과 e2a9c99, 추가 계획 53aa0f2, 구현 beffdab. 기존 원형에서 7,040개 지표가 일치했다. 두 번의 빌드에서 주 시험과 추가 검산의 원자료·집계 해시가 일치했다.
