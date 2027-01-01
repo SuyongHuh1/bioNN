@@ -1,0 +1,10 @@
+mode shared lost atRisk lossPct
+O symbol 4095 5545 73.85
+O neither 1096 26608 4.119
+O context 4026 13215 30.465
+K symbol 3704 5741 64.518
+K neither 1173 28470 4.12
+K context 4113 14189 28.987
+B symbol 4095 5545 73.85
+B neither 1096 26608 4.119
+B context 4026 13215 30.465

@@ -1,0 +1,10 @@
+mode shared lost atRisk lossPct
+O symbol 4135 5579 74.117
+O neither 1171 26954 4.344
+O context 3909 13324 29.338
+G symbol 2720 3662 74.276
+G neither 860 18184 4.729
+G context 2546 9101 27.975
+S symbol 2926 3333 87.789
+S neither 918 15816 5.804
+S context 2637 7902 33.371

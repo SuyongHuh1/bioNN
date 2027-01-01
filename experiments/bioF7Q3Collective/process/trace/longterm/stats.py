@@ -43,7 +43,7 @@ with open(prefix+'age.txt','w') as f:
         v=[r for (x,i),r in p.items() if x==m]
         for j in range(21):
             print(m,j+1,sum(r[j]['hit'] for r in v)/5,sum(r[-1]['mask']>>j&1 for r in v)/5,sum((r[-1]['mask']>>j&1)*r[j]['hit'] for r in v)/5,sum(r[j]['mask']&1 for r in v)/5,file=f)
-if not prefix:
+if prefix!='f':
     d={}
     for k,r in load('mix',7).items():
         v=r[-1];d[k]=dict(event=100*v['event']/84,relation=100*v['relation']/28,final=100*v['final']/2592,rare=100*v['rhit']/v['rare'])

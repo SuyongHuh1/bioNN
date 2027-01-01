@@ -1,0 +1,9 @@
+mode vsO diff low high
+K event 0.0 0.0 0.0
+K relation 0.0 0.0 0.0
+K final 0.0 0.0 0.0
+K rare 0.0 0.0 0.0
+B event 0.0 0.0 0.0
+B relation 0.0 0.0 0.0
+B final 0.0 0.0 0.0
+B rare 0.0 0.0 0.0
