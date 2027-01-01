@@ -42,6 +42,8 @@ def conf(j):
     n,s=j; W=tb.world(T,n,s); c={k:json.loads(v) for k,v in BEST[n].items()}; o={'가장 흔한 답':score(W,mode(W,*c['mode']))}; S=search(W,*c['search']); o['검색']=score(W,S); o['행렬 분해']=score(W,factor(W,*c['factor'])); Y=own(W); o['제 기록 표']=score(W,np.where(Y>=0,Y,mode(W,*c['mode']))); 
     if W['e2']: o['1비트 표']=score(W,onebit(W,S))
     o['앞 규칙, FeFET']=score(W,mine(W,s,DF,B)); o.update({'새 규칙, '+d[:6].strip('/ '):score(W,mine(W,s,d,NEW)) for d in DS}); return n,o
+try: BEST=json.load(open(H_/'best.json'))
+except OSError: BEST=None
 if __name__=='__main__':
     if ARGS[0]=='dev':
         R=pool(dev,[(n,s) for n in T for s in range(int(ARGS[1]))]); best={}
@@ -56,5 +58,3 @@ if __name__=='__main__':
             for m in M[0]: print(f'{m:14s} '+' | '.join(f'{g(m,q).mean():.1f}' for q in ks))
             for m in ('가장 흔한 답','검색','행렬 분해','제 기록 표','1비트 표','앞 규칙, FeFET'):
                 if m in M[0]: print(f'  새 규칙(FeFET) − {m}: '+' | '.join(f'{q} {ci_(g("새 규칙, FeFET",q)-g(m,q))}' for q in ks))
-try: BEST=json.load(open(H_/'best.json'))
-except OSError: BEST=None
