@@ -1,3 +1,13 @@
+> **2027-01-02 · Q3 과정의 배정과 재사용** · [실험·비교·한계](../experiments/bioF7Q3Collective/process/trace/trajectory/README.md) · [재현](../experiments/bioF7Q3Collective/process/trace/trajectory/REPRODUCE.md) · [장기 과제](../experiments/bioF7Q3Collective/process/trace/roles/OPEN.md)
+
+### 공통 경험과 서로 다른 후속 과정을 함께 배우는 회로
+
+1. 직전의 배정 문제는 범위를 정해 마친다. 소자 오차 모형에서 여섯 시점을 함께 쓰면 12개 순환 배정과 중간 인출이 가능했다. 거리만으로 변형을 계속 쓰면 실패했다. 실제 다음 관측을 기다리는 정책은 한 관측으로 네 과정을 가를 수 있을 때 기존·신규 동시 과제를 통과했다.
+2. 다음 연구 단위는 경험의 형성부터 재사용까지 하나의 연속 과제다. 여러 경험이 일부 전이를 공유하고 뒤늦게 달라질 때, 공통 관계의 학습이 다른 과정에 주는 이득과 예외에 주는 손해를 함께 본다. 기존·신규 과정 보존, 사건 복원, 순서·관계 보존, 새 연산열 실행과 외부 AI의 후속 판단을 같은 입력·자원 조건에서 평가한다. 표·검색에도 같은 이력과 관측을 허용하고 이동량과 비교·쓰기 비용을 센다.
+3. 다음 결과를 미리 알 수 없는 구간에서 구별을 요구하지 않는다. 같은 답을 낸 뒤에도 과거 맥락을 다시 쓸 수 있는지 평가한다. 아래의 직접 기억과 읽기 경합은 이 전체 과제의 실패를 설명할 때 다시 연다. 기억·전달·보호·수용 및 합산·차분 역할의 자율적 분화는 장기 핵심 미해결로 유지한다.
+
+---
+
 > **2027-01-02 · Q3 통합 원리 A** · [시간적 맥락과 장기 관계가 결정하는 학습 범위](../experiments/bioF7Q3Collective/process/trace/scope/README.md) · [수식](../experiments/bioF7Q3Collective/process/trace/scope/analysis.md) · [재현](../experiments/bioF7Q3Collective/process/trace/scope/REPRODUCE.md) · [역할 분화 미해결](../experiments/bioF7Q3Collective/process/trace/roles/OPEN.md)
 
 ### Q3 연구 우선순위 갱신

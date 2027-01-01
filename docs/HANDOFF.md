@@ -1,3 +1,14 @@
+> **2027-01-02 · Q3 과정의 배정과 재사용** · [실험·비교·한계](../experiments/bioF7Q3Collective/process/trace/trajectory/README.md) · [재현](../experiments/bioF7Q3Collective/process/trace/trajectory/REPRODUCE.md) · [장기 과제](../experiments/bioF7Q3Collective/process/trace/roles/OPEN.md)
+
+### 같은 곳에 들어온 여러 경험을 나중에 함께 쓸 수 있는가
+
+- 이전 온라인 평가에서 남았던 과증설과 중간 위치 인출을 먼저 검증했다. 계획 a52308e, 구현·개발 f5d41f6, 배정 689c385, 연산 조합 b72238e, 연속 학습 3f491a2. 평가별로 독립된 64시드를 썼다. 48개 연산 세포와 기존 접점 수를 유지해 여섯 시점의 과거 전하를 비교했다. 12개 순환의 순차·혼합에서 64/64가 각각 배정·모든 위치 인출·연산을 함께 통과했다. 주기와 쓰기 경계가 주어졌고, 누설 없는 시점별 입력도 강한 대조였다. 48차원에서 비교 항은 약 6배다.
+- 이미 본 전이를 새로 조합한 세 단계는 변형 단서에서도 100%였고, 해밍 검색과 전이표도 100%였다. 이 변형까지 거리로 계속 쓰면 2칸이 16칸이 되어 지속 통합은 0/64였다.
+- 새 시험에서 기존 두 과정 → 변형 → 새 과정 둘 → 네 과정 변형을 한 회로에 넣었다. 관측 전에 예측하고 먼 단서의 예측이 실제 다음 값과 맞을 때 쓰기를 보류한 P는 2→2→4→4칸, 기존·신규 세 단계 각각 100%, 종합 64/64였다. 한 관측으로 네 과정을 구별할 수 있는 합성 과제다. 쓰기에는 다음 관측과 공통 허가가 필요하다. 완전 자율 증설, 소자 실증, 역할의 자율 분화는 미해결이다.
+- 아래 통합 원리 A의 실패도 그대로 남아 있다. 개별 접점 조정은 보류한다. 다음 출발점은 여러 경험이 같은 관계를 함께 쓰다가 서로 다른 결과로 갈라질 때, 기존 과정은 유지하면서 새 예외를 배워 후속 연산에 쓸 수 있는가이다.
+
+---
+
 > **2027-01-02 · Q3 통합 원리 A** · [시간적 맥락과 장기 관계가 결정하는 학습 범위](../experiments/bioF7Q3Collective/process/trace/scope/README.md) · [수식](../experiments/bioF7Q3Collective/process/trace/scope/analysis.md) · [재현](../experiments/bioF7Q3Collective/process/trace/scope/REPRODUCE.md) · [역할 분화 미해결](../experiments/bioF7Q3Collective/process/trace/roles/OPEN.md)
 
 ### 새 경험의 영향이 어디까지 남는가
