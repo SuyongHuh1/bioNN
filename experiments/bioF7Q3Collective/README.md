@@ -1,4 +1,6 @@
 # Q3 Collective · 회복하는 접점과 누설 누적
+
+> **후속 실험** [공유 세포별 변화 감지와 반복 쓰기 억제](cells/) · 2+2 혼합 예외, 3+1 변화, 순서 대조, 장기 반복 실패와 수정. 기존 Local은 비교 기준으로 보존한다.
 [질문 원문](questions.md) · [연구 대화 상세 기록](discussion.md) · [이전 실험](archive/) · [계획](plan.md) · [개발 종료](freeze.md) · [상한 증명](timing.md) · [집계](results.txt)
 
 ## 바뀐 부분
