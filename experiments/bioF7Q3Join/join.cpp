@@ -1,10 +1,10 @@
 // Q3-Join: Q3-Vec's shared cells and its writing rule (gather beside the contact, write whole pulses, and before the rest empties the capacitor write what is left as one pulse with that chance), with Q3's direct contacts and Q3's race in place of the two parts that were still formulas.
 #include <bits/stdc++.h>
 using namespace std;
-struct Knob{ float D,lr,ud,wd,co,let,dn,up,fade,U,R,pool,gate,hold,hum,flush, race,margin,jit,half,sureg, own,grain,down,theta,back,backg,age, dev,lev,nu,nd,skew,c2c,d2d,off,offs,rho, bias,vg,slip,beta,free,wander,readb, act,all; };      // act 1: only the cells that are on fade; 2: and the same cost is charged to u. all: on top of it, a fade of every contact of the situation
+struct Knob{ float D,lr,ud,wd,co,let,dn,up,fade,U,R,pool,gate,hold,hum,flush, race,margin,jit,half,sureg, own,grain,down,theta,back,backg,age, dev,lev,nu,nd,skew,c2c,d2d,off,offs,rho, bias,vg,slip,beta,free,wander,readb, act,all, skip; };      // act 1: only the cells that are on fade; 2: and the same cost is charged to u. all: on top of it, a fade of every contact of the situation. skip: the chance that a night passes over a record already handed on
 enum{V=4};
 struct Net{ Knob k; int A,G,D; mt19937 r; normal_distribution<float> N{0,1}; vector<float> u,gu,zu,ou,au,W,gw,ow,aw; 
-  struct Rec{ int val=-1,str=0; bool gone=false; float w=0,lit=0; float c[V]={0,0,0,0}; bool lived=false; float Y=1,rate=.1f; bool has()const{return val>=0;} int best()const{ int b=-1; float t=0; for(int v=0;v<V;v++) if(c[v]>t) t=c[v],b=v; return b; } }; vector<Rec> m; vector<int> list_; double writes=0,ownw=0; float bi[V]={0,0,0,0},g0[V]={1,1,1,1},g1[V]={1,1,1,1};
+  struct Rec{ int val=-1,str=0; bool gone=false; float w=0,lit=0; float c[V]={0,0,0,0}; bool lived=false; float Y=1,rate=.1f; bool has()const{return val>=0;} int best()const{ int b=-1; float t=0; for(int v=0;v<V;v++) if(c[v]>t) t=c[v],b=v; return b; } }; vector<Rec> m; vector<int> list_; double writes=0,ownw=0,passes=0,fixes=0; float bi[V]={0,0,0,0},g0[V]={1,1,1,1},g1[V]={1,1,1,1};
   float un(){ return (r()>>8)/16777216.f; }
   Net(int A_,int G_,int seed,Knob k_):k(k_),A(A_),G(G_),D((int)k_.D),r(seed*2654435761u+11){ u.resize(A*D); W.resize(G*V*D); m.resize(A*G); for(auto&x:u) x=fabs(.3f*N(r)); for(auto&x:W) x=.3f*N(r); for(int v=0;v<V;v++){ if(k.bias>0) bi[v]=k.bias*N(r); if(k.vg>0) g0[v]=1+k.vg*N(r),g1[v]=1+k.vg*N(r); } for(auto&q:m) q.rate=k.wander>0&&k.dev?min(.5f,max(.02f,k.fade*(1+k.wander*N(r)))):k.fade;
     if(k.dev){ gu=zu=ou=au=u; gw.assign(2*W.size(),0); ow=gw; aw.assign(W.size(),0); for(size_t i=0;i<u.size();i++) gu[i]=min(1.f,u[i]/k.U),zu[i]=max(.2f,1+k.d2d*N(r)),ou[i]=k.off*k.d2d*N(r),au[i]=0,ru(i); size_t n=W.size(); for(size_t i=0;i<n;i++){ gw[i]=min(1.f,max(0.f,W[i]/k.R)); gw[n+i]=min(1.f,max(0.f,-W[i]/k.R)); ow[i]=k.off*k.d2d*N(r); ow[n+i]=k.off*k.d2d*N(r); rw(i); } } }
@@ -18,11 +18,11 @@ struct Net{ Knob k; int A,G,D; mt19937 r; normal_distribution<float> N{0,1}; vec
   void logits(int a,int g,float*x,bool clean=false){ float s=1; float*ua=&u[a*D]; if(k.dev){ float t=0; for(int d=0;d<D;d++) t+=gu[a*D+d]*(1-k.off)+k.off; s=1+k.rho*t; } for(int v=0;v<V;v++){ float t=0,*w=&W[(g*V+v)*D]; for(int d=0;d<D;d++) t+=w[d]*ua[d]; x[v]=t/s; if(!clean){ x[v]+=bi[v]; if(k.slip>0) x[v]+=k.slip*N(r); } } }
   static void soft(float*x){ float t=*max_element(x,x+V),s=0; for(int v=0;v<V;v++) s+=x[v]=exp(x[v]-t); for(int v=0;v<V;v++) x[v]/=s; }
   static float gap(const float*x,int y){ float t=-1e9; for(int v=0;v<V;v++) if(v!=y) t=max(t,x[v]); return x[y]-t; }
-  void learn(int a,int g,int y,float scale){ float x[V],e[V]={0,0,0,0}; logits(a,g,x);
+  void learn(int a,int g,int y,float scale){ passes++; float x[V],e[V]={0,0,0,0}; logits(a,g,x);
     if(k.race){ float z[V]; for(int v=0;v<V;v++) z[v]=x[v]+k.jit*N(r); int s=max_element(z,z+V)-z; float q=gap(z,y); if(k.race>1){ float c=min(1.f,max(0.f,.5f-k.half*q)); if(c<k.gate) return; int o=-1; for(int v=0;v<V;v++) if(v!=y&&(o<0||z[v]>z[o])) o=v; e[y]=c; e[o]=-c; }      // the time between the two arrivals, as a charge that saturates
     else if(q>=k.margin) return; else if(s==y){ int o=-1; for(int v=0;v<V;v++) if(v!=y&&(o<0||z[v]>z[o])) o=v; e[y]=k.half; e[o]=-k.half; } else e[y]=1,e[s]=-1; }      // two arrivals: which line came first, and did the right one lead by enough
     else { if(k.beta!=1) for(int v=0;v<V;v++) x[v]*=k.beta; soft(x); for(int v=0;v<V;v++) e[v]=-x[v]*g0[v]; e[y]+=g1[y]; if(k.gate>0&&e[y]<k.gate) return; }
-    float lr=k.lr*scale; vector<float> du(D,0),dw(V*D); float*ua=&u[a*D],*w=&W[g*V*D]; for(int v=0;v<V;v++) if(e[v]!=0) for(int d=0;d<D;d++) du[d]+=e[v]*w[v*D+d]; for(int v=0;v<V;v++) for(int d=0;d<D;d++) dw[v*D+d]=lr*(e[v]*ua[d]-(k.act>0?k.wd*ua[d]+k.all:k.wd)*w[v*D+d]); if(k.act>1) for(int v=0;v<V;v++) for(int d=0;d<D;d++) du[d]-=.5f*k.wd*w[v*D+d]*w[v*D+d];
+    fixes++; float lr=k.lr*scale; vector<float> du(D,0),dw(V*D); float*ua=&u[a*D],*w=&W[g*V*D]; for(int v=0;v<V;v++) if(e[v]!=0) for(int d=0;d<D;d++) du[d]+=e[v]*w[v*D+d]; for(int v=0;v<V;v++) for(int d=0;d<D;d++) dw[v*D+d]=lr*(e[v]*ua[d]-(k.act>0?k.wd*ua[d]+k.all:k.wd)*w[v*D+d]); if(k.act>1) for(int v=0;v<V;v++) for(int d=0;d<D;d++) du[d]-=.5f*k.wd*w[v*D+d]*w[v*D+d];
     for(int d=0;d<D;d++) du[d]=lr*(du[d]-k.ud*ua[d]-k.co);
     if(!k.dev){ for(int i=0;i<V*D;i++) w[i]+=dw[i]; for(int d=0;d<D;d++) ua[d]=max(0.f,ua[d]+du[d]); return; }
     for(int i=0;i<V*D;i++){ size_t j=g*V*D+i; float q=aw[j]+dw[i]/k.R*k.lev*(1+k.hum*N(r)); int p=fabs(q)>=k.pool?(int)q:0; aw[j]=q-p; if(p) word(j,p); }
@@ -38,7 +38,7 @@ struct Net{ Knob k; int A,G,D; mt19937 r; normal_distribution<float> N{0,1}; vec
     if(k.own==4){ vector<char> held(m.size(),0); for(int i:list_){ int b=m[i].best(); held[i]=b>=0&&m[i].c[b]>.2f; } for(int i:o){ auto&q=m[i]; int a=i/G,g=i%G; float z=min(1.f,q.lit/max(top[g],1e-9f)*(1+hm*N(r))); int y=held[i]?q.best():said(a,g,x); if(y<0) continue; learn(a,g,y,max(0.f,z)); }
       for(int i:list_) if(held[i]){ auto&q=m[i]; int a=i/G,g=i%G,y=q.best(); if(y<0) continue; logits(a,g,x); float d=gap(x,y); bool same=d>0; if((same&&q.Y>0)||(!same&&q.Y<1)) q.Y=put(q.Y,same?-k.dn:k.up); if(d>=k.free) memset(q.c,0,sizeof q.c); } }
     else {
-    for(int i:o){ auto&q=m[i]; int a=i/G,g=i%G; int y=q.gone?said(a,g,x):word_of(q); if(y<0) continue; learn(a,g,y,k.age?max(0.f,min(1.f,q.lit/top[g]*(1+hm*N(r)))):1); }
+    for(int i:o){ auto&q=m[i]; if(k.skip>0&&q.gone&&un()<k.skip) continue; int a=i/G,g=i%G; int y=q.gone?said(a,g,x):word_of(q); if(y<0) continue; learn(a,g,y,k.age?max(0.f,min(1.f,q.lit/top[g]*(1+hm*N(r)))):1); }
     for(int i:list_){ auto&q=m[i]; int a=i/G,g=i%G,y=word_of(q); int s=said(a,g,x); if(q.gone){ if(k.back>0&&gap(x,s)<k.backg) q.gone=false,memset(q.c,0,sizeof q.c),q.c[s]=k.back; continue; } if(y<0) continue; bool same=s==y;
       if(k.own>=2){ if(k.own==3) mine(q.c[y],same?-k.dn:k.up); if(same&&sure(x,y)) memset(q.c,0,sizeof q.c),q.gone=true; else if(q.c[y]<.05f&&k.own==3) q.c[y]=.05f; }
       else { q.w=same?max(0.f,q.w-k.dn):min(1.f,q.w+k.up); if(same&&sure(x,y)) q.val=-1,q.str=0,q.w=0,q.gone=true; } } }
@@ -49,5 +49,6 @@ extern "C"{ Net* make(int A,int G,int seed,float*f){ Knob k; memcpy(&k,f,sizeof 
  void live(Net*m,int*e,int n,int naps){ for(int i=0;i<n;i++){ m->event(e[3*i],e[3*i+1],e[3*i+2]); for(int z=i*naps/n;z<(i+1)*naps/n;z++) m->night(); } if(!n) for(int z=0;z<naps;z++) m->night(); }
  void out(Net*m,int*o){ for(int a=0;a<m->A;a++) for(int g=0;g<m->G;g++) o[a*m->G+g]=m->ask(a,g); }
  void tell(Net*m,int a,int g,float*o){ m->logits(a,g,o,m->k.readb<.5f); auto&q=m->m[a*m->G+g]; int b=q.best(); bool h=b>=0&&q.c[b]>m->k.theta; for(int v=0;v<4;v++) o[4+v]=h?q.c[v]:0; }      // what the memory hands on: the cells' voltages and the own contact
+ void work(Net*m,double*o){ o[0]=m->passes; o[1]=m->fixes; o[2]=m->writes; o[3]=m->ownw; }      // passes of the cells, passes that were corrected, pulses on the shared contacts, writes on the own ones
  void drive(Net*m,float*o){ copy(m->u.begin(),m->u.end(),o); }      // how strongly each cue drives each shared cell
  void count(Net*m,double*o){ double own=0,gone=0; for(auto&q:m->m) own+=q.val>=0||q.best()>=0,gone+=q.gone; o[0]=own; o[1]=gone; o[2]=m->writes; o[3]=m->ownw; } }
