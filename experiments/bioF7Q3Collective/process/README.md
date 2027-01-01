@@ -1,4 +1,6 @@
 # Q3 · 1단계 과정 인출과 기억 제거
+[후속 실험 · 공유 세포 잔류 전하와 중간 손상](trace/README.md)
+
 [실행 전 계획](plan.md) · [구현](test.cpp) · [전체 슬롯](means.csv) · [활성 상태만](live_means.csv) · [SPICE](loop.cir) · [이력 분기](branch.cpp)
 
 ## 판정
