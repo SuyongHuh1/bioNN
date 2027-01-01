@@ -1,5 +1,8 @@
 # 다음 작업 · 중간점검 ② 이후
 
+> **2027-01-02 · Q3 Collective** — [온라인 블록 선택과 순차 학습](../experiments/bioF7Q3Collective/process/trace/online/README.md) · [역할 분화 미해결](../experiments/bioF7Q3Collective/process/trace/roles/OPEN.md). 이 기록은 Q3 갈래에만 적용한다. L/Org의 다음 실험과 확인 시드 보류는 유지한다.
+
+
 > **현재 연구 계획 · 2026-12-27** — [전체 우선순위와 판정 기준](ROADMAP.md) · [다음 작업 · L18 재현과 선택 효과 검증](VALIDATION.md)
 >
 > Q3-Core v1은 시간 기억 기준으로 유지한다. 아래의 본줄기·최신·다음 작업 표기는 각 기록 작성 당시 기준이다.

@@ -1,3 +1,12 @@
+> **2027-01-02 · Q3 Collective** — [온라인 블록 선택과 순차 학습](../experiments/bioF7Q3Collective/process/trace/online/README.md) · [역할 분화 미해결](../experiments/bioF7Q3Collective/process/trace/roles/OPEN.md). 이 기록은 Q3 갈래에만 적용한다. L/Org의 다음 실험과 확인 시드 보류는 유지한다.
+
+### Q3에서 이어갈 곳
+
+- ad29820과 30b14d4의 계획·결과를 확인했다. 원자료와 집계 검증 뒤 [사전등록](https://github.com/SuyongHuh1/bioNN/commit/a717de2)과 [실행기](https://github.com/SuyongHuh1/bioNN/commit/06406dc)를 분리했다. [1단계](../experiments/bioF7Q3Collective/process/trace/online/stage1.md) · [2단계](../experiments/bioF7Q3Collective/process/trace/online/stage2.md) · [3단계](../experiments/bioF7Q3Collective/process/trace/online/stage3.md) · [새 시드의 시점 점검](../experiments/bioF7Q3Collective/process/trace/online/phase.md).
+- 블록 번호 없이 쓰기와 읽기를 경쟁시키되, 기저와 읽기 학습에는 교사와 외부 시행 경계가 있다. 선택 접점만 매 시행 소자 오차를 반영했다. 실제 칩 결과가 아니다. 어려운 두 경로, 0.003, M에서 joint 61/64이나 네 슬롯이 모두 찬 뒤 2,748회 모두 증설 요청. 16개로 늘려도 전부 찬다.
+- 6개 혼합 기억에서는 선택·인계 단서 6·1에서 관계 95.05%, 4·6에서 54.43%. M 순차 12개/12블록에서 시작점 완주 100%, 중간 관계 86.98%, 전 경로 관계 동시 17/64. 3블록 FIFO와 거부는 모두 완주 25%이며 누구를 남기는지가 다르다. 새 시드에서 현재까지 한 칸 옮긴 길이 6 단서는 일부 위치에 유리했지만 전체 위상 평균 선택은 불변이었다.
+- [비교 기준](../experiments/bioF7Q3Collective/process/trace/online/COMPARE.md)에서 확인한 12비트 지연선으로 풀리는 주기 과제의 한계를 먼저 없앤다. 비주기 공통 구간 뒤 갈림, 모든 출발 위치, 과거를 모르는 외부 읽기와의 비교를 사전등록한다. 첫 복사와 반복 쓰기 오차를 분리하고, 역할 분화는 독립 장기 과제로 둔다. 아래는 별도 분기 및 당시 기록이다.
+
 > **2026-12-28 · [F7-Org9 도착량 보존 대조](../experiments/bioF7Org9/README.md)** — L−B 전달 이점이 4틱 내 재배열에서 평균 100.4%, 43틱 재배열 15.2%, 문맥 내 문항 교환 15.6% 남았다. 동시 횟수 선택 우선 기준 1/4. 고정 궤적 진단 종료. Org10은 도착 횟수로 후보를 골라 실제 32선을 동시에 연결하고 무작위·동시 횟수 대조와 비교한다. 개발 1단계 유지, 읽기 확장·확인 시드 보류. 별도 Q3 작업 보존. 이전 지시보다 우선한다.
 
 > **2026-12-28 · [F7-Org8 무음 접점의 국소 상관](../experiments/bioF7Org8/README.md)** — 절대상관 주 기준 0/4. L 선택률 60.35%, 도착 횟수 70.70%. 선택 이득 ×1000은 각각 1.471, 2.000, 단순 동시 횟수 2.175. 도착률 L 20.12%, B 7.46%. 대조군 자동 채택 없음. 다음은 기존 발화 기록의 도착량 보존 치환으로 빈도와 시간·문항 정렬의 기여를 구분할 수 있는지 검토한다. 개발 1단계 유지, 읽기 확장·확인 시드 보류. 별도 Q3 작업 보존. 이전 지시보다 우선한다.
