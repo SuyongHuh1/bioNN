@@ -1,0 +1,24 @@
+L 0 one1All pass False
+L 0 one6All pass False
+L 0 two1All pass False
+L 0 two6All pass False
+L 1 one1All pass False
+L 1 one6All pass False
+L 1 two1All pass False
+L 1 two6All pass False
+T 0 one1All pass False
+T 0 one6All pass False
+T 0 two1All pass False
+T 0 two6All pass False
+T 1 one1All pass False
+T 1 one6All pass False
+T 1 two1All pass False
+T 1 two6All pass False
+max rank 3 tie means among one6All and two6All successes: 0.0 0
+Q22 ranks over 12 and final 6 samples 3 3 2 2
+B22 ranks over 12 and final 6 samples 1 1 1 1
+79ba372379844dadd0b7299235442ec0c22fe4042ba3b8da5e8be94ac851e735  return-dev.csv
+5a10e3be855224bb2521afc0388be0a710b6001563f74d73496afa2a3c077b4a  return-test.csv
+0304e4accf6c0c32a7b661788ba94175dc50f31d25f881398b489df6075a05b3  return-means.csv
+3da1511ce58a8f5ae8e2da8c5f6828315b94cdd2bb68ad6f72d383dc492a085f  return-intervals.csv
+5a29dabec1db331a50def0fe15ce1cdbeeb17c125fc7f3d5ad5c4d686eb79ed9  return-primary.csv
