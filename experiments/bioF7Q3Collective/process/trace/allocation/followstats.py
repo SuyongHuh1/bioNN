@@ -1,8 +1,5 @@
-from pathlib import Path
-s=Path('stats.py').read_text()
-s=s[:s.index("p=read(")].replace('==3500','==1000').replace("'OKASTXF'","'CEVO'").replace("(['K','X','A','S'] if m=='T' else ['K'])","(['C','V','O'] if m=='E' else ['C'])")+s[s.index('def n('):s.index('for key,(a,b,c)')]
-exec(s)
-d=read('follow');out={};freq=[]
+from common import *
+d=read('follow',1000);out={};freq=[]
 for i in range(22501,23001):
     a,b,e,v=d['K',i];o,=d['O',i]
     assert [r['arm'] for r in [a,b,e,v,o]]==[0,1,3,4,3]
@@ -13,7 +10,7 @@ for i in range(22501,23001):
     high=(a['final']&a['freq3'])|(b['final']&b['freq3'])
     low=(a['final']&b['freq3'])|(b['final']&a['freq3'])
     freq.append((5*n(high),5*n(low),5*(n(high)-n(low))))
-table('repeat',out)
+table('repeat',out,'CEVO',{'E':['C','V','O'],'O':['C'],'C':['C'],'V':['C']})
 with open('replicate.txt','w') as f:
     print('three one diff low high',file=f)
     a,b,c=zip(*freq);w=1.96*st.stdev(c)/math.sqrt(500);v=st.mean(c)
