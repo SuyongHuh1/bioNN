@@ -1,4 +1,5 @@
 # 공유 세포의 잔류 전하와 과정 기억
+[후속 실험 · 단일·이중·분산 시상수 비교](times/README.md)
 
 [사전 계획](plan.md) · [개발 후 동결](freeze.md) · [주 실험](results.txt) · [손상](damage.txt) · [추가 진단](extra.txt) · [기존 과제](multi.txt) · [SPICE](spice.txt)
 
