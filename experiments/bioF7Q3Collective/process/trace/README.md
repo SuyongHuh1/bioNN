@@ -1,4 +1,5 @@
 # 공유 세포의 잔류 전하와 과정 기억
+[후속 실험 · 국소 망각과 희귀 사건 보호](forget/README.md)
 [후속 실험 · 현재 신호와 기억의 경쟁](competition/README.md)
 [후속 실험 · 정답 강화와 입력 교란](rules/README.md)
 [후속 실험 · 단일·이중·분산 시상수 비교](times/README.md)
