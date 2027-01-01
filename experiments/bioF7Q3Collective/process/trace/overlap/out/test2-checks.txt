@@ -1,0 +1,19 @@
+test2-dev.csv c3388c3c961cff1e1adfeb3241003217d8b4fc9200e180c8abf096faf2b6d286
+test2.csv 2da34336fc08191ba8db983d6c36bd85c7172fd4d19638fe16ccfa1e6df6c5da
+test2-dev.csv max verified error 7.4379779114e-07 rows 3072
+test2.csv max verified error 1.1983538533e-06 rows 196608
+d 0 off ever 3 pulses at a frame, ever >1 in snapshots, ever >1 on writes, 3 at pre, any correct topology, joint 256 256 256 256 256 141
+d 0 prior ever 3 pulses at a frame, ever >1 in snapshots, ever >1 on writes, 3 at pre, any correct topology, joint 256 256 256 256 256 0
+d 0 same ever 3 pulses at a frame, ever >1 in snapshots, ever >1 on writes, 3 at pre, any correct topology, joint 0 0 0 0 0 0
+d 0 self ever 3 pulses at a frame, ever >1 in snapshots, ever >1 on writes, 3 at pre, any correct topology, joint 0 29 30 0 0 0
+d 0 zero ever 3 pulses at a frame, ever >1 in snapshots, ever >1 on writes, 3 at pre, any correct topology, joint 0 0 0 0 0 0
+d 1 off ever 3 pulses at a frame, ever >1 in snapshots, ever >1 on writes, 3 at pre, any correct topology, joint 256 256 256 256 256 141
+d 1 prior ever 3 pulses at a frame, ever >1 in snapshots, ever >1 on writes, 3 at pre, any correct topology, joint 256 256 256 256 256 0
+d 1 same ever 3 pulses at a frame, ever >1 in snapshots, ever >1 on writes, 3 at pre, any correct topology, joint 0 0 0 0 0 0
+d 1 self ever 3 pulses at a frame, ever >1 in snapshots, ever >1 on writes, 3 at pre, any correct topology, joint 0 25 26 0 0 0
+d 1 zero ever 3 pulses at a frame, ever >1 in snapshots, ever >1 on writes, 3 at pre, any correct topology, joint 0 0 0 0 0 0
+c3388c3c961cff1e1adfeb3241003217d8b4fc9200e180c8abf096faf2b6d286  test2-dev.csv
+2da34336fc08191ba8db983d6c36bd85c7172fd4d19638fe16ccfa1e6df6c5da  test2.csv
+e7450867b60eca190d968aef57ce22d5f2b3466e7042f90b68883c534e0792fe  test2-means.csv
+c917ea2bf39497f4bb01603baa730edf0298c3642a7d92fde149279ac3839e33  test2-primary.csv
+6d304d345ddbe124749f38515fab9113ba1650f7bd10ac2916dc4cdb628d3a27  test2-effects.csv
