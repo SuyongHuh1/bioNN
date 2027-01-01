@@ -27,7 +27,7 @@ def g2(d,o,pin='in2'): p=getattr(o,pin); line(d,p,(p[0]-.22,p[1]),(p[0]-.22,p[1]
 d=panel(0,T('읽고, 견주고, 모으고, 쓰는 한 바퀴','One loop: read, compare, gather, write'))
 box(d,(0,6.1),2.5,1.3,T('단서 줄 $a$\n(0.1 V)','cue line $a$\n(0.1 V)'),'#E4EEF8'); box(d,(3.7,6.1),2.6,1.3,T('세포 6개\n$u_d$','6 cells\n$u_d$'),'#E4EEF8'); box(d,(7.5,6.1),2.6,1.3,T('답 줄 4개\n$x_v$','4 answer lines\n$x_v$'),'#E4EEF8')
 box(d,(3.7,3.9),2.6,1.2,T('직접 접점 $c_{agv}$','own contact $c_{agv}$'),'#FBE9DF'); box(d,(7.5,3.9),2.6,1.2,T('b. 틀린 만큼\n$e_v$','b. error\n$e_v$'),'#FFFFFF'); box(d,(0,3.9),2.5,1.2,T('e. 접점 읽기와\n비우기 판단','e. contact read,\nrelease'),'#FFFFFF')
-box(d,(7.5,1.6),2.6,1.2,T('c. 곱셈기 30개\n$e_v\\times u_d$','c. 30 multipliers\n$e_v\\times u_d$'),'#FFFFFF'); box(d,(3.7,1.6),2.6,1.2,T('축전기 $q$\n(0.1 V = 1펄스)','capacitors $q$\n(0.1 V = 1 pulse)'),'#FFFFFF'); box(d,(0,1.6),2.5,1.2,T('f. 쓰기: 두 펄스,\n또는 확률로 하나','f. write: 2 pulses,\nor 1 by chance'),'#FFFFFF')
+box(d,(7.5,1.6),2.6,1.2,T('c. 곱셈기 30개\n$e_v\\times u_d$','c. 30 multipliers\n$e_v\\times u_d$'),'#FFFFFF'); box(d,(3.7,1.6),2.6,1.2,T('축전기 $q$\n(0.1 V = 1펄스)','capacitors $q$\n(0.1 V = 1 pulse)'),'#FFFFFF'); box(d,(0,1.6),2.5,1.2,T('f. 쓰기: 두 펄스,\n또는 확률로 하나','f. write 2 pulses,\nor 1 by chance'),'#FFFFFF')
 box(d,(0,-.3),10.1,.9,T('코드(FPGA): 켤 줄과 차례, 난수, 논리','FPGA: line select, order, random numbers, logic'),'#EEEEEE')
 def arr(a,b,c='black',s=None,p=None,ls='-'):
     d.add(e.Line(arrow='->',arrowwidth=.18,arrowlength=.25).at(a).to(b).color(c).linestyle(ls)); (txt(d,p,s,7.5,c) if s else 0)
@@ -60,10 +60,10 @@ O=(b.collector[0],3.3); dot(d,O); line(d,O,(7.0,3.3)); dot(d,(5.6,3.3)); d.add(e
 d.add(e.Switch().at((5.6,3.3)).to((5.6,4.3)).scale(.6)); txt(d,(5.95,3.85),'0.36 µs',7,'black','left'); dot(d,(5.6,4.3)); memr(d,(5.6,4.3),(4.9,5.3)); memr(d,(5.6,4.3),(6.5,5.3)); txt(d,(4.75,5.5),T('P ← $-0.3z$ V','P ← $-0.3z$ V'),7,B); txt(d,(6.9,5.5),T('M ← $+0.3z$ V','M ← $+0.3z$ V'),7,B); txt(d,(7.15,4.75),T('조금씩 줄이기','decay'),7.5,G,'left')
 c=d.add(e.Opamp(leads=False).theta(0).anchor('in2').at((7.0,.0)).scale(.55)); 
 txt(d,(6.85,.0),T('세포 $u_d$','cell $u_d$'),8,B,'right'); line(d,c.in1,(6.95,c.in1[1])); txt(d,(6.85,c.in1[1]),T('경사 0→0.1 V, 100 µs','ramp 0→0.1 V, 100 µs'),7,'black','right')
-line(d,c.out,(c.out[0]+.3,c.out[1]),(c.out[0]+.3,-.9),(3.9,-.9),(3.9,1.25),c=R); d.add(e.Line(arrow='->',arrowwidth=.15,arrowlength=.2).at((3.9,1.25)).to((t[0]+.3,1.25)).color(R)); txt(d,(5.6,-1.15),T('켜진 시간 ∝ $u_d$','on-time ∝ $u_d$'),7.5,R)
+line(d,c.out,(c.out[0]+.3,c.out[1]),(c.out[0]+.3,-.9),(4.25,-.9),(4.25,1.25),c=R); d.add(e.Line(arrow='->',arrowwidth=.15,arrowlength=.2).at((4.25,1.25)).to((t[0]+.3,1.25)).color(R)); txt(d,(5.6,-1.15),T('켜진 시간 ∝ $u_d$','on-time ∝ $u_d$'),7.5,R)
 
 # d 흔적의 비
-d=panel(3,T('옛 경험의 무게: $z$ = 제 흔적 / 가장 새 흔적','Weight of old lives: $z$ = own trace / newest trace'))
+d=panel(3,T('옛 경험의 무게: $z$ = 제 흔적 / 가장 새 흔적','Weight of older experience: $z$ = own trace / newest trace'))
 q1=npn(d,(1.5,1.2),True); line(d,q1.collector,(q1.collector[0],2.2)); line(d,(q1.collector[0],1.95),(1.75,1.95),(1.75,1.2),q1.base); dot(d,(q1.collector[0],1.95)); isrc(d,(q1.collector[0],3.6),(q1.collector[0],2.2),T('$I_B\\,t_a$','$I_B\\,t_a$'),'bottom'); vdd(d,(q1.collector[0],3.6),'+5 V')
 q2=npn(d,(3.1,1.95)); line(d,(1.75,1.95),q2.base); dot(d,(1.75,1.95)); line(d,q2.collector,(q2.collector[0],3.0)); vdd(d,(q2.collector[0],3.0),'+5 V'); n2=(q2.emitter[0],1.0); line(d,q2.emitter,n2); dot(d,n2); isrc(d,n2,(n2[0],-.5),'$I_B(t_{max}+1)$','bottom'); txt(d,(n2[0],-.75),'−5 V',7)
 q3=npn(d,(5.5,1.95),True); line(d,q3.emitter,(q3.emitter[0],1.0),n2); n3=(q3.collector[0],2.7); line(d,q3.collector,n3); line(d,n3,(5.75,2.7),(5.75,1.95),q3.base); dot(d,n3); isrc(d,(n3[0],4.1),n3,'$I_B$','bottom'); vdd(d,(n3[0],4.1),'+5 V')
