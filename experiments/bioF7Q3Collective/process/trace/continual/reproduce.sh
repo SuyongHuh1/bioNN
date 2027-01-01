@@ -10,4 +10,5 @@ else
 fi
 python3 stats.py
 python3 details.py
+python3 age.py
 sha256sum -c hashes.txt
