@@ -1,0 +1,11 @@
+dev.csv 25d1967046e4d71a37a4b20247910e5a36ecb7c10104ceee1d0b802090508953
+test.csv 7e2a01fa618dda5bb558f8dc79a2ff6ff5e8226bd17a81dec724473355473625
+dev stable diagnostic rows 672 max error 5.3400974487e-07
+test stable diagnostic rows 43008 max error 7.2280722208e-07
+roles per seed at k=6, chain {('lag', 0): 0, ('lag', 1): 0, ('plain', 0): 0, ('plain', 1): 0, ('prior', 0): 0, ('prior', 1): 0, ('same', 0): 0, ('same', 1): 0}
+25d1967046e4d71a37a4b20247910e5a36ecb7c10104ceee1d0b802090508953  dev.csv
+7e2a01fa618dda5bb558f8dc79a2ff6ff5e8226bd17a81dec724473355473625  test.csv
+0ebb54e707ce6ca92a9d0f7271d8160de9870c59bb451b609bd88854e1e35190  means.csv
+23e35e6d6a6394b435cdef4b546578e676f98f39ad7f551503477d2790fd3aca  primary.csv
+0d5a9f7b7059267905606b9df4b7f2a3fefcefa0791730c25192e413ecf0cd33  effects.csv
+71a4c66679c926b382e5805c361f8ccdd073558ad63d8610c574a00e087bcf58  mechanism.csv
