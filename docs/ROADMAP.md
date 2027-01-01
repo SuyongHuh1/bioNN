@@ -1,3 +1,9 @@
+> **2027-01-02 · Q3 Collective 중간점검** · [기저 학습 신호와 세 목표](../experiments/bioF7Q3Collective/process/trace/release/LOCALITY.md)
+
+과정이 후속 학습과 연산을 함께 결정하는지 평가할 때 초기 관측과 휴식의 한 단계 역전파를 명시한다. 다음 우선순위로 같은 세포와 경험에서 처음부터 이 항이 없는 대조를 제안한다. 기저 연산, 경로별 읽기와 쓰기, 다른 경험의 보존을 함께 확인해야 한다. 블록 내 정규화와 외부 시점 제어의 비용, 외부 AI 효용, 기억·전달·보호·수용 및 합·차 역할의 자율 분화는 계속 미해결이다. 아래 계획과 실험 기록을 유지한다.
+
+---
+
 > **2027-01-02 · Q3 위치 유지 없는 학습과 연산** · [통합 결과와 수식](../experiments/bioF7Q3Collective/process/trace/release/README.md) · [코드와 재현](../experiments/bioF7Q3Collective/process/trace/release/REPRODUCE.md) · [장기 미해결](../experiments/bioF7Q3Collective/process/trace/roles/OPEN.md)
 
 ### 과거 관계가 스스로 맥락을 재생성하고 새 학습의 영향을 제한하는가

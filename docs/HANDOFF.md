@@ -1,3 +1,9 @@
+> **2027-01-02 · Q3 Collective 국소학습 범위 정정** · [중간점검과 코드 근거](../experiments/bioF7Q3Collective/process/trace/release/LOCALITY.md) · [실행 계측](../experiments/bioF7Q3Collective/process/trace/release/audit.csv)
+
+처음의 기저 학습과 휴식 재생에 한 단계 출력 오차 역전파가 있다. 기본 검증 시드 69101에서 초기 125/138회, 휴식 75/110회에 이 항이 앞단 갱신값을 바꿨다. 후속 읽기 학습에서는 기저 학습 함수를 부르지 않지만 관측과 출력 경쟁, 블록 안의 공유 정규화가 있다. 두 검증 시드의 계측 결과는 기존 실행의 출력 CSV와 각각 일치했다. 시간 전체로의 역전파는 발견하지 못했다. 과거 순서가 읽기와 쓰기를 바꾼다는 결과는 이 방식으로 형성한 기저 위에서 확인했다. 처음부터 역방향 오차 없이 같은 기능이 생기는지는 미검증이다.
+
+---
+
 > **2027-01-02 · Q3 위치 유지 없는 학습과 연산** · [통합 결과와 수식](../experiments/bioF7Q3Collective/process/trace/release/README.md) · [코드와 재현](../experiments/bioF7Q3Collective/process/trace/release/REPRODUCE.md) · [장기 미해결](../experiments/bioF7Q3Collective/process/trace/roles/OPEN.md)
 
 ### 같은 상태로 합류한 두 경험이 서로 다른 결과를 학습하는 조건
