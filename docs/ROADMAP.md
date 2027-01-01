@@ -1,3 +1,13 @@
+> **2027-01-02 · Q3 위치 유지 없는 학습과 연산** · [통합 결과와 수식](../experiments/bioF7Q3Collective/process/trace/release/README.md) · [코드와 재현](../experiments/bioF7Q3Collective/process/trace/release/REPRODUCE.md) · [장기 미해결](../experiments/bioF7Q3Collective/process/trace/roles/OPEN.md)
+
+### 과거 관계가 스스로 맥락을 재생성하고 새 학습의 영향을 제한하는가
+
+1. 같은 한 블록에서 짧은 경로 정보가 읽기와 쓰기를 각각 바꾸는 현상을 확인했다. 같은 연산이 반복되면 전하 차이가 단계마다 반감했다. 장기 과제에서 자기 출력 재입력은 과거 관계에 따라 상태를 유지하거나 답이 교대하거나 구별이 사라졌다. 정렬을 주지 않은 주 조건과 한쪽 예외만을 쓰는 과제는 기준 미달이다.
+2. 다음에는 공통 질문과 특정 응답 대응을 미리 유리하게 정하지 않은 경험 흐름을 우선한다. 여러 과거의 관계가 필요할 때만 맥락을 재생성해 이전 경험의 후속 연산을 살리고, 새 관측이 관련된 곳에만 남으며, 외부 판단에도 도움이 되는지를 하나의 과제로 평가한다. 인위적 위치 유지, 최근 입력 표, 동적 상태 유지, 같은 정보량의 디지털 대조를 함께 둔다.
+3. 총 내부 동작 수, 신호 이동, 누설과 잡음, 학습 노출을 포함해 비교한다. 한 비트를 유지하면 충분한 합성 과제의 높은 성공률을 회로 우위로 해석하지 않는다. 기억·전달·보호·수용 및 합산·차분 역할의 자율 분화는 계속 장기 핵심 미해결로 둔다.
+
+---
+
 > **2027-01-02 · Q3 공통 관계와 늦은 분기** · [통합 결과](../experiments/bioF7Q3Collective/process/trace/common/README.md) · [코드와 재현](../experiments/bioF7Q3Collective/process/trace/common/REPRODUCE.md) · [역할 분화 미해결](../experiments/bioF7Q3Collective/process/trace/roles/OPEN.md)
 
 ### 위치 유지가 담당하던 기능을 경험의 과정이 맡을 수 있는가
