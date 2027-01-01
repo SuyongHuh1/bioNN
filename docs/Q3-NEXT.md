@@ -1,5 +1,7 @@
 # Q3의 다음 (2026-12-30)
 
+> **2027-01-01 · Q3 별도 후보** [대화 기록과 회복·누적 실험](../experiments/bioF7Q3Collective/) · [반복 상한과 시간 한계](../experiments/bioF7Q3Collective/timing.md). 기존 본선 유지. 다음은 집단이 섞인 예외에서 오발 검증.
+
 [기여점](CONTRIBUTIONS.md) · [총 스펙](../experiments/bioF7Q3Spec/) · [실험 지도](MAP.md). L18과 Org 계열의 다음 작업은 [NEXT](NEXT.md)와 [PROMPT](PROMPT.md)에 따로 있다.
 
 ## 새 세션을 여는 말
