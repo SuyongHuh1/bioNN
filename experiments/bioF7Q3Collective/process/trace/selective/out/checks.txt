@@ -1,0 +1,19 @@
+L 0 one pass False
+L 0 two pass False
+L 1 one pass False
+L 1 two pass False
+L 2 one pass False
+L 2 two pass False
+T 0 one pass False
+T 0 two pass False
+T 1 one pass False
+T 1 two pass False
+T 2 one pass False
+T 2 two pass False
+maximum transfer, ratio errors and ties: 5.0364167581e-07 7.2335462853e-07 0
+positive overlap minimum 0.30106158659
+9e0b26bdce225f15283a2c200616d49c2163be473bae13860c4d76b6cb2bea4a  dev.csv
+cdc11cbcf813828aba6c8b7298bfa6ffa7ce6db193e3d28c9c614311af6a485b  test.csv
+56a3f44e89c24f7b3f347605817c858b281a3de1b9cb304887228a6033363af0  means.csv
+0ae9c827816be807dd15f1b3a809ffaefa4a4a5d948d1365507f26c53b3279f7  intervals.csv
+c7a5a3f15fbcf65a7003653dcbf1947fa60ad7c11898c57dcf9b1779d30e6f3e  primary.csv
