@@ -1,4 +1,5 @@
 # 공유 세포의 잔류 전하와 과정 기억
+[후속 실험 · 연결 수를 유지한 합과 차 읽기](split/README.md)
 [후속 실험 · 잔류 전하와 읽기 연결의 분리 진단](carry/README.md)
 [후속 실험 · 공통 관계의 전이와 자리올림](abstractA/README.md)
 [후속 실험 · 재생 정보량과 경로 순서 1비트](replay/README.md)
