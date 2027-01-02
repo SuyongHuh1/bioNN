@@ -1,0 +1,6 @@
+traceExact and count matches 1024
+passes vs strat {'both': False, 'clock': True, 'grid': True, 'iid': True}
+f3048f465dd00be792f22574ec97b66a356f9c6ad1cfde63c246edd3ac4bad2b  tm-dev.csv
+725dfcc3ec4027e76d4553a92bced18c307b99402090b63174b5953abaddcede  tm-test.csv
+694b46661f84e0382963eaf7ba01ae8a83a90f0d281e253d550c40e6f2c83976  tm-means.csv
+794754488cb3190e54a09dbc741b183c92cd1530abb05df1ee18769156d28a28  tm-effects.csv
