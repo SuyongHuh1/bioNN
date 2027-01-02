@@ -1,0 +1,21 @@
+test.csv 2a4c2e19d7fc6fd2674101c3b08baf33c3164e917967ffbcb607d6194d0a0256
+dev fixed max range and individual count 3.3527612686e-07 13
+test fixed max range and individual count 4.768371582e-07 14
+d 0 paired 2-step chain joint by separated or not
+   size  <lambda_0>
+p                  
+1   142           0
+2   102           0
+3    12          12
+d 1 paired 2-step chain joint by separated or not
+   size  <lambda_0>
+p                  
+1   188           0
+2    67           0
+3     1           1
+5e3459068b241afc3b77f7e6d3d1589b2dab586a07d664b2bbb3d7b353eac3f4  dev.csv
+2a4c2e19d7fc6fd2674101c3b08baf33c3164e917967ffbcb607d6194d0a0256  test.csv
+d34417b6f2800c9fe777adf63297b552a2a3e4c8faa9e049dcff33d440cb517a  means.csv
+f374e6d5032cb2e527cb99e84efdfcfa59e1eb096d5cbee390df435e4ca3cd49  primary.csv
+ff4a2f4734de523bc378ee543ec9e7c290a74bda2341a19a26babecca404ace4  contact.csv
+c244ab953fb7f719a3948332d093302a3df7c3773c21844ab0faeb6a1d742d7f  bank.csv
