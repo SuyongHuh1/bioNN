@@ -55,7 +55,7 @@ def main(out):
     csv(e,out/'effects.csv')
     raw=z.query('reps==24').copy()
     raw['flag']=raw['first'].gt(0).astype(int)+2*raw['tail'].eq(128)+4*raw.anySep
-    csv(raw.pivot(index=['seed','d','mix'],columns='law',values='flag').reset_index(),out/'flags.csv')
+    csv(raw.pivot(index=['seed','d','mix'],columns='law',values='flag').add_prefix('f_').reset_index(),out/'flags.csv')
     print('prediction minimum',s.prediction.min(),'eligible strata',s.eligible.gt(0).sum())
     print('min bias lower',e.query("metric=='lateSep' and mix in ['noBA','noAB']").lo.min())
     print('min burst variance lower',e.query("metric=='sq'").lo.min())
