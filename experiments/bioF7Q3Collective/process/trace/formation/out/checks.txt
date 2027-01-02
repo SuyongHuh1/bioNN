@@ -1,0 +1,18 @@
+dev.csv f1205639eb4cc976024fe06e8d69f9d46fe9a8f2af229fdddd76b8abd08a4f7a
+test.csv f8f2cd4b8de4896ba4be5c18098c2faddbfca8759c22529ab8aa662008acc995
+dev max linear relation error 1.1175870895e-08
+test max linear relation error 2.9802322388e-08
+d 0 N 256 min paired lower 0.96875 primary pass True
+crossing counts {'cases': 9216, 'hits': 9192, 'AB': 3072, 'BA': 0, 'AA': 3072, 'k14': 0, 'k15': 0, 'k16': 1500, 'k17': 4644, 'k18': 0, 'k19': 0}
+time pass True
+donor vs recipient 1939 81 of 3072
+d 1 N 256 min paired lower 0.96875 primary pass True
+crossing counts {'cases': 9216, 'hits': 9180, 'AB': 3072, 'BA': 0, 'AA': 3072, 'k14': 0, 'k15': 0, 'k16': 1488, 'k17': 4656, 'k18': 0, 'k19': 0}
+time pass True
+donor vs recipient 1939 81 of 3072
+f1205639eb4cc976024fe06e8d69f9d46fe9a8f2af229fdddd76b8abd08a4f7a  dev.csv
+f8f2cd4b8de4896ba4be5c18098c2faddbfca8759c22529ab8aa662008acc995  test.csv
+d6e267146d258f070d0cd5c9ff1c46000e79ef6229cc7145d7415f09517cfba4  means.csv
+e47b340411eb7abe1b635375bae0e439430f5f44ade234297de912def2d054a5  live.csv
+fc0dbf7302a6f6791a2e8bb4e9c3413058ec3e591210ef3017e2b41b2ec58039  paired.csv
+83ef96bf8b23f4d71a961b43c7c75104d924da1aae33967e068aaa44eb33197b  effects.csv
