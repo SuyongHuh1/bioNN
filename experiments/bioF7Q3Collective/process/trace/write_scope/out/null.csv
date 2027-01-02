@@ -1,0 +1,13 @@
+env,mode,links
+both,flat,0
+both,passive,0.00379774306
+both,tag,0.0199652778
+clock,flat,0.00401475694
+clock,passive,0.405815972
+clock,tag,0.00173611111
+grid,flat,0
+grid,passive,0.000108506944
+grid,tag,0.069390191
+iid,flat,0
+iid,passive,0.000217013889
+iid,tag,0.154730903

@@ -1,0 +1,15 @@
+primary write True
+passive vs flat True
+physical timing True
+native absolute passes by mode
+event 0 4
+flat 0 40
+passive 4 40
+perm 0 4
+tag 0 40
+7c18d9db5e9ccc5e2a217888704c135ccc119d48acd25026bca76b31424c6e8b  dev.csv
+ebf79a777d8e2b9f3a96fb49dfef3fc6d8d654f23902a56a02d38ee900c45096  test.csv
+c9f75532faccbb6d492ece19a687991787d6b8664aa001683f6c8cf494c1ae22  means.csv
+5af32c5dd5833b1c8deb2bb94599ffddf2184c9b3573292626f00f31ab04d396  null.csv
+93c44703b8314d5d6c48751e370a3e019de570a2b6ec065a9c14d62429f153be  paired.csv
+f44fbb8f388ffede7708da4de5ccefd847ca8b81480aac984a403d477783161c  effects.csv

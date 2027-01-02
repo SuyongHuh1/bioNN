@@ -1,3 +1,9 @@
+> **2027-01-02 · Q3 · 읽기와 쓰기 분리** · [시간 판별과 보완 결과](../experiments/bioF7Q3Collective/process/trace/alignment/README.md) · [쓰기 위치와 감쇠 흔적](../experiments/bioF7Q3Collective/process/trace/write_scope/README.md) · [계산](../experiments/bioF7Q3Collective/process/trace/write_scope/math.md) · [맥락과 외부 제어](../experiments/bioF7Q3Collective/process/trace/write_scope/context.md) · [재현](../experiments/bioF7Q3Collective/process/trace/write_scope/REPRODUCE.md)
+>
+> 등록 d55d4e5, 이전 보완 집계 ed9be9c. 과거의 관계로 읽기를 유지한 채 새 관측 6회에서만 쓰기 위치를 바꿨다. 독립 균등 방문의 평균 연산은 원래 75.37%, 같은 수의 이웃 열 교환 33.32%, 자기만 쓰기 75.59%였다. 완주는 각 18, 0, 18/256이다. 이웃이 원천의 열을 읽을 수 있으므로 이웃 쓰기 자체가 필수라는 증거는 없다. 수동 감쇠는 대표 규칙 조건 255/256, 독립 불규칙 0/256이다. 두 실패 조합도 미해결이다.
+>
+> 다음은 같은 첫 관측 뒤 공통 전환과 개별 예외를 구별할 단서가 들어오는 시점을 나눠 평가하는 것이다. 과거 학습부터 자기 쓰기만 허용하는 대조를 포함한다. 아직 미등록이다. [역할의 자율 분화](../experiments/bioF7Q3Collective/process/trace/roles/OPEN.md), 읽기·전달·보호·수용의 형성, 장기 보존은 미해결이다. 다른 갈래의 진행 기준은 유지한다.
+
 > **2027-01-02 · 첫 장치 변경 · 앞선 연결의 흔적과 뒤이은 국소 쓰기** · [결론과 그림](../experiments/bioF7Q3Collective/process/trace/coupled/README.md) · [증명](../experiments/bioF7Q3Collective/process/trace/coupled/math.md) · [관측 상한](../experiments/bioF7Q3Collective/process/trace/coupled/bayes.md) · [실행](../experiments/bioF7Q3Collective/process/trace/coupled/REPRODUCE.md)
 
 1. **관계 형성의 시간 범위와 쓰기 크기를 분리했다.** 개별 전용 접점 표지와 후속 G 쓰기를 결합한 pulse는 56개 층에서 절대선 통과 0개다. 검출 시점의 조건부 기여가 있으나 모든 회로에 검출기를 추가할 근거는 부족하다. 기존 장치와 짧은 표지 대조 tag를 보존한다.
