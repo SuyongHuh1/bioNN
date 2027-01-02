@@ -1,0 +1,17 @@
+width-dev.csv 59f004348ca4f255d26c14173a49ecf158e8ea4995a6021de315acac8434a9a5
+width-test.csv 8493699c112fe25c0d648d49885ce4ac753fb920298d06a672fd200975eb4776
+width-dev.csv max formula error 1.0203264755e-06 eligible source rows 26208
+width-test.csv max formula error 1.0873807759e-06 eligible source rows 1673490
+d 0 observed >=80% [6, 7, 8, 9, 10] exact True
+prior 8 pass including controls True
+bank 8 separated/behavior/recovered 10 10 10
+tied 8 behavior 0
+d 1 observed >=80% [6, 7, 8, 9, 10] exact True
+prior 8 pass including controls True
+bank 8 separated/behavior/recovered 1 1 1
+tied 8 behavior 0
+59f004348ca4f255d26c14173a49ecf158e8ea4995a6021de315acac8434a9a5  width-dev.csv
+8493699c112fe25c0d648d49885ce4ac753fb920298d06a672fd200975eb4776  width-test.csv
+04d18e299e81c5dc8d1dfc4440185662e6854293b90bb128d7d7fb09b6c5580d  width-means.csv
+0453983b70f98e4ad3dcec44ea28e411dcd3642218503397efab209bdf2e7aab  width-effects.csv
+a52df226e5f7cf579e71b1a5e7bb7bb1a6a285d74329e7059317aa78c5272285  width-primary.csv
