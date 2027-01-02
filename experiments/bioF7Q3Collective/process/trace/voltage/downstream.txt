@@ -1,0 +1,18 @@
+Separate G directly trained with both settled phase-1 F copies. Descriptive only.
+cell phase d N% AB% total% both worlds right, full /256
+P 1 0 82.1777 50.5127 61.0677 2.4414 0
+P 1 3 81.4453 50.5371 60.8398 2.3438 0
+P 2 0 81.6406 50.3906 60.8073 3.3691 0
+P 2 3 80.9082 50.3906 60.5632 3.2227 0
+P both phases both lengths all points 0
+T 1 0 81.6406 50.0 60.5469 0.0 0
+T 1 3 81.543 50.0 60.5143 0.0 0
+T 2 0 81.6406 50.0 60.5469 0.0 0
+T 2 3 81.543 50.0 60.5143 0.0 0
+T both phases both lengths all points 0
+P offline classifier using labels including test, one/both phases
+1e-06 256 234
+0.0001 193 128
+0.001 2 1
+medians 0.00018942437845 9.9765275745e-05
+verified matched distances 16384 max error < 1e-9

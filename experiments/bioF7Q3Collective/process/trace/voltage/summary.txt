@@ -1,0 +1,92 @@
+N 256 failures 0 all counts include both starts, phases, h and d as applicable
+physical T P 0 256 P pct Wilson 100.0000 98.5216 100.0000 delta pp CI 100.0000 100.0000 100.0000 gain loss 256 0
+pass True
+function T P 0 0 P pct Wilson 0.0000 0.0000 1.4784 delta pp CI 0.0000 0.0000 0.0000 gain loss 0 0
+pass False
+balanced T P 0 0 P pct Wilson 0.0000 0.0000 1.4784 delta pp CI 0.0000 0.0000 0.0000 gain loss 0 0
+
+G flip opposite targets. Conditions repeat within seed.
+T clamp n 8192 post write over eps 0 first step / post / write min median max
+postStep 0.0 0.0 0.0
+post 0.0 0.0 0.0
+write 0.0 0.0 0.0
+active mean 0.0 G changes correct opposite full joint | balanced analog 0 0 0 0 0 0 0 0 0 0
+unclamped rows, both G right, equal F subset, equal F write>eps, equal F G change, equal F both right 4096 3117 128 0 0 0
+joint actual F and G correct under native outputs 3117
+P clamp n 8192 post write over eps 8192 first step / post / write min median max
+postStep 0.0885559023 0.3996098469 0.8417672835
+post 0.0529179135 0.2563953918 0.6703295332
+write 0.0023386635 0.0113311831 0.0296246597
+active mean 15.3262 G changes correct opposite full joint | balanced analog 183 93 90 93 91 560 260 300 260 258
+unclamped rows, both G right, equal F subset, equal F write>eps, equal F G change, equal F both right 4096 3243 128 128 2 1
+joint actual F and G correct under native outputs 3242
+signed mean unadjusted seed CI 0.000366211 -0.00378418 0.004516602
+bSigned mean unadjusted seed CI -0.004882812 -0.016113281 0.006103516
+scoreGap mean unadjusted seed CI 0.000124201 -6.0659e-05 0.000313531
+bGap mean unadjusted seed CI 5.39e-06 -0.0006328 0.00065386
+phase 1 clamps changed right wrong 4096 98 50 48
+phase 2 clamps changed right wrong 4096 85 43 42
+
+G order opposite targets. Conditions repeat within seed.
+physical T P 0 256 P pct Wilson 100.0000 98.5216 100.0000 delta pp CI 100.0000 100.0000 100.0000 gain loss 256 0
+function T P 0 0 P pct Wilson 0.0000 0.0000 1.4784 delta pp CI 0.0000 0.0000 0.0000 gain loss 0 0
+balanced T P 0 0 P pct Wilson 0.0000 0.0000 1.4784 delta pp CI 0.0000 0.0000 0.0000 gain loss 0 0
+T clamp n 16384 post write over eps 0 first step / post / write min median max
+postStep 0.0 0.0 0.0
+post 0.0 0.0 0.0
+write 0.0 0.0 0.0
+active mean 0.0 G changes correct opposite full joint | balanced analog 0 0 0 0 0 0 0 0 0 0
+unclamped rows, both G right, equal F subset, equal F write>eps, equal F G change, equal F both right 8192 326 5331 0 0 0
+joint actual F and G correct under native outputs 326
+P clamp n 16384 post write over eps 16384 first step / post / write min median max
+postStep 0.0103434017 0.2548198925 0.7427880962
+post 0.0060963667 0.1787050104 0.5828293102
+write 0.0002694245 0.0078977203 0.0257576599
+active mean 11.8911 G changes correct opposite full joint | balanced analog 289 144 145 144 8 849 464 385 464 25
+unclamped rows, both G right, equal F subset, equal F write>eps, equal F G change, equal F both right 8192 397 5331 5331 113 60
+joint actual F and G correct under native outputs 337
+signed mean unadjusted seed CI -6.1035e-05 -0.00390625 0.003662109
+bSigned mean unadjusted seed CI 0.004821777 -0.002319336 0.012023926
+scoreGap mean unadjusted seed CI -0.000150616 -0.003248979 0.002954839
+bGap mean unadjusted seed CI 0.006748038 0.001462122 0.012146088
+phase 1 clamps changed right wrong 8192 156 79 77
+phase 2 clamps changed right wrong 8192 133 65 68
+
+F. All short queries use d=0,3. Long requires d=7,8,9. Joint requires preserved singles and all omitted queries.
+
+ flip
+short T P 219 219 P pct Wilson 85.5469 80.7138 89.3289 delta pp CI 0.0000 0.0000 0.0000 gain loss 0 0
+long T P 38 38 P pct Wilson 14.8438 11.0095 19.7175 delta pp CI 0.0000 0.0000 0.0000 gain loss 0 0
+held T P 0 0 P pct Wilson 0.0000 0.0000 1.4784 delta pp CI 0.0000 0.0000 0.0000 gain loss 0 0
+joint T P 0 0 P pct Wilson 0.0000 0.0000 1.4784 delta pp CI 0.0000 0.0000 0.0000 gain loss 0 0
+slot single T P delta pp CI 98.7061 98.7061 0.0000 0.0000 0.0000
+slot single T P delta pp CI 85.9049 85.9049 0.0000 0.0000 0.0000
+slot single T P delta pp CI 76.9897 76.9897 0.0000 0.0000 0.0000
+slot out T P delta pp CI 38.7756 38.7756 0.0000 0.0000 0.0000
+slot rest T P delta pp CI 69.7489 69.7489 0.0000 0.0000 0.0000
+
+ set
+short T P 255 255 P pct Wilson 99.6094 97.8209 99.9310 delta pp CI 0.0000 0.0000 0.0000 gain loss 0 0
+long T P 138 138 P pct Wilson 53.9062 47.7874 59.9096 delta pp CI 0.0000 0.0000 0.0000 gain loss 0 0
+held T P 8 8 P pct Wilson 3.1250 1.5918 6.0442 delta pp CI 0.0000 0.0000 0.0000 gain loss 0 0
+joint T P 8 8 P pct Wilson 3.1250 1.5918 6.0442 delta pp CI 0.0000 0.0000 0.0000 gain loss 0 0
+slot single T P delta pp CI 99.9959 99.9959 0.0000 0.0000 0.0000
+slot single T P delta pp CI 97.6291 97.6291 0.0000 0.0000 0.0000
+slot single T P delta pp CI 99.7701 99.7701 0.0000 0.0000 0.0000
+slot out T P delta pp CI 91.2720 91.2720 0.0000 0.0000 0.0000
+slot rest T P delta pp CI 99.8383 99.8383 0.0000 0.0000 0.0000
+
+ order
+short T P 228 228 P pct Wilson 89.0625 84.6464 92.3236 delta pp CI 0.0000 0.0000 0.0000 gain loss 0 0
+long T P 44 44 P pct Wilson 17.1875 13.0598 22.2854 delta pp CI 0.0000 0.0000 0.0000 gain loss 0 0
+held T P 0 0 P pct Wilson 0.0000 0.0000 1.4784 delta pp CI 0.0000 0.0000 0.0000 gain loss 0 0
+joint T P 0 0 P pct Wilson 0.0000 0.0000 1.4784 delta pp CI 0.0000 0.0000 0.0000 gain loss 0 0
+slot single T P delta pp CI 99.1496 99.1496 0.0000 0.0000 0.0000
+slot single T P delta pp CI 87.1989 87.1989 0.0000 0.0000 0.0000
+slot single T P delta pp CI 74.3978 74.3978 0.0000 0.0000 0.0000
+slot out T P delta pp CI 38.4094 38.4094 0.0000 0.0000 0.0000
+slot rest T P delta pp CI 86.6943 86.6943 0.0000 0.0000 0.0000
+P peak/worst 1.965166926384 1.382383157536
+T peak/worst 1.965166926384 1.385723420285
+rows with any differing F success counts 0 66560
+No F difference is inferred solely from a tie in aggregated success counts.

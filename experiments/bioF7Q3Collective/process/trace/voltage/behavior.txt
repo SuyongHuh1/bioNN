@@ -1,0 +1,26 @@
+flip
+P F joint correct, then G direction with forced outputs
+fOK 0 256 2 1 2 15
+fOK 1 7936 91 89 258 285
+quartile of forced write difference, G changed, correct, wrong
+0 2048 11 6 5
+1 2048 31 17 14
+2 2048 55 31 24
+3 2048 86 39 47
+unforced pair T P %, delta pp descriptive paired CI 76.0986 79.1504 3.0518 2.0508 4.1016
+unforced nativeRight T P %, delta pp descriptive paired CI 76.0986 79.1748 3.0762 2.0752 4.126
+natural F both outputs correct, G both first choices correct in every pair (N not required)
+{'P': 114, 'T': 107}
+order
+P F joint correct, then G direction with forced outputs
+fOK 0 15422 136 130 439 370
+fOK 1 962 8 15 25 15
+quartile of forced write difference, G changed, correct, wrong
+0 4096 20 12 8
+1 4096 57 29 28
+2 4096 67 29 38
+3 4096 145 74 71
+unforced pair T P %, delta pp descriptive paired CI 3.9795 4.1138 0.1343 0.0244 0.2563
+unforced nativeRight T P %, delta pp descriptive paired CI 3.9795 4.8462 0.8667 0.5371 1.2207
+natural F both outputs correct, G both first choices correct in every pair (N not required)
+{'P': 0, 'T': 0}

@@ -1,3 +1,9 @@
+> **2027-01-02 · Q3 P · [판독 접점에 따른 전하 누설](../experiments/bioF7Q3Collective/process/trace/voltage/README.md)** · [연구 정의](PROCESS-MEMORY.md) · [수식](../experiments/bioF7Q3Collective/process/trace/voltage/math.md) · [생물학](../experiments/bioF7Q3Collective/process/trace/voltage/biology.md) · [재현](../experiments/bioF7Q3Collective/process/trace/voltage/REPRODUCE.md)
+>
+> 접점 하나를 각 자기 전하의 누설에도 사용했다. 같은 경로에서 사건의 의미를 다르게 배운 두 회로가 같은 기호를 내도록 해도 G 전하와 첫 갱신이 달라졌다. 한 사건 반전에서 P 256/256, T 0/256이다. 네 후보 점수를 유지하고 누설 접점만 맞바꾸면 후속 전하도 따라갔다. 하지만 G 선택의 정답 방향 93건, 반대 90건으로 기능 기준은 0/256이다. P는 전달 경로를 입증한 변형으로만 남기고 T를 유지한다.
+>
+> 이번 일정에서는 F 전에 추가 누설에 쓰이는 양의 접점이 없었다. 첫 판단과 미경험 조합 성과도 그대로였다. 다음에는 실제 사건이 진행되는 동안 어떤 접점이 바뀌고 뒤의 사건에 다시 쓰이는지 확인한다. 전달 크기와 올바른 방향을 구분하고 기존 기억·긴 구간·미경험 조합·연산 비용을 함께 본다. 세포의 전이가 경험의 순서를 따라 자율적으로 조직됐다는 주장은 보류한다. 아래는 앞선 기록이다.
+
 > **2027-01-02 · Q3 T · [보지 않은 연속 사건과 같은 출력 아래의 학습](../experiments/bioF7Q3Collective/process/trace/sequence/README.md)** · [연구 정의](PROCESS-MEMORY.md) · [수식](../experiments/bioF7Q3Collective/process/trace/sequence/math.md) · [생물학](../experiments/bioF7Q3Collective/process/trace/sequence/biology.md) · [재현](../experiments/bioF7Q3Collective/process/trace/sequence/REPRODUCE.md)
 >
 > 기존 세포 구조와 전하 48개, 국소학습을 유지했다. 한 기 61,440회 중 절반을 두 사건 네 조합 중 세 가지로 바꾸고 같은 배열을 두 기 내내 뺐다. 새 256개에서 남은 배열과 한 사건을 함께 통과한 수는 반전 0, 덮어쓰기 2, 순서 0이다. 같은 한 사건 관측을 유지하고 연속 사건 쓰기를 추가하면 반전에서 본 조합 +13.93%p, 미경험 조합 −16.32%p, 기존 한 사건 −17.41%p다. 판독 여유의 상한, 새 배열의 반대 답도 가능한 해와 간섭을 구분한다. 한 사건 관계의 이전 성과는 유지하되 연속한 갱신으로 확대하지 않는다.
