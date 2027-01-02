@@ -1,0 +1,21 @@
+T d=0,3. Phase 3 is scrambled. Mean over starts and lengths within seed.
+flip 1 N,keep,modify,F% 78.613281 76.269531 47.412109 67.431641 all-six rows 30 1024
+mean C, positive seeds 0.80118245 256
+flip 2 N,keep,modify,F% 77.929688 63.28125 42.138672 61.116536 all-six rows 1 1024
+mean C, positive seeds 0.24424913 256
+flip 3 N,keep,modify,F% 77.978516 53.90625 33.837891 55.240885 all-six rows 0 1024
+mean C, positive seeds -0.55757328 0
+contrast paired difference mean +/0/- 0.80182241 256 0 0
+pct paired difference mean +/0/- 5.87565104 139 101 16
+set 1 N,keep,modify,F% 99.462891 97.729492 97.631836 98.27474 all-six rows 1881 2048
+set 2 N,keep,modify,F% 99.609375 95.874023 94.238281 96.573893 all-six rows 1707 2048
+set 3 N,keep,modify,F% 95.263672 76.68457 64.990234 78.979492 all-six rows 99 2048
+pct paired difference mean +/0/- 17.59440104 256 0 0
+Flip oracle over 12 states. Both worlds must have verified margin > 1e-4.
+arm passes lower-world margin q0 q50 q100, median/max ||delta||2
+T 256 0.0027034823 0.011566734 0.023309204 0.23572627 0.38917341
+A 256 0.0013102717 0.0098028467 0.020931819 0.17778175 0.35310116
+S 250 2.751458e-05 0.00064167541 0.00078551356 0.044695948 0.060854299
+L analytic upper bound only, 0 above threshold, median and max delta 1.0329204e-07 2.2310421e-07
+R analytic upper bound only, 0 above threshold, median and max delta 1.94728e-07 5.3312007e-07
+W 256 0.0024608568 0.012052208 0.034261625 0.24482114 0.51138986

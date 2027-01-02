@@ -1,0 +1,16 @@
+N 256. Schedule 0 is fixed d=0 at 1x. Shuffled replaces phase 2 only.
+task schedule F FG FD scrambledF scrambledFG F(d0) F(d3) phase1F phase2F bad | %N keep modify totalF
+set 1 113 46 0 0 0 141 139 175 145 0 | 99.573 97.046 96.021 97.546
+set 16 254 108 0 0 0 255 254 256 254 0 | 100.0 100.0 99.963 99.988
+set 0 11 4 0 0 0 176 13 29 19 0 | 97.681 91.833 89.075 92.863
+set 16 vs 1 F gained lost 141 0
+set 16 vs 1 FG gained lost 62 0
+set 0 vs 1 F gained lost 2 104
+set 0 vs 1 FG gained lost 0 42
+flip 1 0 0 0 0 0 0 0 1 0 0 | 79.614 70.142 45.679 65.145
+flip 16 220 92 0 0 0 228 221 239 222 0 | 99.146 98.56 97.266 98.324
+flip 0 0 0 0 0 0 0 0 0 0 0 | 81.372 71.436 45.142 65.983
+flip 16 vs 1 F gained lost 220 0
+flip 16 vs 1 FG gained lost 92 0
+flip 0 vs 1 F gained lost 0 0
+flip 0 vs 1 FG gained lost 0 0
