@@ -1,3 +1,9 @@
+> **2027-01-02 · Q3 · [세포 간 교차결합과 시간 전이](../experiments/bioF7Q3Collective/process/trace/recurrence/README.md)** · [연구 기준](PROCESS-MEMORY.md) · [수식과 반례](../experiments/bioF7Q3Collective/process/trace/recurrence/math.md) · [뇌 근거](../experiments/bioF7Q3Collective/process/trace/recurrence/biology.md) · [재현](../experiments/bioF7Q3Collective/process/trace/recurrence/REPRODUCE.md)
+>
+> 기존 48개 전하와 국소학습에 고정 교차선 48개를 더한 R을 시험했다. 과정에서 생긴 전하 차이가 이후 선택과 쓰기 방향을 바꿨다. noBA·noAB 포함 네 묶음에서 가운데 이력 구분은 256/256, d=8에 맞춰 배운 전체 판정은 218/256이다. d=0은 정상 F·G 256/256이지만 전하 제거 대조를 포함하면 167/256으로 비열등성에 미달했다. d=0만 학습한 같은 판독의 7·8·9 동시 성공은 0/256이다. 길이별로 다시 학습한 결과와 혼동하지 않는다. **통합 보류, L 유지.**
+>
+> 다음은 같은 집단에서 시간에 따라 움직이는 활동과 안정된 판독 방향이 함께 생기는 조건이다. 추가 상태 없이 단일 회전율 가정을 먼저 검토한다. 교차선은 설계자가 정했고, 역할 분화·단독 경험 보존·경험에 따른 배선은 미해결이다. 후속 미등록. 아래 기록은 각 실험 시점의 판단이다.
+
 > **2027-01-02 · Q3 · [같은 답 이후 연산과 학습](../experiments/bioF7Q3Collective/process/trace/through/README.md)** · [연구 기준](PROCESS-MEMORY.md) · [수학](../experiments/bioF7Q3Collective/process/trace/through/math.md) · [뇌 근거](../experiments/bioF7Q3Collective/process/trace/through/biology.md) · [재현](../experiments/bioF7Q3Collective/process/trace/through/REPRODUCE.md)
 >
 > 기존 L의 공통 답 직후 전하만 교환하면 다음 연산이 반전됐고, 쓰기 때만 교환하면 다시 인출할 때 수정 대상이 반전됐다. 256시드 중 등록 전체 247, 첫·끝 일치 두 시험 모두 102. 양측 짝이 일정하면 G 총 128회에 256/256, 단독·짝 교란은 0/256이다. 한 누설률과 한 단계 선형 읽기에서는 세 이력 중 가운데만 따로 분리할 수 없다. 과제의 명령·관측·반복은 외부 제공이고 전체 자동정렬은 미결이다. 다음은 같은 세포의 다단계 상호작용이 이 한계를 넘는지 검토한다. 아직 미등록이다. 아래는 앞선 시점의 기록이다.

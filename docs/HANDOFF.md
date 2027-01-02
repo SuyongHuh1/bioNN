@@ -2,6 +2,13 @@
 >
 > 뇌를 본뜬 국소 상호작용으로 기억이 경험의 프로세스에 맞게 자동정렬되고, 그 흐름에서 생긴 맥락이 기억 구조와 활동을 통해 다음 사고와 학습에 직접 쓰이는가를 검증한다. 직전 점검은 쓰기 이동에 범위를 좁혔다. 아래의 점검 결과와 실패는 보존하고 연구 질문과 순서는 이 문서 맨 위의 기준으로 바로잡는다.
 >
+
+> **2027-01-02 · Q3 · [세포 간 교차결합과 시간 전이](../experiments/bioF7Q3Collective/process/trace/recurrence/README.md)** · [연구 기준](PROCESS-MEMORY.md) · [수식과 반례](../experiments/bioF7Q3Collective/process/trace/recurrence/math.md) · [뇌 근거](../experiments/bioF7Q3Collective/process/trace/recurrence/biology.md) · [재현](../experiments/bioF7Q3Collective/process/trace/recurrence/REPRODUCE.md)
+>
+> 기존 48개 전하와 국소학습에 고정 교차선 48개를 더한 R을 시험했다. 과정에서 생긴 전하 차이가 이후 선택과 쓰기 방향을 바꿨다. noBA·noAB 포함 네 묶음에서 가운데 이력 구분은 256/256, d=8에 맞춰 배운 전체 판정은 218/256이다. d=0은 정상 F·G 256/256이지만 전하 제거 대조를 포함하면 167/256으로 비열등성에 미달했다. d=0만 학습한 같은 판독의 7·8·9 동시 성공은 0/256이다. 길이별로 다시 학습한 결과와 혼동하지 않는다. **통합 보류, L 유지.**
+>
+> 다음은 같은 집단에서 시간에 따라 움직이는 활동과 안정된 판독 방향이 함께 생기는 조건이다. 추가 상태 없이 단일 회전율 가정을 먼저 검토한다. 교차선은 설계자가 정했고, 역할 분화·단독 경험 보존·경험에 따른 배선은 미해결이다. 후속 미등록. 아래 기록은 각 실험 시점의 판단이다.
+
 > [기존 국소 L의 재현과 분기 전후 개입](../experiments/bioF7Q3Collective/process/trace/causal_audit/README.md)에서 d=0,1 각각 128/128은 학습된 F 읽기 연결의 이식과 직전 전하 교환에 따라 분기가 뒤집혔다. 직후 전하를 지워도 다음 연산이 맞았다. 다음 질문은 즉시 답이 같은데도 뒤 연산이 달라져야 할 때 무엇이 직접 전달되는가다. 실험 설계 단계다. [Self](../experiments/bioF7Q3Collective/process/trace/structure/self/README.md)는 편중 방문에서 실패했고 기본 회로로 채택하지 않았다. L/Org 별도 분기의 보류 조건은 그대로다.
 
 > **2027-01-02 · Q3 · [같은 답 이후 연산과 학습](../experiments/bioF7Q3Collective/process/trace/through/README.md)** · [연구 기준](PROCESS-MEMORY.md) · [수학](../experiments/bioF7Q3Collective/process/trace/through/math.md) · [뇌 근거](../experiments/bioF7Q3Collective/process/trace/through/biology.md) · [재현](../experiments/bioF7Q3Collective/process/trace/through/REPRODUCE.md)
