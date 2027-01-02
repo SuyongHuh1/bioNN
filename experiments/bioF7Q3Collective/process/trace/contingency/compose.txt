@@ -1,0 +1,10 @@
+T flip, 512 seeds. Minimum margin across both assignments.
+one min/median/max 0.0015354551 0.011740192 0.0254936
+one > 1e-06 all 512 of 512 among F 444 of 444
+one > 0.0001 all 512 of 512 among F 444 of 444
+one > 0.001 all 512 of 512 among F 444 of 444
+combined min/median/max 0 0.00087128482 0.0050407105
+combined > 1e-06 all 511 of 512 among F 443 of 444
+combined > 0.0001 all 488 of 512 among F 434 of 444
+combined > 0.001 all 216 of 512 among F 216 of 444
+median combined/one 0.07651295

@@ -2,7 +2,7 @@
 from run import arms,cols,Path
 import numpy as np
 import pandas as pd
-from scipy.optimize import linprog
+from margin import certify
 import sys
 root=Path(sys.argv[1])
 t=pd.read_csv(root/'test-trial.csv')
@@ -30,22 +30,6 @@ for kind in ['flip','set']:
         d=diff[c]
         print(c,'paired difference mean +/0/-',round(d.mean(),8),(d>1e-8).sum(),(abs(d)<=1e-8).sum(),(d< -1e-8).sum())
 
-# Optimize gamma subject to y (Z w + b) >= gamma and sum |w| <= 1.
-# We verify the achieved margin directly in the original coordinates.
-def certify(z,y):
-    n,p=z.shape
-    yz=y[:,None]*z
-    A=np.block([[-yz,yz,-y[:,None],np.ones((n,1))],
-                [np.ones((1,p)),np.ones((1,p)),np.zeros((1,1)),np.zeros((1,1))]])
-    sol=linprog(np.r_[np.zeros(2*p+1),-1.],A_ub=A,b_ub=np.r_[np.zeros(n),1.],
-                bounds=[(0,None)]*(2*p)+[(None,None),(None,None)],method='highs',
-                options={'primal_feasibility_tolerance':1e-8,'dual_feasibility_tolerance':1e-8})
-    assert sol.success,sol.message
-    w=sol.x[:p]-sol.x[p:2*p]
-    scale=max(1.,abs(w).sum())
-    val=(y*(z@w+sol.x[-2])).min()/scale
-    assert abs(val+sol.fun)<1e-6
-    return max(val,0.)
 print('Flip oracle over 12 states. Both worlds must have verified margin > 1e-4.')
 print('arm passes lower-world margin q0 q50 q100, median/max ||delta||2')
 rows=[]

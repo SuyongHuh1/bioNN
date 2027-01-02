@@ -1,5 +1,11 @@
 # 기억이 과정을 따라 정렬되고 맥락으로 작동하는가
 
+> **2027-01-02 · Q3 T · [경험에 따른 맥락 유지와 수정](../../experiments/bioF7Q3Collective/process/trace/contingency/README.md)** · [연구 기준](../PROCESS-MEMORY.md) · [수식](../../experiments/bioF7Q3Collective/process/trace/contingency/math.md) · [생물학적 근거](../../experiments/bioF7Q3Collective/process/trace/contingency/biology.md) · [재현](../../experiments/bioF7Q3Collective/process/trace/contingency/REPRODUCE.md)
+>
+> 48개 전하, 고리와 국소학습을 유지했다. 같은 사건과 결과의 짝을 뒤집으면 현재 (s,M)→s 이후 순서의 의미를 다시 배울 수 있다. T에서 1배 반전은 0/256이었다. 두 기에 각각 61,440회 노출한 별도 확인은 d=0,3 동시 반전 444/512, 덮어쓰기 507/512다. 사건과 결과의 짝을 섞으면 두 과제 모두 0이다. 중립에서만 배운 G까지 F를 거쳐 맞힌 경우는 187, 216개다. 기호를 거치지 않고 배치 차이가 전달되는 증거는 없다.
+>
+> 학습한 위치는 F 판독 접점이다. 전이와 같은 물리적 경로의 F 직전 전하는 그대로였다. 중간 F 없이 연속한 두 사건에서 반전 합성은 0/512, 같은 길이 중립은 460/512였다. 사후에는 488개에서 한 사건과 두 사건을 함께 나누는 선형 해가 있었다. 다음은 동일한 회로에서 짧은 연속 경험 일부만으로 보지 않은 조합·순서에 수정이 이어지는지, 중간 답을 같게 해도 다음 연산과 쓰기에 남는지 확인하는 일이다. 전하 갱신의 자율 학습과 무제한 길이 처리는 미해결이다. 별도 Compete 계열과 섞지 않는다. 아래는 앞선 기록이다.
+
 > **2027-01-02 · Q3 · [혼합 길이와 입력에 따른 이웃 전달](../../experiments/bioF7Q3Collective/process/trace/modes/README.md)** · [연구 기준](../PROCESS-MEMORY.md) · [상한과 수식](../../experiments/bioF7Q3Collective/process/trace/modes/math.md) · [생물학적 한계](../../experiments/bioF7Q3Collective/process/trace/modes/biology.md) · [재현](../../experiments/bioF7Q3Collective/process/trace/modes/REPRODUCE.md)
 >
 > 48개 전하와 기존 국소학습을 유지하고, 해당 입력이 닿는 자리에서만 이웃 전하를 받게 했다. 첫 후보 A는 탈락했다. 부호가 다른 대조 T를 독립적으로 다시 등록해 검증했다. 같은 판독에서 0~32단계 평균 58.46%로 R의 18/33 상한을 넘었고 7·8·9 동시 234/256, 가운데 255/256이다. 현재 입력이 닿지 않는 위치만 교환하면 별도 표본에서 성공했던 236개 모두 연산과 학습 결과가 반전됐다.

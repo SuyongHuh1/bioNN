@@ -1,0 +1,39 @@
+T 16x, n 512 failed seeds 0 peak/worst 2.005111694336 1.353255944767
+flip F 444 pct & Wilson 86.719 83.504 89.387 scrambled 0 diff pp & paired CI 86.719 82.617 90.625 pass True
+flip FG 187 pct & Wilson 36.523 32.467 40.78 scrambled 0 diff pp & paired CI 36.523 30.859 42.188 pass False
+flip FD 0 pct & Wilson 0.0 0.0 0.745 scrambled 0 diff pp & paired CI 0.0 0.0 0.0 pass False
+d F FG FD
+[0] 454 192 0
+[1] 454 209 0
+[2] 451 222 0
+[3] 448 239 0
+[4] 430 236 0
+[7] 253 190 0
+[8] 146 128 0
+[9] 76 70 0
+[7, 8, 9] 76 62 0
+[0, 1, 2, 3, 4, 7, 8, 9] 76 41 0
+phase F FG | %N keep modify F | firstDiff zDiff writeDiff /total
+1 468 199 | 99.3896 99.4873 98.1934 99.0234 | 8002 8002 8002 8192
+2 449 189 | 99.0234 97.6074 96.3379 97.6562 | 7708 7708 7708 8192
+ceiling composition NN F&composition 217 0 460 0
+double %KK KM MK MM NN 89.6 52.466 71.753 16.809 98.84
+set F 507 pct & Wilson 99.023 97.735 99.582 scrambled 0 diff pp & paired CI 99.023 97.656 100.0 pass True
+set FG 216 pct & Wilson 42.188 37.983 46.508 scrambled 0 diff pp & paired CI 42.188 36.328 47.852 pass False
+set FD 0 pct & Wilson 0.0 0.0 0.745 scrambled 0 diff pp & paired CI 0.0 0.0 0.0 pass False
+d F FG FD
+[0] 511 217 0
+[1] 510 237 0
+[2] 509 254 0
+[3] 507 271 0
+[4] 506 281 0
+[7] 465 354 0
+[8] 396 330 0
+[9] 288 250 0
+[7, 8, 9] 288 220 0
+[0, 1, 2, 3, 4, 7, 8, 9] 288 129 0
+phase F FG | %N keep modify F | firstDiff zDiff writeDiff /total
+1 512 217 | 100.0 100.0 100.0 100.0 | 8192 8192 8192 16384
+2 507 216 | 100.0 99.9634 99.9512 99.9715 | 8182 8182 8182 16384
+ceiling composition NN F&composition 217 25 511 25
+double %KK KM MK MM NN 97.437 79.846 97.186 99.06 99.994
