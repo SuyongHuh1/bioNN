@@ -1,3 +1,7 @@
+> **2027-01-02 · Q3 · 경쟁하는 세포의 선에 경험의 순서가 남음** · [결과](../experiments/bioF7Q3Collective/process/trace/compete/README.md) · [계획](../experiments/bioF7Q3Collective/process/trace/compete/plan.md)
+>
+> 세포가 서로 눌러 일부만 켜지고, 이긴 세포가 방금 켜졌던 상대 쪽으로 선을 옮긴다. 겪지 않은 길이 4·6·8에서 89.2%다. 순서를 섞은 경험 65.7–70.9%, 거꾸로 산 경험 59.5%, 가장 나은 느린 세포 78.3%, 흐름을 끄면 55.8%(새 시드 256). 같은 x에서 앞일에 따라 다른 세포가 켜진다(겹침 0.37, 선 없으면 0.85). **한계:** a→c와 c→a만 다른 세계는 54.4%로, 선이 두 맥락을 합친다. 잡음이 두 배면 느린 세포보다 낮다. 맥락으로 다음 쓰기를 고르는 단계는 아직이다. 아래는 이전 기록이다.
+
 > **2027-01-02 · Q3 · [혼합 길이와 입력에 따른 이웃 전달](../experiments/bioF7Q3Collective/process/trace/modes/README.md)** · [연구 기준](PROCESS-MEMORY.md) · [상한과 수식](../experiments/bioF7Q3Collective/process/trace/modes/math.md) · [생물학적 한계](../experiments/bioF7Q3Collective/process/trace/modes/biology.md) · [재현](../experiments/bioF7Q3Collective/process/trace/modes/REPRODUCE.md)
 >
 > 48개 전하와 기존 국소학습을 유지하고, 해당 입력이 닿는 자리에서만 이웃 전하를 받게 했다. 첫 후보 A는 탈락했다. 부호가 다른 대조 T를 독립적으로 다시 등록해 검증했다. 같은 판독에서 0~32단계 평균 58.46%로 R의 18/33 상한을 넘었고 7·8·9 동시 234/256, 가운데 255/256이다. 현재 입력이 닿지 않는 위치만 교환하면 별도 표본에서 성공했던 236개 모두 연산과 학습 결과가 반전됐다.
