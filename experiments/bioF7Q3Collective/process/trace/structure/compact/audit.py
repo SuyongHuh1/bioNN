@@ -41,5 +41,21 @@ if len(sys.argv)>2:
         if name.startswith('q'):
             assert v.peak.max()<=4
         else:
-            assert v.clip.max()==0
+            assert v['clip'].max()==0
     print('matched routing and update counts OK')
+    for name in ('q6','q8','q10','q12'):
+        v=get(name)
+        fields='ok pair s e p'.split()
+        delta=(v[fields]-t[fields])
+        use=delta.reset_index().query("mix=='noBB' and d==0 and env=='both' and point=='e6'")
+        assert len(use)==256
+        print(name,'main e6 max absolute per-seed delta vs thin',use[fields].abs().max().to_dict())
+        groups=delta.groupby(level=key[1:]).mean()
+        print(name,'168 conditions, ok delta min, max, same',groups.ok.min(),groups.ok.max(),int((groups.ok.abs()<1e-10).sum()))
+        print(name,'max mean clip & tie',v.groupby(level=key[1:])[['clip','tie']].mean().max().to_dict())
+    for p in ['e6','mix12','e24','mix24']:
+        z=x.query("arm=='q8' and d==0 and mix=='noBB' and env=='gridR' and point==@p")
+        from math import sqrt
+        n=len(z);k=int((z.ok==1).sum());p0=k/n;u=1.959963984540054
+        lo=(p0+u*u/(2*n)-u*sqrt(p0*(1-p0)/n+u*u/(4*n*n)))/(1+u*u/n)
+        print('gridR noBB d0 q8',p,'N',k,'Wilson lower',max(0,lo))

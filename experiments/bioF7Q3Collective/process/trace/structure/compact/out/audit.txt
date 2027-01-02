@@ -1,0 +1,20 @@
+redirect vs native, 288 rows by 15 fields, max error 5.007105841059456e-14
+dev.csv 0bb5965b9e408c2a7f404c7978bb1cf6a69bc2d9bc35681aa55d6f80c5589691
+compactref.csv 1451c303f35a3d5b08fc01115867e98d9e8d106344845a416f3bce2e96f1273e
+matched routing and update counts OK
+q6 main e6 max absolute per-seed delta vs thin {'ok': 0.0, 'pair': 0.0, 's': 0.0, 'e': 0.0, 'p': 0.0}
+q6 168 conditions, ok delta min, max, same -0.005533854166666016 0.0029296875000010564 101
+q6 max mean clip & tie {'clip': 0.0014914067275367082, 'tie': 0.015570746527778437}
+q8 main e6 max absolute per-seed delta vs thin {'ok': 0.0, 'pair': 0.0, 's': 0.0, 'e': 0.0, 'p': 0.0}
+q8 168 conditions, ok delta min, max, same -0.000976562499999961 0.0006510416666670703 140
+q8 max mean clip & tie {'clip': 1.4525073859006641e-05, 'tie': 0.003472222222222461}
+q10 main e6 max absolute per-seed delta vs thin {'ok': 0.0, 'pair': 0.0, 's': 0.0, 'e': 0.0, 'p': 0.0}
+q10 168 conditions, ok delta min, max, same -0.0006510416666666406 0.0006510416666667968 157
+q10 max mean clip & tie {'clip': 1.532096831703203e-05, 'tie': 0.001247829861111211}
+q12 main e6 max absolute per-seed delta vs thin {'ok': 0.0, 'pair': 0.0, 's': 0.0, 'e': 0.0, 'p': 0.0}
+q12 168 conditions, ok delta min, max, same -0.0003255208333333203 0.0006510416666667968 165
+q12 max mean clip & tie {'clip': 1.4525073859004688e-05, 'tie': 0.0007595486111111718}
+gridR noBB d0 q8 e6 N 206 Wilson lower 0.7517702074567393
+gridR noBB d0 q8 mix12 N 206 Wilson lower 0.7517702074567393
+gridR noBB d0 q8 e24 N 0 Wilson lower 0
+gridR noBB d0 q8 mix24 N 106 Wilson lower 0.3554297681158383
