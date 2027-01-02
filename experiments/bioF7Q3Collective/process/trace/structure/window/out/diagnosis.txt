@@ -1,0 +1,6 @@
+stage visits possible_inward actual_inward distinct_ranges differing_codes stuck_histories
+F 11796480 17137968 15933394 11774522 0 0
+G_past 10045440 14618004 13633005 10045440 0 0
+main e6, graph incorrect or correct by fail or success
+incorrect 2054 758
+correct 0 260

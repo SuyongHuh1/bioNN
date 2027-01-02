@@ -1,0 +1,13 @@
+iid, 3 stable branches, fixed ordered pair
+gate per visit 29/729 long per visit 7/2187 long among gate 7/87
+both directions per unordered pair, long, stationary 1539 visits 9.851851851851851
+checked multiplier 128 / 128 over 196608 scalar inputs
+checked multiplier 56 / 128 over 196608 scalar inputs
+checked multiplier 72 / 128 over 196608 scalar inputs
+checked multiplier 30 / 128 over 196608 scalar inputs
+checked multiplier 112 / 128 over 196608 scalar inputs
+checked multiplier 49 / 128 over 196608 scalar inputs
+ideal A/B, multiplier 56 E target (0, 32) P one-hop (18, 14) P relay (10, 22)
+ideal A/B, multiplier 56 E target (32, 0) P one-hop (18, 14) P relay (24, 8)
+ideal A/B, multiplier 49 E target (0, 32) P one-hop (20, 12) P relay (12, 20)
+ideal A/B, multiplier 49 E target (32, 0) P one-hop (20, 12) P relay (25, 7)

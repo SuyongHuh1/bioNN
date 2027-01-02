@@ -1,0 +1,5 @@
+compact q8 and mean/tag/q8 identical 672 rows x 23 metrics
+8dacb92e11bb300b9c309c49b807d35a7b2a64ac6ee682b95cd1c81eaa1bfa9d  dev.csv
+53324c46465203f87a051460ecd853e5340e1616b4225c7a6324dc771c393428  reference.csv
+matched design and counters checked in development
+matched design and counters checked in 64 test blocks
