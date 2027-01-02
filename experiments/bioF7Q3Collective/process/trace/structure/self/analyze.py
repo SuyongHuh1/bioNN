@@ -1,7 +1,7 @@
 import csv,random,collections,sys
 H="seed,d,mix,env,route,rule,arm,point,pre,graph,sep,pair,ok,seen,s,e,p,a,b,c,d0".split(',')
 R=collections.defaultdict(dict)
-for f insys.argv[1:]:
+for f in sys.argv[1:]:
     for r in csv.reader(open(f)):
         if len(r)<40 or r[6] not in('q8','free') or r[7] not in('e6','e24','mix24'):continue
         R[tuple(r[1:4])+(r[5],r[6],r[7])][int(r[0])]=dict(zip(H[8:],map(float,r[8:21])))
