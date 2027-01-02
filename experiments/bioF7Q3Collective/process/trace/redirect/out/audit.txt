@@ -1,0 +1,12 @@
+dev.csv 2304 rows, maximum margin residual 9.001271950026535e-13
+native first S and E vs order_effect 32 rows by 14 fields, max error 3.341771304121721e-14
+dev.csv 2304 rows, maximum margin residual 9.001271950026535e-13
+test.csv 147456 rows, maximum margin residual 1.000088900582341e-12
+max absolute first-E transfer error 7.62939453125e-06 private change 0
+max P absolute margin 9.084270834923
+zero-denominator strata 72
+56f82eba28aecf257b76ebf62c4abf46a2048f9b8dd6ceb8d14ff70e8305daa9 dev-check.csv
+6e49812b974bb193a5afd639b565c04a55127955e0bc96cf808ba4d3271c4243 test-check.csv
+95351683f7da3b079045b1f3bd3e8312b70d787a264e1152186db7e41f62e17c ref.csv
+921adab6da2610320024af845c50ce698edcaf00029dc043114d97e030994a34 stable.csv
+f2dba70a794046de86a3bd5649fb71f159bbb759c55fb7590d4d8b7a63776544 stable-effects.csv

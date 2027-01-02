@@ -1,3 +1,9 @@
+> **2027-01-02 · Q3 · 첫 S 뒤에 E만 관측** · [판정](../experiments/bioF7Q3Collective/process/trace/redirect/README.md) · [등록](../experiments/bioF7Q3Collective/process/trace/redirect/plan.md) · [수식](../experiments/bioF7Q3Collective/process/trace/redirect/math.md) · [국소성](../experiments/bioF7Q3Collective/process/trace/redirect/context.md) · [재현](../experiments/bioF7Q3Collective/process/trace/redirect/REPRODUCE.md)
+>
+> 등록 9af0ff1, 구현 ea41a89. 직전에 변한 이웃의 공유 8열로 현재 가지의 공유 쓰기를 옮겼다. 첫 E만 바꾼 대조에서 P의 전위 상호작용 차이는 +0.03118 [0.02211, 0.04080]이다. 첫 G부터 적용한 주 조건에서 E 6회 후 P 네 답은 기존 10.06%, 이동 11.20%지만 전체 연산은 양쪽 10/3,072, 완주 0/256이다. 실패한 noBA·noAB도 미해결이다. 경로와 사슬을 주면 P 네 답은 0% → 100%지만 두 방식 모두 예외 B·D에서 S 정답률은 0%다.
+>
+> 이동을 기본 회로로 채택하지 않는다. 고정 사슬에서 S·E는 공유 쓰기 두 묶음의 합을 읽어 이동만으로 S를 회복할 수 없다. 다음은 S를 처음 기록할 때 전용과 공유 쓰기의 비율이 S의 최초 획득과 이후 보존, P 전달에 미치는 영향을 수식부터 검토한다. 아직 미등록이다. 불규칙 과거의 관계 형성과 역할의 자율 분화, 장기 보존도 미해결이다. 아래는 이전 기록이다.
+
 > **2027-01-02 · Q3 · 관측 순서와 흔적의 지연 효과** · [결론](../experiments/bioF7Q3Collective/process/trace/order_effect/README.md) · [수식](../experiments/bioF7Q3Collective/process/trace/order_effect/math.md) · [수치 검산](../experiments/bioF7Q3Collective/process/trace/order_effect/diagnostics.md) · [재현](../experiments/bioF7Q3Collective/process/trace/order_effect/REPRODUCE.md)
 >
 > 사전등록 4cf13a6, 구현 e08cc66, 추가 검산 계획 c97305d, 집계 e33d4ac. 두 방문에서 첫 S의 변화 표지에 따른 S–E 결합 차이는 나타났지만, 세 가지가 분리되면 E 직후 P에 직접 영향이 없었다. 다음 S를 한 번 더 관측한 뒤 같은 세 가지를 유지한 5,040건 중 326건에서 P 전위차가 달라졌다. 기존 쓰기에서 이 지연 효과의 평균 방향은 과제와 반대였다. S·E를 여섯 번씩 뒤섞은 대표 조건의 네 상황 전체 연산은 기존 1.04%, 자기 쓰기 1.30%다. 12회 320개 조건 모두 부분 구별·완주 기준 미달이고 noBA·noAB도 미해결이다.
