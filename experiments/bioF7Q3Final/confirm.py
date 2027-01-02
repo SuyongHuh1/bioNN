@@ -1,6 +1,6 @@
 """python3 confirm.py co first n out.csv | all first"""
 import sys; from final import *; import coworld as wo
-SETS={'Join':OFF,'Final':FINAL,'Final, no move':dict(FINAL,move=0),'Calm':CALM}; D3=DEV[1:]
+SETS={'Join':OFF,'Final':FINAL,'Final, no move':dict(FINAL,move=0),'Calm':CALM}
 def one(j):
     s,G,fr,law,dev,names=j; r,cue,st=wo.make(s,G,fr,law); A=24; ev=wo.interleave(r,st); new,old,settle=wo.trials(r,cue,G); rows=[]
     want={'S':(1,0,1),'E':(1,1,0),'none':(0,0,0)}; iu=np.triu_indices(A,1); same=np.zeros((A,A),bool)
@@ -20,9 +20,9 @@ def one(j):
 HEAD='seed,G,frames,law,dev,set,midS,midE,none,false,four,fourrest,A,B,C,D,unrelated,once'
 if __name__=='__main__':
     if sys.argv[1]=='co':
-        lo,n=int(sys.argv[2]),int(sys.argv[3]); S4=list(SETS); J_=[(s,16,513,'both',d,S4) for d in D3 for s in range(lo,lo+n)]
-        J_+=[(s,G,513,'both',D3[0],['Join','Final']) for G in (1,4,8,32) for s in range(lo,lo+n)]+[(s,G,fr,'both',D3[0],['Final']) for G,fr in ((1,8193),(64,129)) for s in range(lo,lo+n)]+[(s,16,513,l,D3[0],['Join','Final']) for l in ('iid','skew','burst') for s in range(lo,lo+n)]
+        lo,n=int(sys.argv[2]),int(sys.argv[3]); S3=list(SETS)[:3]; J_=[(s,16,513,'both',d,S3) for d in D3 for s in range(lo,lo+n)]
+        J_+=[(s,G,513,'both',D3[0],['Join','Final']) for G in (1,8,32) for s in range(lo,lo+n)]+[(s,1,8193,'both',D3[0],['Final']) for s in range(lo,lo+n)]+[(s,16,513,l,D3[0],['Join','Final']) for l in ('iid','skew','burst') for s in range(lo,lo+n)]
         with open(sys.argv[4],'w') as f: f.write(HEAD+'\n'); [f.write(','.join(map(str,r))+'\n') for x in pool(one,J_) for r in x]
     else:
-        import exams as E
-        O=E.bench.run({'Join':OFF,'Final':FINAL,'Calm':CALM},int(sys.argv[2]),ne=40,nl=12,nm=16,Fs=(3,5,6),dev=D3); import pickle; pickle.dump(O,open(sys.argv[3],'wb'))
+        import final_exams as E
+        O=E.bench.run({'Join':OFF,'Final':FINAL},int(sys.argv[2]),ne=40,nl=12,nm=16,Fs=(3,5,6),dev=D3); import pickle; pickle.dump(O,open(sys.argv[3],'wb'))

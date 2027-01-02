@@ -2,7 +2,7 @@
 // Q3-Join: Q3-Vec's shared cells and its writing rule (gather beside the contact, write whole pulses, and before the rest empties the capacitor write what is left as one pulse with that chance), with Q3's direct contacts and Q3's race in place of the two parts that were still formulas.
 #include <bits/stdc++.h>
 using namespace std;
-struct Knob{ float D,lr,ud,wd,co,let,dn,up,fade,U,R,pool,gate,hold,hum,flush, race,margin,jit,half,sureg, own,grain,down,theta,back,backg,age, dev,lev,nu,nd,skew,c2c,d2d,off,offs,rho, bias,vg,slip,beta,free,wander,readb, act,all, skip, shock, sure_, wipe, rel, relR, relth, rell, share, move, revive, surety, doubt; };      // act 1: only the cells that are on fade; 2: and the same cost is charged to u. all: on top of it, a fade of every contact of the situation. skip: the chance that a night passes over a record already handed on. shock: the contacts that spoke for a wrong answer fade by how wrong it was, in all cells. wipe: the same by plain erasing pulses on the whole line, as many as how sure it was
+struct Knob{ float D,lr,ud,wd,co,let,dn,up,fade,U,R,pool,gate,hold,hum,flush, race,margin,jit,half,sureg, own,grain,down,theta,back,backg,age, dev,lev,nu,nd,skew,c2c,d2d,off,offs,rho, bias,vg,slip,beta,free,wander,readb, act,all, skip, shock, sure_, wipe, rel, relR, relth, rell, share, move, revive, surety, doubt, usual; };      // act 1: only the cells that are on fade; 2: and the same cost is charged to u. all: on top of it, a fade of every contact of the situation. skip: the chance that a night passes over a record already handed on. shock: the contacts that spoke for a wrong answer fade by how wrong it was, in all cells. wipe: the same by plain erasing pulses on the whole line, as many as how sure it was
 enum{V=4};
 struct Net{ Knob k; int A,G,D; mt19937 r; normal_distribution<float> N{0,1}; vector<float> u,gu,zu,ou,au,W,gw,ow,aw; 
   struct Rec{ int val=-1,str=0; bool gone=false; float w=0,lit=0; float c[V]={0,0,0,0}; bool lived=false; float Y=1,rate=.1f; bool has()const{return val>=0;} int best()const{ int b=-1; float t=0; for(int v=0;v<V;v++) if(c[v]>t) t=c[v],b=v; return b; } }; vector<Rec> m; vector<int> list_; double writes=0,ownw=0,passes=0,fixes=0; float bi[V]={0,0,0,0},g0[V]={1,1,1,1},g1[V]={1,1,1,1};
@@ -48,18 +48,19 @@ struct Net{ Knob k; int A,G,D; mt19937 r; normal_distribution<float> N{0,1}; vec
     if(k.dev){ if(k.flush>0){ for(size_t i=0;i<aw.size();i++) if(fabs(aw[i])>=k.flush&&un()<fabs(aw[i])) word(i,aw[i]>0?1:-1); for(size_t i=0;i<au.size();i++) if(fabs(au[i])>=k.flush&&un()<fabs(au[i])) raw(gu[i],au[i]>0?1:-1,zu[i]),ru(i); fill(aw.begin(),aw.end(),0); fill(au.begin(),au.end(),0); } for(auto&x_:aw) x_*=k.hold; for(auto&x_:au) x_*=k.hold; } }
   // ---- added: contacts between cues
   // Each record keeps its last word and when it last spoke, last changed, and last spoke before that change (leaking traces on a chip). A pair keeps one conductance, shared by all situations.
-  struct Mark{ int y=-1,act=-1,chg=-1,before=-1; }; vector<Mark> t_; vector<int> tick; vector<float> tie; double votes=0,passed=0;
+  struct Mark{ int far=-1,since=0,y=-1,act=-1,chg=-1,before=-1; }; vector<Mark> t_; vector<int> tick; vector<float> tie,usual_,rate_; double votes=0,passed=0;
   float&bond(int a,int b){ return tie[a<b?a*A+b:b*A+a]; }
   bool linked(int a,int b){ return a!=b&&bond(a,b)>k.relth; }
   void wake(int a,int g){ Rec&q=m[a*G+g]; if(!q.gone) return; float x[V]; int s=said(a,g,x); q.gone=false; memset(q.c,0,sizeof q.c); q.c[s]=1; }      // an emptied contact gets back what the cells say, then is corrected like any other
   void meet(int a,int g,int y){
     if(k.rel<=0&&k.revive<=0){ event(a,g,y); return; }
-    if(t_.empty()){ t_.resize(A*G); tick.assign(G,0); tie.assign(A*A,0); }
+    if(t_.empty()){ t_.resize(A*G); tick.assign(G,0); tie.assign(A*A,0); usual_.assign(A,k.usual!=0?1-1.f/V:.5f); rate_.assign(A,0); }
     int now=++tick[g]; Mark&me=t_[a*G+g]; bool moved=me.y>=0&&me.y!=y;
     int from=a;
     if(k.rel>0){
       if(k.move>0&&me.y>=0){ int late=me.chg; for(int b=0;b<A;b++) if(linked(a,b)){ Mark&o=t_[b*G+g]; if(o.y>=0&&o.y!=me.y&&o.chg>late) late=o.chg,from=b; } }      // of the partners I differ from, the one that left last, if after me: what I learn now goes to its neighbours
-      if(me.y>=0){ float w=pow(k.rell>0?k.rell:pow(.8f,3.f/A),(float)(now-me.act-1)); for(int b=0;b<A;b++) if(b!=a){ Mark&o=t_[b*G+g]; if(o.before>me.act){ votes++; float&x=bond(a,b); x+=w*((moved?1.f:-1.f)-x)/k.relR; if(k.dev&&k.c2c>0) x=min(1.f,max(-1.f,x+w/k.relR*k.c2c*k.lev*.5f*N(r))); } } } }
+      if(me.y>=0){ float w=pow(k.rell>0?k.rell:pow(.8f,3.f/A),(float)(now-me.act-1)); for(int b=0;b<A;b++) if(b!=a){ Mark&o=t_[b*G+g]; if(o.before>me.act){ votes++; float&x=bond(a,b); float h=usual_[a]; h=min(.95f,max(.05f,h)); x+=w*((moved-h)/(2*h*(1-h))-x)/k.relR; if(k.dev&&k.c2c>0) x=min(1.f,max(-1.f,x+w/k.relR*k.c2c*k.lev*.5f*N(r))); } } } }
+    if(k.usual>0){ if(me.far<0) me.far=y,me.since=0; else if(++me.since>=8){ rate_[a]+=1; usual_[a]+=((me.far!=y)-usual_[a])/min(2048.f,rate_[a]+8); if(me.since>=16) me.far=y,me.since=0; } }      // how often two of my words far apart differ by chance: kept per cue, one old word per record
     Rec&q=m[a*G+g]; float x[V]; memcpy(was,q.c,sizeof was); bool spoke=q.gone&&k.revive<=0; int old_=spoke?said(a,g,x):-1;
     event(a,g,y);
     if(k.rel>0){ float gain=max(0.f,q.c[y]-was[y]),loss=0; for(int v=0;v<V;v++) if(v!=y) loss+=max(0.f,was[v]-q.c[v]);      // what goes out is one word and how much I really moved
