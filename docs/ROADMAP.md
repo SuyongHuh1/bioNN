@@ -1,3 +1,7 @@
+> **2027-01-02 · Q3 · [같은 답 이후 연산과 학습](../experiments/bioF7Q3Collective/process/trace/through/README.md)** · [연구 기준](PROCESS-MEMORY.md) · [수학](../experiments/bioF7Q3Collective/process/trace/through/math.md) · [뇌 근거](../experiments/bioF7Q3Collective/process/trace/through/biology.md) · [재현](../experiments/bioF7Q3Collective/process/trace/through/REPRODUCE.md)
+>
+> 기존 L의 공통 답 직후 전하만 교환하면 다음 연산이 반전됐고, 쓰기 때만 교환하면 다시 인출할 때 수정 대상이 반전됐다. 256시드 중 등록 전체 247, 첫·끝 일치 두 시험 모두 102. 양측 짝이 일정하면 G 총 128회에 256/256, 단독·짝 교란은 0/256이다. 한 누설률과 한 단계 선형 읽기에서는 세 이력 중 가운데만 따로 분리할 수 없다. 과제의 명령·관측·반복은 외부 제공이고 전체 자동정렬은 미결이다. 다음은 같은 세포의 다단계 상호작용이 이 한계를 넘는지 검토한다. 아직 미등록이다. 아래는 앞선 시점의 기록이다.
+
 > **Q3 · 연구 기준 2027-01-02** · [연구 정의와 새 세션용 문구](PROCESS-MEMORY.md) · [수학·뇌과학·회로 점검](paper/Q3-PROCESS-REVIEW.md)
 >
 > Q3의 순서는 과정에 따른 구조 형성 → 동일한 현재·즉시 답을 통과한 맥락 → 후속 계산과 학습에서의 인과적 사용 → 같은 회로의 압축·비용·AI 효용이다. 아래의 쓰기 이동·우연 일치 검증은 부분 과제다. 다른 분기는 별도다.

@@ -1,0 +1,25 @@
+dose.csv 4096 89dbbe37595f90c25b198ead47e49d4d24bc4fc4d9c01fbc6c837e0c20726f99
+seed denominators 256, both, hit and hold require both assignments. oneDirection = exactly one assignment solves both histories
+               both  hit  hold  oneDirection
+n    training
+6    paired       1  130   127             3
+     single       0  256     0             0
+     unpaired     0  130   125             2
+     zero         0    6   249             1
+12   paired       5  132   129             9
+     single       0  256     0             0
+     unpaired     0  132   123             2
+     zero         0   81   166             9
+128  paired     256  256   256             0
+     single       0  256     0             0
+     unpaired     0  140   114             0
+     zero         0  126   116            14
+1280 paired     256  256   256             0
+     single       0  256     0             0
+     unpaired     0  116   139             0
+     zero         0  130   117             9
+one-sided formula, mean cross/self ratio, range across orientations, maximum eta*norm2, maximum margin error
+0.9804546 0.88639358 1.07712208 0.879770358 9.10823645e-07
+both tails: F read, G normal, G swapped, joint, transfer F, transfer G, transfer both and joint
+105 244 244 102 84 228 81
+verified original normal 1280, single 6, cleared 1280 by seed
