@@ -49,4 +49,3 @@ for a in [56,49]:
         updated=tuple(digital(128*p+a*(t-e)) for p,t,e in zip(P,target,E))
         assert (updated[1]>updated[0])==(target[1]==32)
         print('ideal A/B, multiplier',a,'E target',target,'P one-hop',P,'P relay',updated)
-

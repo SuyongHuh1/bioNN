@@ -1,3 +1,9 @@
+> **2027-01-02 · Q3 · 두 전위 경계와 관계 학습** · [결과](../experiments/bioF7Q3Collective/process/trace/structure/window/README.md) · [생물학과 국소성](../experiments/bioF7Q3Collective/process/trace/structure/window/biology.md) · [계산](../experiments/bioF7Q3Collective/process/trace/structure/window/math.md) · [등록](../experiments/bioF7Q3Collective/process/trace/structure/window/plan.md) · [재현](../experiments/bioF7Q3Collective/process/trace/structure/window/REPRODUCE.md)
+>
+> c9001fd 등록, 27ca2f9 구현, 7feb7ce 사후 계측 계획, 608b06f 집계. G 보정 16개 × 8비트. 두 평균을 빠른 전위의 상·하한으로 바꿔 noBA와 noAB를 포함한 모든 시험에서 분리 100%다. 완만한 누설도 같은 판정이었다. 대표 불규칙 조건에서 구간 포함과 점수도 바꾼 q8은 네 상황 전체 3.94→33.14%, 12묶음 완주 0/256이다. 사슬을 둘 다 맞힌 경우는 8.46%다. 직접 이웃 밖으로 쓰지 않으면 전체 17.25%, 증분을 7/8로 줄이면 33.14%다.
+>
+> 경로 판독은 누설 범위를 우선 후보로 둔다. 규칙·군집 방문에서 관계식 변경은 불리해 일괄 채택하지 않는다. 국소성은 네 가지 블록 수준이며 관측 기호와 방문 시계가 필요하다. 다음에는 관계가 없다는 증거와 관측 기회 부족을 기존 상태에서 얼마나 구분할 수 있는지 검토한다. 두 단계의 보정 전달, 역할 분화, 장기 보존, 실소자 검증이 남는다. 다음 실험은 미등록이다. 아래는 이전 기록이다.
+
 > **2027-01-02 · Q3 · 압축과 첫 전파의 절충** · [결과](../experiments/bioF7Q3Collective/process/trace/structure/compact/README.md) · [계산](../experiments/bioF7Q3Collective/process/trace/structure/compact/math.md) · [등록](../experiments/bioF7Q3Collective/process/trace/structure/compact/plan.md) · [재현](../experiments/bioF7Q3Collective/process/trace/structure/compact/REPRODUCE.md)
 >
 > 등록 be30336, 구현 e5f4538. 현재 가지별 보정량만 남기면 과거를 새 연결로 재해석할 수 없다. 이 비용을 감수하고 편향을 빼고 이웃 7/16을 적용한 q8은 이전 split의 출력 저장 위치 36→16개, 과거 방문당 쓰기 대상 12→6.07개다. 주 조건에서 E 6회 전체 3.68→4.33%, 완주 양쪽 0/256이다. P의 옛 답 보존 79.03→89.77%, 새 답 전파 37.24→20.38%다. 8비트화 자체의 주 조건 손실은 관측되지 않았다.
