@@ -1,0 +1,7 @@
+결합 이중차 live=4, bit=0. S–E 개폐로 바뀔 수 있는 읽기 가지는 S와 E뿐.
+native 단계 분해 예시 write, shift, link, J 49/128 49/128 -8267/16384 4277/16384
+native S 중심, 쓰기 이동 -53/2048 J=0, (1,0)에서 alt와 block의 P 전위가 다름
+native E 중심, 쓰기 이동 -53/2048 J=0, (1,0)에서 alt와 block의 P 전위가 다름
+self 단계 분해 예시 write, shift, link, J 0 49/128 -8267/16384 -1995/16384
+self S 중심, 쓰기 이동 -57/4096 J=0, (1,0)에서 alt와 block의 P 전위가 다름
+self E 중심, 쓰기 이동 -57/4096 J=0, (1,0)에서 alt와 block의 P 전위가 다름
