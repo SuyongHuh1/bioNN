@@ -1,0 +1,12 @@
+additional time information True
+clean benefit False
+within 2pp in both True
+absolute passes 2
+47e04d828635e6dcbfe28d2cd271619fbec3d4a0cabefd979fef66061e2ced1a  table.csv
+5b03c170266f99221e50d9f86e15db3acb265193b7d3180341f60b0302c261da  disc-dev.csv
+66eeb827a99e6f06649745ea9835443d61f684da61e8d3df53e4e7c9f0d68419  disc-test.csv
+53ed6f8792a73303e1691746817ca1ac32b5bb84fcb9d2398b7459431f546310  fix-dev.csv
+62c582df2e38d7d5fecc8cc8d872f7f13f17f9e45aac5d9b1b724d67bfedcad8  fix-test.csv
+f333e601fc9d419c70a49a5c8ef22de824604d5f30aa629134e4ec703fa37eaa  fix-time.csv
+a045bed84d13d396496a239fc6f2a40b877d4ed50689602e02222a6cbf4428b4  fix-means.csv
+f789cd353de91bc15427f3e9c9e4da4a3370f68090cefddd29f0c248421a38d0  fix-effects.csv
