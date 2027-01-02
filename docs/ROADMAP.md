@@ -1,3 +1,9 @@
+> **2027-01-02 · Q3 · 관측 순서와 흔적의 지연 효과** · [결론](../experiments/bioF7Q3Collective/process/trace/order_effect/README.md) · [수식](../experiments/bioF7Q3Collective/process/trace/order_effect/math.md) · [수치 검산](../experiments/bioF7Q3Collective/process/trace/order_effect/diagnostics.md) · [재현](../experiments/bioF7Q3Collective/process/trace/order_effect/REPRODUCE.md)
+>
+> 사전등록 4cf13a6, 구현 e08cc66, 추가 검산 계획 c97305d, 집계 e33d4ac. 두 방문에서 첫 S의 변화 표지에 따른 S–E 결합 차이는 나타났지만, 세 가지가 분리되면 E 직후 P에 직접 영향이 없었다. 다음 S를 한 번 더 관측한 뒤 같은 세 가지를 유지한 5,040건 중 326건에서 P 전위차가 달라졌다. 기존 쓰기에서 이 지연 효과의 평균 방향은 과제와 반대였다. S·E를 여섯 번씩 뒤섞은 대표 조건의 네 상황 전체 연산은 기존 1.04%, 자기 쓰기 1.30%다. 12회 320개 조건 모두 부분 구별·완주 기준 미달이고 noBA·noAB도 미해결이다.
+>
+> 자기 쓰기에는 드물게 큰 전위가 있어 기본 회로로 채택하지 않는다. 다음은 외부에서 S를 재방문시키지 않고도 E의 관측이 처음 변한 S의 기존 변화를 유지·취소할 수 있는지, E 중심의 P가 보호되는지 검토할 차례다. 아직 미등록이다. 경로 분리·역할의 자율 분화·장기 보존은 계속 미해결이다. 아래는 이전 단계의 기록이다.
+
 > **2027-01-02 · Q3 · 공통 변화와 개별 예외** · [판정과 결과](../experiments/bioF7Q3Collective/process/trace/general_exception/README.md) · [등록](../experiments/bioF7Q3Collective/process/trace/general_exception/plan.md) · [고정 사슬 증명](../experiments/bioF7Q3Collective/process/trace/general_exception/math.md) · [재현](../experiments/bioF7Q3Collective/process/trace/general_exception/REPRODUCE.md)
 >
 > 등록 44bfbbe, 구현 9a22469, 집계 988b47f. 256개 시드에서 첫 G부터 자기 열에만 쓰는 회로와 기존 회로를 비교했다. 처음 바뀐 S와 단서 E만 불규칙하게 관측하고 P의 답을 가렸다. 사슬 2종 × 공통·예외의 네 상황을 모두 요구했다. 12회 뒤 주 조건의 전체 연산은 기존 1.40%, 자기 1.37%, 완주 모두 0/256이다. 첫 E 직후엔 144조건 중 83개가 부분 구별 기준을 넘었으나 12·24회엔 0개다. P까지 직접 관측한 64회에는 76.17%, 75.03%였고 이웃을 닫아도 76.63%다. noBA·noAB 모두 미해결이다.
