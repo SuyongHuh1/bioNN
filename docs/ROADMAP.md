@@ -1,3 +1,9 @@
+> **2027-01-02 · Q3 T · [보지 않은 연속 사건과 같은 출력 아래의 학습](../experiments/bioF7Q3Collective/process/trace/sequence/README.md)** · [연구 정의](PROCESS-MEMORY.md) · [수식](../experiments/bioF7Q3Collective/process/trace/sequence/math.md) · [생물학](../experiments/bioF7Q3Collective/process/trace/sequence/biology.md) · [재현](../experiments/bioF7Q3Collective/process/trace/sequence/REPRODUCE.md)
+>
+> 기존 세포 구조와 전하 48개, 국소학습을 유지했다. 한 기 61,440회 중 절반을 두 사건 네 조합 중 세 가지로 바꾸고 같은 배열을 두 기 내내 뺐다. 새 256개에서 남은 배열과 한 사건을 함께 통과한 수는 반전 0, 덮어쓰기 2, 순서 0이다. 같은 한 사건 관측을 유지하고 연속 사건 쓰기를 추가하면 반전에서 본 조합 +13.93%p, 미경험 조합 −16.32%p, 기존 한 사건 −17.41%p다. 판독 여유의 상한, 새 배열의 반대 답도 가능한 해와 간섭을 구분한다. 한 사건 관계의 이전 성과는 유지하되 연속한 갱신으로 확대하지 않는다.
+>
+> 다른 과거에서 F 기호를 같게 해도 첫 G 쓰기는 달랐지만 반전에서 G 선택이 달라진 비율은 3.81%였다. 같은 물리적 경로에서 경험만 달리하고 F 기호를 같게 하면 G 전하·선택·첫 쓰기는 모두 같았다. 다음에는 기존 접점 변화가 같은 출력 아래에서도 다음 전하에 직접 닿을 최소 조건을 검토한다. 새 장치의 효과는 아직 검증하지 않았다. 한 사건·공통 구간·미경험 조합과 비용을 함께 본다. 다른 분기와 구분한다. 아래는 앞선 기록이다.
+
 > **2027-01-02 · Q3 T · [경험에 따른 맥락 유지와 수정](../experiments/bioF7Q3Collective/process/trace/contingency/README.md)** · [연구 기준](PROCESS-MEMORY.md) · [수식](../experiments/bioF7Q3Collective/process/trace/contingency/math.md) · [생물학적 근거](../experiments/bioF7Q3Collective/process/trace/contingency/biology.md) · [재현](../experiments/bioF7Q3Collective/process/trace/contingency/REPRODUCE.md)
 >
 > 48개 전하, 고리와 국소학습을 유지했다. 같은 사건과 결과의 짝을 뒤집으면 현재 (s,M)→s 이후 순서의 의미를 다시 배울 수 있다. T에서 1배 반전은 0/256이었다. 두 기에 각각 61,440회 노출한 별도 확인은 d=0,3 동시 반전 444/512, 덮어쓰기 507/512다. 사건과 결과의 짝을 섞으면 두 과제 모두 0이다. 중립에서만 배운 G까지 F를 거쳐 맞힌 경우는 187, 216개다. 기호를 거치지 않고 배치 차이가 전달되는 증거는 없다.

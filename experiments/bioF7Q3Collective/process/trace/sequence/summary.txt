@@ -1,0 +1,91 @@
+n 256 failed 0 peak/worst 2.031650304794 1.28490460646 branch count - complete paths 0
+
+ flip primary folds AA AB BA BB
+arm 1only held joint rest rest+1 all7 all3 | %single held rest triple
+solo 220 0 0 0 0 0 0 | 98.470 57.892 57.892 50.998
+all 0 0 0 0 0 0 0 | 74.325 58.649 58.649 51.486
+shuffle 0 0 0 0 0 0 0 | 70.884 54.028 51.678 50.964
+hold 0 0 0 0 0 0 0 | 76.943 39.471 69.714 52.316
+hold pct and Wilson 0.000 0.000 1.478
+hold - solo pp and paired CI 0.000 0.000 0.000
+hold - shuffle pp and paired CI 0.000 0.000 0.000
+passes False
+hold by omission: old held joint rest known all7 all3 | held % solo shuffle hold all
+AA 0 0 0 0 0 0 0 | 52.881 54.297 32.935 58.569
+AB 0 0 0 0 0 0 0 | 62.720 53.809 45.508 62.427
+BA 0 0 0 0 0 0 0 | 63.135 53.906 45.337 62.280
+BB 0 0 0 1 0 0 0 | 52.832 54.102 34.106 51.318
+hold single held rest % by length and phase
+d 0 77.568 39.905 69.788
+d 3 76.318 39.038 69.641
+phase 1 77.189 40.088 67.566
+phase 2 76.697 38.855 71.863
+hold phase1+2 paired mean held % point differences, unadjusted descriptive intervals
+vs solo -18.420 -19.495 -17.334
+vs shuffle -14.557 -15.601 -13.556
+triple same first pair % 55.547
+triple opposite first pair % 49.084
+equal M, need both histories: correct F / after replacing both traces by mean / eligible 173 0 8192
+world pairs changed F/total; same forced F fixed G and writes checked 5722 16384 32768
+opposite histories natural equal F: changed G, write, eligible, total 242 6121 6121 8192
+opposite histories fixed F: changed z, write, G, recovered h, correct rule, total; min/max write norm
+16384 16384 624 608 288 16384 0.002698192100973 0.02747085195121
+
+ set primary folds AA AB BA BB
+arm 1only held joint rest rest+1 all7 all3 | %single held rest triple
+solo 256 13 13 13 13 13 2 | 100.000 93.414 93.414 86.974
+all 223 217 206 217 206 206 83 | 99.711 99.692 99.692 98.492
+shuffle 13 1 1 0 0 0 0 | 93.703 85.904 84.326 84.504
+hold 196 2 2 218 187 2 0 | 99.727 90.372 99.814 94.918
+hold pct and Wilson 0.781 0.215 2.803
+hold - solo pp and paired CI -4.297 -8.203 -0.781
+hold - shuffle pp and paired CI 0.391 -1.172 2.344
+passes False
+hold by omission: old held joint rest known all7 all3 | held % solo shuffle hold all
+AA 222 138 128 237 214 124 32 | 98.645 94.128 94.641 99.646
+AB 231 34 34 233 223 34 7 | 88.293 78.796 86.255 99.817
+BA 230 32 31 237 222 31 8 | 88.660 76.953 86.450 99.646
+BB 228 119 116 242 224 115 28 | 98.059 93.738 94.141 99.658
+hold single held rest % by length and phase
+d 0 99.825 90.594 99.841
+d 3 99.630 90.149 99.786
+phase 1 99.744 91.028 99.807
+phase 2 99.711 89.716 99.821
+hold phase1+2 paired mean held % point differences, unadjusted descriptive intervals
+vs solo -3.043 -3.574 -2.521
+vs shuffle 4.468 3.812 5.106
+equal M, need both histories: correct F / after replacing both traces by mean / eligible 3366 0 4096
+world pairs changed F/total; same forced F fixed G and writes checked 11906 32768 65536
+opposite histories natural equal F: changed G, write, eligible, total 459 11503 11503 16384
+opposite histories fixed F: changed z, write, G, recovered h, correct rule, total; min/max write norm
+32768 32768 1248 1216 12096 32768 0.002698192100973 0.02747085195121
+
+ order primary folds AB BA
+arm 1only held joint rest rest+1 all7 all3 | %single held rest triple
+solo 227 0 0 0 0 0 0 | 99.150 54.248 56.108 63.257
+all 0 56 0 0 0 0 0 | 75.997 92.651 82.418 69.484
+shuffle 0 0 0 0 0 0 0 | 75.122 48.627 59.424 57.653
+hold 0 0 0 0 0 0 0 | 74.451 38.159 86.806 61.095
+hold pct and Wilson 0.000 0.000 1.478
+hold - solo pp and paired CI 0.000 0.000 0.000
+hold - shuffle pp and paired CI 0.000 0.000 0.000
+passes False
+hold by omission: old held joint rest known all7 all3 | held % solo shuffle hold all
+AA 0 0 0 1 0 0 0 | 56.873 62.720 61.536 77.344
+AB 0 0 0 0 0 0 0 | 53.552 47.937 38.489 93.335
+BA 0 0 0 0 0 0 0 | 54.944 49.316 37.830 91.968
+BB 0 0 0 0 0 0 0 | 57.202 62.781 61.438 77.258
+hold single held rest % by length and phase
+d 0 76.713 39.258 85.669
+d 3 72.188 37.061 87.944
+phase 1 73.771 37.427 87.170
+phase 2 75.130 38.892 86.442
+hold phase1+2 paired mean held % point differences, unadjusted descriptive intervals
+vs solo -16.089 -17.456 -14.722
+vs shuffle -10.468 -12.054 -8.850
+equal M, need both histories: correct F / after replacing both traces by mean / eligible 0 0 0
+world pairs changed F/total; same forced F fixed G and writes checked 5736 16384 32768
+opposite histories natural equal F: changed G, write, eligible, total 308 7446 7446 8192
+opposite histories fixed F: changed z, write, G, recovered h, correct rule, total; min/max write norm
+16384 16384 656 648 7864 16384 0.002698192100973 0.02177031432234
+Duplicated interventions across worlds or polarities are paired checks, not independent samples.

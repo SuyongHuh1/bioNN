@@ -1,0 +1,11 @@
+Matched same singles, 30,720 without double writes vs 61,440 hold; exploratory.
+task subset %without %with delta pp, descriptive paired 95% interval, improved tied worse
+flip single 94.352 76.943 -17.409 -18.193 -16.626 0 0 256
+flip held 55.786 39.471 -16.315 -17.303 -15.314 3 7 246
+flip rest 55.786 69.714 13.928 13.078 14.785 247 1 8
+set single 99.967 99.727 -0.24 -0.344 -0.151 3 196 57
+set held 94.003 90.372 -3.632 -4.199 -3.094 36 25 195
+set rest 94.003 99.814 5.811 5.374 6.266 246 10 0
+order single 97.302 74.451 -22.852 -23.537 -22.162 0 0 256
+order held 54.944 38.159 -16.785 -18.152 -15.442 12 6 238
+order rest 56.986 86.806 29.82 28.979 30.654 256 0 0

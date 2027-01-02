@@ -1,0 +1,11 @@
+Independently matched complete test counts: 32768
+mean interaction avg / positive seeds 0.15352482 256
+mean trained pair contrast avg / positive seeds 0.35662216 256
+mean omitted pair contrast avg / positive seeds -0.45576721 0
+necessary threshold (.75 seen) avg / positive seeds 0.26746662 256
+held signed contrast nonpositive 6731 of 8192
+positive trained contrast and nonpositive held 6731
+threshold 1e-06 proper both worlds; both completions all folds 255 254
+threshold 0.0001 proper both worlds; both completions all folds 243 240
+threshold 0.001 proper both worlds; both completions all folds 94 61
+lowest across worlds/omissions, medians 0.00076758 0.00059766
