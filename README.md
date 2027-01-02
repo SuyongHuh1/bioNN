@@ -1,5 +1,9 @@
 # bioNN · 경험이 연산 회로에 남는 조건
 
+> **Q3 · 연구 기준 2027-01-02** · [연구 정의와 새 세션용 문구](docs/PROCESS-MEMORY.md) · [수학·뇌과학·회로 점검](docs/paper/Q3-PROCESS-REVIEW.md)
+>
+> 뇌를 본뜬 국소 상호작용으로 기억이 경험의 프로세스에 맞게 자동정렬되고, 그 흐름에서 생긴 맥락이 기억 구조와 활동을 통해 다음 사고와 학습에 직접 쓰이는가를 검증한다. 아래의 본줄기와 다음 작업 표기는 각 기록 당시의 판단이다. Q3의 목적은 위 기준을 먼저 읽는다.
+
 > **2027-01-02 · Q3 Collective** — [온라인 블록 선택과 순차 학습](experiments/bioF7Q3Collective/process/trace/online/README.md) · [역할 분화 미해결](experiments/bioF7Q3Collective/process/trace/roles/OPEN.md).
 
 

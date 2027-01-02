@@ -1,10 +1,14 @@
 # Q3의 다음 (2026-12-30)
 
+> **Q3 · 연구 기준 2027-01-02** · [연구 정의와 새 세션용 문구](PROCESS-MEMORY.md) · [수학·뇌과학·회로 점검](paper/Q3-PROCESS-REVIEW.md)
+>
+> Q3의 다음 세션은 위 기준의 복사용 문구로 시작한다. 아래의 소자 전환과 모델 고정은 당시 계획이다.
+
 > **2027-01-01 · Q3 별도 후보** [대화 기록과 회복·누적 실험](../experiments/bioF7Q3Collective/) · [반복 상한과 시간 한계](../experiments/bioF7Q3Collective/timing.md). 기존 본선 유지. 다음은 집단이 섞인 예외에서 오발 검증.
 
 [기여점](CONTRIBUTIONS.md) · [총 스펙](../experiments/bioF7Q3Spec/) · [실험 지도](MAP.md). L18과 Org 계열의 다음 작업은 [NEXT](NEXT.md)와 [PROMPT](PROMPT.md)에 따로 있다.
 
-## 새 세션을 여는 말
+## 2026-12-30 당시 문구 · 현재 Q3에는 [새 시작 문구](PROCESS-MEMORY.md#새-세션용-문구)를 사용한다
 ```
 https://github.com/SuyongHuh1/bioNN 의 Q3 연구를 이어서 하자.
 docs/CONTRIBUTIONS.md와 docs/Q3-NEXT.md부터 읽어줘.

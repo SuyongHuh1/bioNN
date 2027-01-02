@@ -1,0 +1,6 @@
+d n normal reversed joint R_only b_only preZ_swap preZ_clear postZ_clear postZ_swap postX_swap restored
+0 128 128 128 128 128 0 128 0 128 128 128 128
+1 128 128 128 128 128 0 128 0 128 128 128 128
+2 128 121 122 121 58 0 121 0 121 121 121 121
+4 128 5 4 2 0 0 2 0 2 2 2 2
+8 128 0 0 0 0 0 0 0 0 0 0 0

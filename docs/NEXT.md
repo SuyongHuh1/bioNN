@@ -1,5 +1,9 @@
 # 다음 작업 · 중간점검 ② 이후
 
+> **Q3 · 연구 기준 2027-01-02** · [연구 정의와 새 세션용 문구](PROCESS-MEMORY.md) · [수학·뇌과학·회로 점검](paper/Q3-PROCESS-REVIEW.md)
+>
+> Q3의 전체 목적은 위 문서에서 확인한다. 아래의 방향과 기여는 해당 시점 및 모델에 한정한다.
+
 > **2027-01-02 · Q3 Collective** — [온라인 블록 선택과 순차 학습](../experiments/bioF7Q3Collective/process/trace/online/README.md) · [역할 분화 미해결](../experiments/bioF7Q3Collective/process/trace/roles/OPEN.md). 이 기록은 Q3 갈래에만 적용한다. L/Org의 다음 실험과 확인 시드 보류는 유지한다.
 
 
