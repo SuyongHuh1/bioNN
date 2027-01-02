@@ -1,0 +1,21 @@
+R open semicircle: count and frequency [(16, 9), (17, 15), (18, 9)]
+L seeds >18, all, recover, lengths reversed, total joint 0 0 0 0 560
+R seeds >18, all, recover, lengths reversed, total joint 0 0 199 321 740
+V seeds >18, all, recover, lengths reversed, total joint 0 0 107 349 1193
+K seeds >18, all, recover, lengths reversed, total joint 0 0 4 1 624
+A seeds >18, all, recover, lengths reversed, total joint 87 23 0 0 4277
+T seeds >18, all, recover, lengths reversed, total joint 119 28 0 0 4939
+S seeds >18, all, recover, lengths reversed, total joint 0 0 2 0 135
+W seeds >18, all, recover, lengths reversed, total joint 117 25 3 0 4716
+P seeds >18, all, recover, lengths reversed, total joint 0 0 2 131 1492
+moveU A 188 before -> after 163 113 diff pp -26.596 [-33.524, -19.681]
+moveU T 188 before -> after 171 70 diff pp -53.723 [-61.170, -46.277]
+moveU T-A after pp -22.872 [-31.915, -13.830]
+moveV A 186 before -> after 161 104 diff pp -30.645 [-38.172, -23.118]
+moveV T 186 before -> after 173 76 diff pp -52.151 [-59.677, -44.624]
+moveV T-A after pp -15.054 [-23.656, -6.452]
+A inactive minus equal-size random, reversed pp 58.594 [52.734, 64.453]
+T inactive minus equal-size random, reversed pp 60.547 [54.297, 66.406]
+A all active radius 0.9375
+T all active radius 0.8664672335
+All 30 partial/zero masks checked

@@ -1,0 +1,49 @@
+diagnosis.csv 7168 76e629354b8b5f3070a2ab255247f6169ac62883c29c0e2e195043d203f83326
+A n path normal reverse neither bad | normal reverse among initially correct | mean replaced cells
+intact 256 256 223 0 33 0 | 223 0 | 0.0
+inactive 256 256 0 221 35 0 | 0 221 | 27.996
+active 256 256 221 0 35 0 | 221 0 | 20.004
+random 256 256 21 71 164 0 | 21 71 | 27.996
+full 256 256 0 223 33 0 | 0 223 | 48.0
+moveU 256 256 173 0 83 0 | 168 0 | 0.0
+  moved=0 68 68 60 0 8 0 | 60 0 | 0.0
+  moved=1 188 188 113 0 75 0 | 108 0 | 0.0
+moveV 256 256 166 0 90 0 | 161 0 | 0.0
+  moved=0 70 70 62 0 8 0 | 62 0 | 0.0
+  moved=1 186 186 104 0 82 0 | 99 0 | 0.0
+S n path normal reverse neither bad | normal reverse among initially correct | mean replaced cells
+intact 256 256 7 0 249 0 | 7 0 | 0.0
+inactive 256 256 0 7 249 0 | 0 7 | 27.996
+active 256 256 7 0 249 0 | 7 0 | 20.004
+random 256 256 0 3 253 0 | 0 3 | 27.996
+full 256 256 0 7 249 0 | 0 7 | 48.0
+moveU 256 256 2 0 254 0 | 2 0 | 0.0
+  moved=0 68 68 2 0 66 0 | 2 0 | 0.0
+  moved=1 188 188 0 0 188 0 | 0 0 | 0.0
+moveV 256 256 3 0 253 0 | 3 0 | 0.0
+  moved=0 70 70 3 0 67 0 | 3 0 | 0.0
+  moved=1 186 186 0 0 186 0 | 0 0 | 0.0
+T n path normal reverse neither bad | normal reverse among initially correct | mean replaced cells
+intact 256 256 236 0 20 0 | 236 0 | 0.0
+inactive 256 256 0 236 20 0 | 0 236 | 27.996
+active 256 256 236 0 20 0 | 236 0 | 20.004
+random 256 256 29 81 146 0 | 29 81 | 27.996
+full 256 256 0 236 20 0 | 0 236 | 48.0
+moveU 256 256 135 0 121 0 | 132 0 | 0.0
+  moved=0 68 68 65 0 3 0 | 65 0 | 0.0
+  moved=1 188 188 70 0 118 0 | 67 0 | 0.0
+moveV 256 256 139 0 117 0 | 137 0 | 0.0
+  moved=0 70 70 63 0 7 0 | 63 0 | 0.0
+  moved=1 186 186 76 0 110 0 | 74 0 | 0.0
+U n path normal reverse neither bad | normal reverse among initially correct | mean replaced cells
+intact 256 256 221 0 35 0 | 221 0 | 0.0
+inactive 256 256 0 216 40 0 | 0 216 | 24.715
+active 256 256 216 0 40 0 | 216 0 | 23.285
+random 256 256 39 59 158 0 | 39 59 | 24.715
+full 256 256 0 221 35 0 | 0 221 | 48.0
+moveU 256 256 113 0 143 0 | 108 0 | 0.0
+  moved=0 68 68 60 0 8 0 | 60 0 | 0.0
+  moved=1 188 188 53 0 135 0 | 48 0 | 0.0
+moveV 256 256 119 0 137 0 | 116 0 | 0.0
+  moved=0 70 70 58 0 12 0 | 58 0 | 0.0
+  moved=1 186 186 61 0 125 0 | 58 0 | 0.0
