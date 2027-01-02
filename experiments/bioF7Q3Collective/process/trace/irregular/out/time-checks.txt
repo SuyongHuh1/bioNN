@@ -1,0 +1,11 @@
+time-dev.csv 763632dd30375ef16cfe5f9ca5ed185c90b5382a2ed31fccdffb5858ddb27bc2
+time-test.csv 25ad23e4ff74762583019d2c151985c1441fd6233ca7cf54d03bc482467d908b
+bits burst,clock,frozen,g0,g08,g32,g4,grid,h02,h1,h2,high,i08,i4,iid,lag,low,m08,mix,off,skew
+robust strata 0 / 72 max N 58
+pre sep h1 minimum 256 h2 maximum 0
+grid N [256, 0, 0, 256, 256, 0, 0, 256]
+763632dd30375ef16cfe5f9ca5ed185c90b5382a2ed31fccdffb5858ddb27bc2  time-dev.csv
+25ad23e4ff74762583019d2c151985c1441fd6233ca7cf54d03bc482467d908b  time-test.csv
+15eb7ec615f8d1e652b0fb291df1fa1c2349691ec28491b4115af7269c8829d9  time-means.csv
+449bac0dcba14a9ccb479e9092599c6a7f18844bcb9f141a8f973d3fd10f3f39  time-effects.csv
+d0954cd470b6ad4cd23c0333d0f02a4f444ba0e175dcf6f74678a164551f7885  time-flags.csv
