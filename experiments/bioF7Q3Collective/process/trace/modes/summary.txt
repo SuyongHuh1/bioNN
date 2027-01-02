@@ -1,0 +1,219 @@
+N 256 percent. Seed bootstrap 95% for means, Wilson 95% for successes
+L unseen29 0.189 [0.094, 0.296] count 14
+L joint789 0.000 [0.000, 1.478] count 0
+L middle 0.000 [0.000, 1.478] count 0
+L uniform33 6.392 [6.072, 6.723] count 540
+R unseen29 3.300 [2.694, 3.920] count 245
+R joint789 0.391 [0.069, 2.179] count 1
+R middle 100.000 [98.522, 100.000] count 256
+R uniform33 7.955 [7.102, 8.807] count 672
+V unseen29 5.415 [4.822, 6.034] count 402
+V joint789 0.000 [0.000, 1.478] count 0
+V middle 100.000 [98.522, 100.000] count 256
+V uniform33 13.873 [13.281, 14.489] count 1172
+K unseen29 0.647 [0.485, 0.808] count 48
+K joint789 0.000 [0.000, 1.478] count 0
+K middle 98.828 [96.612, 99.601] count 253
+K uniform33 7.268 [6.771, 7.753] count 614
+A unseen29 44.599 [41.285, 47.993] count 3311
+A joint789 84.375 [79.423, 88.311] count 216
+A middle 99.219 [97.197, 99.785] count 254
+A uniform33 51.207 [48.272, 54.214] count 4326
+S unseen29 0.929 [0.350, 1.643] count 69
+S joint789 1.562 [0.609, 3.948] count 4
+S middle 1.953 [0.837, 4.490] count 5
+S uniform33 1.705 [0.923, 2.616] count 144
+T unseen29 53.044 [49.798, 56.344] count 3938
+T joint789 91.016 [86.880, 93.939] count 233
+T middle 99.219 [97.197, 99.785] count 254
+T uniform33 58.700 [55.824, 61.613] count 4959
+U unseen29 45.043 [41.447, 48.734] count 3344
+U joint789 80.078 [74.757, 84.510] count 205
+U middle 97.266 [94.464, 98.669] count 249
+U uniform33 51.468 [48.248, 54.723] count 4348
+A minus arm, unseen29. Paired percentage points. Six intervals, tail .05/12
+L 44.410 [39.974, 49.030] wins losses 251 0
+R 41.298 [36.907, 45.946] wins losses 248 3
+V 39.184 [34.900, 43.624] wins losses 241 5
+K 43.952 [39.525, 48.527] wins losses 251 0
+S 43.669 [39.238, 48.271] wins losses 250 1
+T -8.446 [-14.045, -2.842] wins losses 95 145
+descriptive A minus U -0.445 [-4.594, 3.691]
+A superiority, joint789, middle, exceed 18/33, integrated False False True False False
+
+ L counts per length d=0..32
+common 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256
+f 256 204 111 46 16 3 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+g 256 241 177 74 29 12 3 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+joint 256 191 77 14 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+strict 234 184 76 13 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+one 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+seen four pooled 526 / 1024 all 33 0
+AB 7+8+9 all common=256 old=256 f=0 g=0 swapF=0 eraseF=256 swapG=0 keep=0 one=0 joint=0 strict=0 unseen29 mean 0.189%
+tailA 7+8+9 all common=256 old=256 f=0 g=0 swapF=0 eraseF=256 swapG=0 keep=1 one=0 joint=0 strict=0 unseen29 mean 0.000%
+tailB 7+8+9 all common=256 old=256 f=0 g=0 swapF=0 eraseF=256 swapG=0 keep=0 one=0 joint=0 strict=0 unseen29 mean 0.000%
+both tails 789 0
+triple successes, both polarities: left middle right
+noAA 245 0 243
+noAB 57 0 256
+noBA 256 0 61
+noBB 247 0 246
+max voltage, worst, seeds worst>=2, failed tasks, failed seeds 1.0 1.118884886573 0 0 0
+AB mean used edges/call at training 0.00000, n=256
+
+ R counts per length d=0..32
+common 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256
+f 135 217 146 0 0 0 3 125 110 8 0 0 0 29 57 16 0 0 0 1 17 13 0 0 0 0 5 8 1 0 0 0 0
+g 174 244 214 7 1 0 46 194 198 43 1 0 0 99 143 67 1 0 0 24 73 48 1 0 0 1 26 29 5 0 0 0 4
+joint 92 208 127 0 0 0 0 98 89 1 0 0 0 9 31 5 0 0 0 0 6 3 0 0 0 0 1 2 0 0 0 0 0
+strict 52 135 102 0 0 0 0 81 78 1 0 0 0 7 31 5 0 0 0 0 6 3 0 0 0 0 1 2 0 0 0 0 0
+one 2 3 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+seen four pooled 427 / 1024 all 33 0
+AB 7+8+9 all common=256 old=256 f=8 g=40 swapF=8 eraseF=256 swapG=40 keep=14 one=0 joint=1 strict=1 unseen29 mean 3.300%
+tailA 7+8+9 all common=256 old=256 f=4 g=13 swapF=4 eraseF=256 swapG=13 keep=17 one=0 joint=0 strict=0 unseen29 mean 3.341%
+tailB 7+8+9 all common=256 old=256 f=9 g=36 swapF=9 eraseF=256 swapG=36 keep=20 one=0 joint=4 strict=3 unseen29 mean 4.580%
+both tails 789 0
+triple successes, both polarities: left middle right
+noAA 256 256 256
+noAB 256 256 256
+noBA 256 256 256
+noBB 256 256 256
+max voltage, worst, seeds worst>=2, failed tasks, failed seeds 1.964485168457 0.9213230698172 0 0 0
+AB mean used edges/call at training 48.00000, n=256
+
+ V counts per length d=0..32
+common 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256
+f 253 255 247 203 21 0 0 0 1 86 106 23 0 0 0 1 35 25 0 0 0 0 1 6 0 0 0 0 0 0 0 0 0
+g 256 256 254 248 101 0 0 0 3 165 209 85 0 0 0 3 102 82 2 0 0 0 14 38 9 0 0 0 0 9 8 0 0
+joint 253 255 247 199 15 0 0 0 0 64 95 12 0 0 0 0 20 11 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0
+strict 202 206 217 180 15 0 0 0 0 55 91 12 0 0 0 0 19 11 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0
+one 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+seen four pooled 770 / 1024 all 33 0
+AB 7+8+9 all common=256 old=256 f=0 g=0 swapF=0 eraseF=256 swapG=0 keep=0 one=0 joint=0 strict=0 unseen29 mean 5.415%
+tailA 7+8+9 all common=256 old=256 f=0 g=0 swapF=0 eraseF=256 swapG=0 keep=16 one=0 joint=0 strict=0 unseen29 mean 0.067%
+tailB 7+8+9 all common=256 old=256 f=0 g=0 swapF=0 eraseF=256 swapG=0 keep=15 one=0 joint=0 strict=0 unseen29 mean 0.054%
+both tails 789 0
+triple successes, both polarities: left middle right
+noAA 256 256 256
+noAB 256 256 256
+noBA 256 256 256
+noBB 256 256 256
+max voltage, worst, seeds worst>=2, failed tasks, failed seeds 1.912306308746 0.8388852363885 0 0 0
+AB mean used edges/call at training 48.00000, n=256
+
+ K counts per length d=0..32
+common 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256
+f 230 231 187 85 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+g 225 227 211 136 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+joint 204 207 155 48 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+strict 193 201 151 46 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+one 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+seen four pooled 566 / 1024 all 33 0
+AB 7+8+9 all common=256 old=256 f=0 g=0 swapF=0 eraseF=256 swapG=0 keep=1 one=0 joint=0 strict=0 unseen29 mean 0.647%
+tailA 7+8+9 all common=256 old=256 f=0 g=1 swapF=0 eraseF=256 swapG=1 keep=3 one=0 joint=0 strict=0 unseen29 mean 0.000%
+tailB 7+8+9 all common=256 old=256 f=0 g=0 swapF=0 eraseF=256 swapG=0 keep=1 one=0 joint=0 strict=0 unseen29 mean 0.000%
+both tails 789 0
+triple successes, both polarities: left middle right
+noAA 256 256 256
+noAB 256 253 256
+noBA 256 254 256
+noBB 256 256 256
+max voltage, worst, seeds worst>=2, failed tasks, failed seeds 4.037087440491 2.595316109006 23 0 0
+AB mean used edges/call at training 48.00000, n=256
+
+ A counts per length d=0..32
+common 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256
+f 256 256 253 251 250 243 239 235 228 219 202 192 179 161 150 135 124 110 100 92 81 76 69 65 61 54 50 47 45 43 38 36 34
+g 256 256 256 256 256 255 252 248 244 236 230 221 209 195 185 172 164 148 142 129 121 115 103 98 89 84 75 71 66 63 62 56 52
+joint 256 256 253 251 250 243 239 234 227 216 201 187 176 152 141 124 113 97 89 82 72 68 60 54 48 43 37 33 29 27 26 22 20
+strict 240 244 244 243 243 235 230 228 221 210 193 180 168 147 134 119 106 91 84 77 68 65 57 52 46 41 35 31 28 27 26 22 20
+one 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+seen four pooled 1015 / 1024 all 33 20
+AB 7+8+9 all common=256 old=256 f=219 g=236 swapF=219 eraseF=256 swapG=236 keep=237 one=0 joint=216 strict=210 unseen29 mean 44.599%
+tailA 7+8+9 all common=256 old=256 f=20 g=53 swapF=20 eraseF=256 swapG=53 keep=58 one=0 joint=18 strict=16 unseen29 mean 3.691%
+tailB 7+8+9 all common=256 old=256 f=38 g=76 swapF=38 eraseF=256 swapG=76 keep=81 one=0 joint=32 strict=31 unseen29 mean 6.169%
+both tails 789 9
+triple successes, both polarities: left middle right
+noAA 254 255 256
+noAB 256 255 256
+noBA 256 256 256
+noBB 256 256 256
+max voltage, worst, seeds worst>=2, failed tasks, failed seeds 2.149712562561 1.315658273857 0 0 0
+AB mean used edges/call at training 21.98205, n=256
+d 0 joint cutOrder cutCommon pulse, clear hits=1, median norm df dg 256 6 187 187 16 0.538209 1.778039 2.006228
+d 1 joint cutOrder cutCommon pulse, clear hits=1, median norm df dg 256 5 126 244 12 0.468675 1.693653 1.897097
+d 2 joint cutOrder cutCommon pulse, clear hits=1, median norm df dg 253 4 82 250 9 0.431457 1.565888 1.74178
+d 3 joint cutOrder cutCommon pulse, clear hits=1, median norm df dg 251 4 64 248 8 0.408369 1.464629 1.618247
+d 4 joint cutOrder cutCommon pulse, clear hits=1, median norm df dg 250 4 50 247 7 0.391043 1.379438 1.525717
+d 5 joint cutOrder cutCommon pulse, clear hits=1, median norm df dg 243 3 45 242 8 0.379239 1.315093 1.452043
+d 6 joint cutOrder cutCommon pulse, clear hits=1, median norm df dg 239 3 36 238 9 0.368882 1.264336 1.390712
+d 7 joint cutOrder cutCommon pulse, clear hits=1, median norm df dg 234 1 30 233 6 0.358484 1.212352 1.331514
+d 8 joint cutOrder cutCommon pulse, clear hits=1, median norm df dg 227 4 29 227 6 0.348508 1.16714 1.28465
+d 9 joint cutOrder cutCommon pulse, clear hits=1, median norm df dg 216 4 27 213 7 0.338066 1.128756 1.242002
+d 12 joint cutOrder cutCommon pulse, clear hits=1, median norm df dg 176 3 22 178 8 0.30728 1.024479 1.126844
+d 16 joint cutOrder cutCommon pulse, clear hits=1, median norm df dg 113 5 19 113 12 0.270774 0.901934 0.992124
+d 24 joint cutOrder cutCommon pulse, clear hits=1, median norm df dg 48 0 12 48 5 0.210069 0.699419 0.769559
+d 32 joint cutOrder cutCommon pulse, clear hits=1, median norm df dg 20 1 4 20 4 0.162951 0.542347 0.596946
+789 cutOrder post, lost, gained 0 216 0
+789 cutCommon post, lost, gained 27 190 1
+789 pulse post, lost, gained 213 3 0
+
+ S counts per length d=0..32
+common 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256
+f 36 22 14 13 12 10 10 8 7 6 4 4 3 2 2 2 2 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+g 90 76 64 61 52 37 31 26 19 19 15 14 8 7 6 5 5 4 3 3 2 2 2 1 1 1 1 1 1 1 1 1 1
+joint 30 19 14 13 12 10 10 7 6 4 3 3 2 2 2 2 2 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+strict 29 18 14 13 12 10 10 7 6 4 3 3 2 2 2 2 2 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+one 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+seen four pooled 75 / 1024 all 33 0
+AB 7+8+9 all common=256 old=256 f=6 g=18 swapF=6 eraseF=256 swapG=18 keep=27 one=0 joint=4 strict=4 unseen29 mean 0.929%
+tailA 7+8+9 all common=256 old=256 f=0 g=0 swapF=0 eraseF=256 swapG=0 keep=0 one=0 joint=0 strict=0 unseen29 mean 0.000%
+tailB 7+8+9 all common=256 old=256 f=0 g=0 swapF=0 eraseF=256 swapG=0 keep=0 one=0 joint=0 strict=0 unseen29 mean 0.000%
+both tails 789 0
+triple successes, both polarities: left middle right
+noAA 39 20 256
+noAB 256 253 256
+noBA 256 251 256
+noBB 256 22 44
+max voltage, worst, seeds worst>=2, failed tasks, failed seeds 1.0 1.342699434751 0 0 0
+AB mean used edges/call at training 0.00000, n=256
+
+ T counts per length d=0..32
+common 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256
+f 256 255 255 255 255 254 249 246 242 237 230 221 209 202 186 174 162 155 137 127 118 113 106 99 89 80 69 62 57 56 47 46 44
+g 256 256 256 256 255 255 254 253 252 246 240 237 229 222 210 194 183 169 155 142 133 123 114 106 97 94 88 83 78 69 68 63 56
+joint 256 255 255 255 255 254 249 245 241 233 226 217 204 195 178 162 149 140 122 112 100 92 82 76 69 62 53 49 41 38 35 32 27
+strict 244 246 249 250 250 248 244 238 233 225 219 209 196 189 172 158 146 136 118 109 96 88 79 74 67 61 53 49 41 38 35 32 27
+one 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+seen four pooled 1021 / 1024 all 33 27
+AB 7+8+9 all common=256 old=256 f=237 g=246 swapF=237 eraseF=256 swapG=246 keep=249 one=0 joint=233 strict=225 unseen29 mean 53.044%
+tailA 7+8+9 all common=256 old=256 f=39 g=95 swapF=39 eraseF=256 swapG=95 keep=101 one=0 joint=33 strict=32 unseen29 mean 8.473%
+tailB 7+8+9 all common=256 old=256 f=72 g=134 swapF=72 eraseF=256 swapG=134 keep=118 one=0 joint=70 strict=67 unseen29 mean 14.453%
+both tails 789 23
+triple successes, both polarities: left middle right
+noAA 255 255 256
+noAB 256 256 256
+noBA 256 255 256
+noBB 256 256 256
+max voltage, worst, seeds worst>=2, failed tasks, failed seeds 2.046284914017 1.28455789676 0 0 0
+AB mean used edges/call at training 21.98205, n=256
+
+ U counts per length d=0..32
+common 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256 256
+f 255 254 250 248 245 241 236 226 219 206 190 182 164 151 142 130 118 111 104 97 83 76 67 65 62 59 57 54 53 50 47 40 37
+g 256 256 256 256 256 254 253 250 245 235 221 210 202 192 175 163 150 142 133 120 109 103 96 94 87 82 78 74 70 66 60 58 55
+joint 255 254 250 248 245 241 236 225 219 205 189 179 161 148 136 124 112 105 95 89 76 69 62 61 55 51 46 42 41 38 35 30 26
+strict 243 246 243 242 237 235 231 219 213 201 183 174 158 144 132 119 109 102 92 86 72 65 58 57 53 49 44 40 39 36 34 29 25
+one 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+seen four pooled 1004 / 1024 all 33 26
+AB 7+8+9 all common=256 old=256 f=206 g=235 swapF=206 eraseF=256 swapG=235 keep=224 one=0 joint=205 strict=199 unseen29 mean 45.043%
+tailA 7+8+9 all common=256 old=256 f=31 g=90 swapF=31 eraseF=256 swapG=90 keep=73 one=0 joint=29 strict=29 unseen29 mean 5.738%
+tailB 7+8+9 all common=256 old=256 f=45 g=114 swapF=45 eraseF=256 swapG=114 keep=89 one=0 joint=44 strict=43 unseen29 mean 10.102%
+both tails 789 15
+triple successes, both polarities: left middle right
+noAA 254 255 256
+noAB 256 252 256
+noBA 256 253 256
+noBB 256 253 254
+max voltage, worst, seeds worst>=2, failed tasks, failed seeds 4.249367713928 2.071948084138 1 0 0
+AB mean used edges/call at training 29.08570, n=256
