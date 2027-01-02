@@ -1,0 +1,15 @@
+pulse passes per env, absolute / also beats adapt
+burst 0 0 8
+clock 0 0 8
+grid 0 0 8
+iid 0 0 8
+mix 0 0 8
+shuffled 0 0 8
+skew 0 0 8
+partial True additional False
+10abcbd2d0fef04ad5cad32c0e42dd5b3baa450c7e029c2f25c7b88e8fd62fea  dev.csv
+8affa10ef8586b0c2bc97d59438e0a7ba95bfda6749d87e673092b78df6be5b5  test.csv
+348c5aa5549499d737084c7a9620a30a2e9319d4e68650e9cba4930501cce645  means.csv
+d6269499a9e781b1ed779833d45bf57175dd8b77595c584977766d576a4913f7  effects.csv
+05ca81d11494374eb3320beb95d7e9586b606229cea4ba455f49ba840ade36c1  null.csv
+b0a5e72e10ea826c5c92f066a807e24dd0f397a8e5a64d3c979fb229577ea509  primary.csv
