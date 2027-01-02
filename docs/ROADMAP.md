@@ -1,3 +1,9 @@
+> **2027-01-02 · Q3 · [혼합 길이와 입력에 따른 이웃 전달](../experiments/bioF7Q3Collective/process/trace/modes/README.md)** · [연구 기준](PROCESS-MEMORY.md) · [상한과 수식](../experiments/bioF7Q3Collective/process/trace/modes/math.md) · [생물학적 한계](../experiments/bioF7Q3Collective/process/trace/modes/biology.md) · [재현](../experiments/bioF7Q3Collective/process/trace/modes/REPRODUCE.md)
+>
+> 48개 전하와 기존 국소학습을 유지하고, 해당 입력이 닿는 자리에서만 이웃 전하를 받게 했다. 첫 후보 A는 탈락했다. 부호가 다른 대조 T를 독립적으로 다시 등록해 검증했다. 같은 판독에서 0~32단계 평균 58.46%로 R의 18/33 상한을 넘었고 7·8·9 동시 234/256, 가운데 255/256이다. 현재 입력이 닿지 않는 위치만 교환하면 별도 표본에서 성공했던 236개 모두 연산과 학습 결과가 반전됐다.
+>
+> 첫·끝 방문이 같은 두 과제의 7·8·9 동시 성공은 16/256이고, 중간 기호가 바뀌면 T가 A보다 약했다. T와 입력 접점 적응을 막은 W의 차이 구간은 0을 포함한다. 고리와 유지 규칙은 설계자가 부여했다. T는 반복을 견디는 비교 후보로 두고 L은 유지한다. 다음은 다른 사건이 들어온 자리가 이전 전하와 겹치는 효과와 그 사건의 의미를 분리하는 일이다. Align·Compete의 경험 기반 배선 검사는 별개다. 아래는 이전 기록이다.
+
 > **2027-01-02 · Q3 · [세포 간 교차결합과 시간 전이](../experiments/bioF7Q3Collective/process/trace/recurrence/README.md)** · [연구 기준](PROCESS-MEMORY.md) · [수식과 반례](../experiments/bioF7Q3Collective/process/trace/recurrence/math.md) · [뇌 근거](../experiments/bioF7Q3Collective/process/trace/recurrence/biology.md) · [재현](../experiments/bioF7Q3Collective/process/trace/recurrence/REPRODUCE.md)
 >
 > 기존 48개 전하와 국소학습에 고정 교차선 48개를 더한 R을 시험했다. 과정에서 생긴 전하 차이가 이후 선택과 쓰기 방향을 바꿨다. noBA·noAB 포함 네 묶음에서 가운데 이력 구분은 256/256, d=8에 맞춰 배운 전체 판정은 218/256이다. d=0은 정상 F·G 256/256이지만 전하 제거 대조를 포함하면 167/256으로 비열등성에 미달했다. d=0만 학습한 같은 판독의 7·8·9 동시 성공은 0/256이다. 길이별로 다시 학습한 결과와 혼동하지 않는다. **통합 보류, L 유지.**
