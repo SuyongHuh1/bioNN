@@ -1,0 +1,15 @@
+fast axis 3 or 4 inputs, both signs, minimum relative margin 1/10
+nested interval cases with individual mask sequences enumerated 70
+64 undirected four-branch graphs, stable ordinary kernel, square minimum 7/64
+boost only, D asymptotic S margin 999/4048 0.2467885375494071
+boost only, both S and E repeatedly new, A=C at limit -29/412 -0.0703883495145631
+world, P after S, first E, first S return, limit, guaranteed P signed margin
+A +0.12500000 +0.61718750 +0.34033203 +0.30710938 3931/12800
+B +0.12500000 -0.50781250 -0.15185547 -0.10914063 1397/12800
+C -0.53125000 -0.32617188 -0.44152832 -0.26710937 3419/12800
+D -0.53125000 -0.79492188 -0.64660645 -0.87085937 5297/8192
+without move A=C as both recur 1/50
+S and E lower bound 47/128
+second target at the same source leaves neighbor scores 7/16 0 9/16
+without extra bit, P upper bound B -2945/8192
+without extra bit, P upper bound D -317/800

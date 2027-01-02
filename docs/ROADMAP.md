@@ -1,3 +1,9 @@
+> **2027-01-02 · Q3 · 구조 변경의 조건부 해** · [전체 판단](../experiments/bioF7Q3Collective/process/trace/structure/README.md) · [전파와 보존](../experiments/bioF7Q3Collective/process/trace/structure/transfer.md) · [경로와 관계](../experiments/bioF7Q3Collective/process/trace/structure/context.md) · [유리수 검산](../experiments/bioF7Q3Collective/process/trace/structure/checks.txt)
+>
+> 60249cd의 결과를 바탕으로 검토 범위 6e45d2e를 기록했다. 정확한 고정 사슬과 이상적 초기 상태에서 전용 4열 쓰기 네 배는 S 1회 뒤 E 단독 반복을 풀지만 S·E 혼합 반복의 A와 C 극한이 같다. 학습 잔차를 전용과 공유 한 묶음 및 편향에 나눠 쓰고 직전 두 가지의 마지막 관측 기호가 다르면 공유 쓰기를 직전 가지로 옮기면, 첫 E 이후 어떤 S·E 반복에서도 네 상황의 세 기호를 지키는 구성해가 있다. 추가 1비트 없이도 성립한다. 변화 유무 1비트를 더 두면 고정 목표에서 이동이 멈추며 이후 네 가지 고정 그래프의 안정성을 보일 수 있다.
+>
+> 새 시드의 성능 실험은 실행하지 않았고 기본 회로도 유지한다. 단서 없는 같은 경로의 두 번째 수정은 여전히 실패한다. noBA·noAB용 전위 범위 비교와 관측 구간 포함 증거는 별도 가설이다. 다음에는 실제 과거를 거친 쓰기, 경로 분리, 관계 학습을 구분하고 결합한다. 본실험은 미등록이다. 역할 분화와 장기 보존도 계속 열어 둔다. 아래는 이전 기록이다.
+
 > **2027-01-02 · Q3 · 첫 S 뒤에 E만 관측** · [판정](../experiments/bioF7Q3Collective/process/trace/redirect/README.md) · [등록](../experiments/bioF7Q3Collective/process/trace/redirect/plan.md) · [수식](../experiments/bioF7Q3Collective/process/trace/redirect/math.md) · [국소성](../experiments/bioF7Q3Collective/process/trace/redirect/context.md) · [재현](../experiments/bioF7Q3Collective/process/trace/redirect/REPRODUCE.md)
 >
 > 등록 9af0ff1, 구현 ea41a89. 직전에 변한 이웃의 공유 8열로 현재 가지의 공유 쓰기를 옮겼다. 첫 E만 바꾼 대조에서 P의 전위 상호작용 차이는 +0.03118 [0.02211, 0.04080]이다. 첫 G부터 적용한 주 조건에서 E 6회 후 P 네 답은 기존 10.06%, 이동 11.20%지만 전체 연산은 양쪽 10/3,072, 완주 0/256이다. 실패한 noBA·noAB도 미해결이다. 경로와 사슬을 주면 P 네 답은 0% → 100%지만 두 방식 모두 예외 B·D에서 S 정답률은 0%다.
