@@ -1,0 +1,25 @@
+bound-dev.csv 5ace786d120e279c2d1b7e23b74f1273f6fc17d0d5b2364e7480e3b8ada0cee8
+margin-dev.csv ac7ab55733093abfa1457f7ec12fe954b8dcb48a1ca36a7a5400976a2201ae49
+bound-test.csv 432db36bea3ea8c2de77ae2b9da5354912cf9f4642fbd80a82f65b478bf63ca1
+margin-test.csv 8542a83bc10c63fd5344f949354a02a4d0857dc780d9e37431fa204fa8fa5a1c
+error max 8.6050143352e-05 sign differences 0
+burst base / both 0 0
+clock base / both 1 201
+grid base / both 255 256
+iid base / both 0 56
+mix base / both 0 0
+shuffled base / both 0 54
+skew base / both 0 1
+d/h 0 0 four distinct J 256 pass True
+d/h 0 1 four distinct J 256 pass True
+d/h 0 2 four distinct J 256 pass True
+d/h 1 0 four distinct J 256 pass True
+d/h 1 1 four distinct J 256 pass True
+d/h 1 2 four distinct J 256 pass True
+5ace786d120e279c2d1b7e23b74f1273f6fc17d0d5b2364e7480e3b8ada0cee8  bound-dev.csv
+432db36bea3ea8c2de77ae2b9da5354912cf9f4642fbd80a82f65b478bf63ca1  bound-test.csv
+ac7ab55733093abfa1457f7ec12fe954b8dcb48a1ca36a7a5400976a2201ae49  margin-dev.csv
+8542a83bc10c63fd5344f949354a02a4d0857dc780d9e37431fa204fa8fa5a1c  margin-test.csv
+cc1eddf59f4d3a1907e33ff2bdf3a5f5448beaabbf600e9ee209799d274a5b53  bound-means.csv
+feb4322ca747e999996f56afe6c445fa0f6e7677d7ed9522ee8ce4fdd86f5b4c  bound-seeds.csv
+57d8f11cd8f01bdc42c0f9b2922c8f6dc69d1d998bff7a79ba28ee8dfcdb1268  margin-means.csv
