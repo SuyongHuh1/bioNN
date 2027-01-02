@@ -1,0 +1,14 @@
+validated seeds 4 + 256, rows/seed 1628
+givenN ok 0.0 complete 0 partial 0
+givenS ok 0.0 complete 0 partial 0
+late ok 0.013020833 complete 0 partial 0
+native ok 0.013997396 complete 0 partial 0
+off ok 0.0 complete 0 partial 0
+self ok 0.013671875 complete 0 partial 0
+h12 self-native -0.000325521 -0.005859375 0.005533854 unresolved
+0738dd83b1c991bf279608bda935916274ff6e78da1cd6056fbe989994ef2c69  dev.csv
+3fcd61ba30e6d638c594669f49c32d9d40d798e7db92488c85d9de470ea2b28f  test.csv
+f0e07759289dc84054b9d363a5087bb4ddf962f3e41c097b423f2abf38ccd670  means.csv
+7c2aa63fc46d3c0fdd8078e5546040d1f753025dc4b381570dcd7e248d62d11f  effects.csv
+e21bdd75ec6ff1556b0071d7751acbe32f3a1335964fa35e133275d99a0ea336  primary.csv
+8340edd88b692e0f73797bbb9a50c806839af3f43975223acc3816b8c74205e2  paired.csv
