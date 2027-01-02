@@ -4,6 +4,10 @@
 >
 > [기존 국소 L의 재현과 분기 전후 개입](../experiments/bioF7Q3Collective/process/trace/causal_audit/README.md)에서 d=0,1 각각 128/128은 학습된 F 읽기 연결의 이식과 직전 전하 교환에 따라 분기가 뒤집혔다. 직후 전하를 지워도 다음 연산이 맞았다. 다음 질문은 즉시 답이 같은데도 뒤 연산이 달라져야 할 때 무엇이 직접 전달되는가다. 실험 설계 단계다. [Self](../experiments/bioF7Q3Collective/process/trace/structure/self/README.md)는 편중 방문에서 실패했고 기본 회로로 채택하지 않았다. L/Org 별도 분기의 보류 조건은 그대로다.
 
+> **2027-01-02 · Q3 · 움직이는 연결 문턱** · [결과](../experiments/bioF7Q3Collective/process/trace/contact/self/README.md) · [등록](../experiments/bioF7Q3Collective/process/trace/contact/self/plan.md) · [앞 단계와 정정](../experiments/bioF7Q3Collective/process/trace/structure/self/README.md)
+>
+> Contact의 양 끝 증거는 두고 고정 문턱을 P² > 6V로 바꿨다. both 16배 94.47→98.63%(완주 192→238/256), 8배 53.61→81.09%다. 무관한 쌍은 여섯 환경에서 97.7% 이상 모두 닫혔다. skew 58.07%, burst 24.51%, mix 26.63%로 미해결이다. 먼저 올린 Q3-Self의 증거는 경험이 늘면 무관한 쌍을 모두 이어 버리므로 쓰지 않는다. 기호 셋 이상과 관계의 변화는 재지 않았다. 기본 회로 채택은 사용자 판단으로 남긴다.
+
 > **2027-01-02 · Q3 논문 중간점검** · [원고 구성과 검증 순서](paper/Q3-CHECKPOINT.md) · [기존 자료 검산](paper/contact-audit.txt)
 >
 > Join의 AI 시험, Shock 실자료, Window의 8비트 보정과 Contact의 관계 학습은 서로 다른 증거다. Contact 16배에서 쓰기 위치 이동의 효과는 S3E6 −0.55%p, S3E24 +17.58%p, 혼합 24회 +93.03%p였다. 순서와 횟수를 따로 통제하기 전에는 일정에 따른 차이로 해석한다. 개발용 loc2·loc4의 이력 길이 불일치는 기술 점검에 기록했다. 본 판정 코드의 길이는 맞다.
