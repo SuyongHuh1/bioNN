@@ -1,3 +1,12 @@
+> **2027-01-02 · 장치 변경 전 검증 · 불규칙한 경험과 구분 회복** · [결론과 그림](../experiments/bioF7Q3Collective/process/trace/irregular/README.md) · [수학](../experiments/bioF7Q3Collective/process/trace/irregular/math.md) · [생물학](../experiments/bioF7Q3Collective/process/trace/irregular/biology.md) · [재현](../experiments/bioF7Q3Collective/process/trace/irregular/REPRODUCE.md)
+
+- 38f6ff0 뒤 네 실험을 각각 사전등록했다. 입력에 따른 접근 4375c4d → 0f2bbe9 → a1dd124, 시간·경로 대조 df9ce3e → 4a540ba 및 3a33565 → 226c748 → 3411ca0, 문턱·전위 ec91122 → d76ceb6 → bcc77b0. 본 시험은 각 256시드, 두 빌드의 원시 및 요약 CSV 22개가 일치했다.
+- 기존 equal, L, ADAPT에서 AB·BA·AA 합류 직후의 대표 조건은 24회 수정 후 G 정답 없이 새 경로가 독립 균등하게 오면 마지막 128회 연속 회복 251/256이었다. 같은 주변 빈도 군집은 6/256, 무입력은 0/256이다. 내생 재생의 증거는 없다. BA 또는 AB를 제외한 실패 조합도 순간 분리 가능했지만 전체 연산의 획득에 실패했다.
+- 처음부터 불규칙하게 학습한 72개 주 조건 중 기준을 통과한 경우는 없었다. 초기화 경계와 전하를 넘기는 경계를 구분했다. 경로 번호를 주고 방문 총수까지 맞춰도 순서를 섞으면 0/256, 관계까지 주면 256/256이었다. 단, 불균형 군집에서는 모두 지정해도 46/256이다.
+- 다음은 장치 변경 검토다. 동일 순서에 두 문턱은 최대 세 경로다. 단순한 이동평균의 구분 경계, 관측 구간 불일치, 기존 벌점과 열림 문턱의 가용 영역을 따로 유도했다. 이 단계는 생물학적 가설 및 반례 검토이며 직접 생체·소자 검증은 없다. 아래는 이전 기록이다.
+
+---
+
 > **2027-01-02 · 같은 결과에서 나타난 선택적 쓰기와 가역적인 구분 상실** · [연구 결과](../experiments/bioF7Q3Collective/process/trace/formation/README.md) · [재현](../experiments/bioF7Q3Collective/process/trace/formation/REPRODUCE.md)
 
 - 24b72f5 뒤 1차 94e27ee → a511b2e → cdf1905, 독립 검산 04c07dd → 09259d6 → 5ab2ef7. 각 256개 본 시드, 두 빌드로 원시 결과와 집계를 확인했다. 첫 등록에서 최초로 겹치는 상대를 거꾸로 적었다. 원문은 보존했고 1차 결과에서 정정해 2차 독립 시드로 확인했다.

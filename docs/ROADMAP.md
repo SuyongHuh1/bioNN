@@ -1,3 +1,11 @@
+> **2027-01-02 · 장치 변경 전 검증 · 불규칙한 경험과 구분 회복** · [결론과 그림](../experiments/bioF7Q3Collective/process/trace/irregular/README.md) · [수학](../experiments/bioF7Q3Collective/process/trace/irregular/math.md) · [생물학](../experiments/bioF7Q3Collective/process/trace/irregular/biology.md) · [재현](../experiments/bioF7Q3Collective/process/trace/irregular/REPRODUCE.md)
+
+1. **기존 장치 변경 전 기준을 고정했다.** 초기 학습과 휴식의 국소 규칙, 전하 48개, 같은 F, 모든 역할·극성에서의 동시 판정을 다음 실험의 비교 대상으로 보존한다. 무입력·자연 재노출·실제 내부 재생을 분리하고, 불규칙 획득과 이미 학습한 관계의 유지·회복도 나눠 측정한다.
+2. **다음 장치에서 먼저 구별할 원인**은 이미 다른 전위를 한 가지로 줄이는 손실과 서로 다른 시간 구간의 변화를 같은 사건으로 다루는 손실이다. 경로를 정확히 주어도 iid와 총수 보존 순서 교란에서 기존 관계 학습이 실패했다. 먼저 기존 전하에 접근하는 방식과 시간적으로 구별할 수 있는 국소 정보를 최소 단위로 각각 검증한다. 둘을 동시에 바꿔 원인을 놓치지 않는다.
+3. 편중된 반복에서 관계까지 주어도 발생한 G의 실패를 별도로 유지한다. 새 장치의 필수성·제거 대조·저장량·배선·평균 전류·잡음·정밀도·비대칭 쓰기 비용을 보고한다. 최소 설명과 반증 조건을 우선하고 실제 생물 및 소자에서의 검증을 모형 증명과 분리한다. 기억·전달·보호·수용 역할의 자율 분화는 별도 장기 핵심 미해결이다.
+
+---
+
 > **2027-01-02 · 같은 결과에서 나타난 선택적 쓰기와 가역적인 구분 상실** · [연구 결과](../experiments/bioF7Q3Collective/process/trace/formation/README.md) · [재현](../experiments/bioF7Q3Collective/process/trace/formation/REPRODUCE.md)
 
 1. 동일 F의 관측 전 접점 교환과 실제 갱신의 일치를 확인했다. 48개 전하와 기존 국소 델타·ADAPT에서 평소 전위 두 개를 재배정한 접점에 유지했다. 이후의 기본 비교는 불필요한 고정 입력 감쇠를 제거한 equal과 두 평균 고정·학습 제거 대조를 포함한다.
