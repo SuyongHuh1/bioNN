@@ -1,3 +1,9 @@
+> **2027-01-02 · Q3 · 장면 구조와 접점 구조** · [Q3-Scene](../experiments/bioF7Q3Collective/process/trace/scene/README.md) · [Q3-Contact](../experiments/bioF7Q3Collective/process/trace/contact/README.md) · 등록 [앞](../experiments/bioF7Q3Collective/process/trace/scene/plan.md), [뒤](../experiments/bioF7Q3Collective/process/trace/contact/plan.md)
+>
+> 불규칙한 과거에서 이상적 판별기는 두 사슬을 98% 맞히지만 기존 점수는 약 1%였다. Scene은 모순이 생길 때까지를 한 장면으로 묶어 네 상황 전체 연산을 0.23→86.13%로 올렸다(완주 163/256, 기준 미달). 대신 전체에 퍼지는 1비트를 쓰고, 무관한 쌍도 잇고, 한 번에 답이 뒤집혔다.
+>
+> Contact는 접점 양 끝의 기호와 새는 흔적만 쓴다. 과제는 S 3회·E 3회 이상의 반복으로 바꿔 Scene의 첫 시험과 직접 비교하지 않는다. 과거 경험 16배에서 94.76%(완주 192/256, 미달), 32배에서 99.48%(249/256)다. 16배에서 무관한 과거의 99.6%를 모두 닫고 한 번의 소식에는 답을 지킨다. 1배에서는 관계가 생기지 않고 군집 방문은 16배에서도 0%다. 기본 회로 채택은 사용자 판단으로 남긴다. 역할 분화, 가지 수와 상수의 자율 결정, 실제 소자는 미해결이다. 아래는 이전 기록이다.
+
 > **2027-01-02 · Q3 · 두 전위 경계와 관계 학습** · [결과](../experiments/bioF7Q3Collective/process/trace/structure/window/README.md) · [생물학과 국소성](../experiments/bioF7Q3Collective/process/trace/structure/window/biology.md) · [계산](../experiments/bioF7Q3Collective/process/trace/structure/window/math.md) · [등록](../experiments/bioF7Q3Collective/process/trace/structure/window/plan.md) · [재현](../experiments/bioF7Q3Collective/process/trace/structure/window/REPRODUCE.md)
 >
 > c9001fd 등록, 27ca2f9 구현, 7feb7ce 사후 계측 계획, 608b06f 집계. G 보정 16개 × 8비트. 두 평균을 빠른 전위의 상·하한으로 바꿔 noBA와 noAB를 포함한 모든 시험에서 분리 100%다. 완만한 누설도 같은 판정이었다. 대표 불규칙 조건에서 구간 포함과 점수도 바꾼 q8은 네 상황 전체 3.94→33.14%, 12묶음 완주 0/256이다. 사슬을 둘 다 맞힌 경우는 8.46%다. 직접 이웃 밖으로 쓰지 않으면 전체 17.25%, 증분을 7/8로 줄이면 33.14%다.
