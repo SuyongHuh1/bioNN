@@ -1,0 +1,3 @@
+q8 current and neighbor update, exact agreement across 196608 scalar inputs
+storage 8 signed bits, residual 9 bits, times seven 12 bits, combined numerator 13 bits
+plus or minus one LSB of residual produces zero neighbor change

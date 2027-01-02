@@ -1,0 +1,24 @@
+a b 9/16 15/64
+A P0 P1 P2 limit 1/8 79/128 697/2048 3931/12800 signed infimum 3931/12800 first error at switch None
+B P0 P1 P2 limit 1/8 -65/128 -311/2048 -1397/12800 signed infimum 1397/12800 first error at switch None
+C P0 P1 P2 limit -17/32 -167/512 -3617/8192 -3419/12800 signed infimum 3419/12800 first error at switch None
+D P0 P1 P2 limit -17/32 -407/512 -5297/8192 -11147/12800 signed infimum 5297/8192 first error at switch None
+direct and relative scores match logical columns at all fixed-chain checks
+64 fixed graphs, minimum eigenvalue attained on square 7/64 square uniform-visit mean residual factor 249/256
+open 0--1, branch 1 margin, latent 1/8 frozen -17/32 gap 21/32 sign flip True
+a b 7/16 0
+A P0 P1 P2 limit -1/8 47/128 311/2048 297/2944 signed infimum 297/2944 first error at switch None
+B P0 P1 P2 limit -1/8 -65/128 -697/2048 -7967/26496 signed infimum 7967/26496 first error at switch None
+C P0 P1 P2 limit -1 -1 -1 -2601/2944 signed infimum 2601/2944 first error at switch None
+D P0 P1 P2 limit -1 -1 -1 -28897/26496 signed infimum 1 first error at switch None
+direct and relative scores match logical columns at all fixed-chain checks
+64 fixed graphs, minimum eigenvalue attained on square 1/8 square uniform-visit mean residual factor 31/32
+open 0--1, branch 1 margin, latent -1/8 frozen -1 gap 7/8 sign flip False
+a b 9/16 0
+A P0 P1 P2 limit 1/8 79/128 697/2048 679/3200 signed infimum 679/3200 first error at switch None
+B P0 P1 P2 limit 1/8 -65/128 -311/2048 289/22400 signed infimum -289/22400 first error at switch 8
+C P0 P1 P2 limit -1 -1 -1 -2471/3200 signed infimum 2471/3200 first error at switch None
+D P0 P1 P2 limit -1 -1 -1 -28961/22400 signed infimum 1 first error at switch None
+direct and relative scores match logical columns at all fixed-chain checks
+64 fixed graphs, minimum eigenvalue attained on square -1/8 square uniform-visit mean residual factor 33/32
+open 0--1, branch 1 margin, latent 1/8 frozen -1 gap 9/8 sign flip True
