@@ -1,6 +1,6 @@
 """python3 confirm.py co first n out.csv | all first"""
 import sys; from final import *; import coworld as wo
-SETS={'Join':OFF,'Final':FINAL,'Final, no move':dict(FINAL,move=0),'Calm':CALM}
+SETS={'Join':OFF,'Final':FINAL,'Final, no move':dict(FINAL,move=0),'Calm':CALM}; D3=DEV[1:]
 def one(j):
     s,G,fr,law,dev,names=j; r,cue,st=wo.make(s,G,fr,law); A=24; ev=wo.interleave(r,st); new,old,settle=wo.trials(r,cue,G); rows=[]
     want={'S':(1,0,1),'E':(1,1,0),'none':(0,0,0)}; iu=np.triu_indices(A,1); same=np.zeros((A,A),bool)
