@@ -12,4 +12,4 @@ run_set(){
 run_set 88001 4 dev
 if [ "${2:-}" = dev ];then exit;fi
 run_set 88101 256 test
-python3 stats.py "$b/coupled"
+python3 report.py "$b/coupled"
