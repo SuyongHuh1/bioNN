@@ -26,6 +26,8 @@ def build(b,headers):
     h=change(h,marker,'        advance(z,Vec(z),dead,base.u.data()+a*DIM,strength);\n'+marker)
     marker='        int out=max_element(x.begin(),x.end())-x.begin();'
     h=change(h,marker,'        for(float s:x)audit.bad|=!isfinite(s);\n'+marker)
+    # Fail at the first nonfinite score, before copying or comparing NaN-valued heads.
+    h=change(h,marker,'        if(audit.bad)throw NonFinite{};\n'+marker)
     (b/'contacts_model.hpp').write_text(h)
     src=checked(here.parent/'through/through.cpp','296cdfc9632295d0ca8cd714f066afc1eb32838ac97f9678ab314c5ace18e9c8')
     s=src[src.index("char arm="):]
@@ -53,6 +55,19 @@ def build(b,headers):
         pairRun(seed,"tailA","AABA","ABAA",0);
         pairRun(seed,"tailB","AABB","ABAB",0);
         """+s[s.index('vector<string> all='):]
+    s=change(s,'void pairRun(', 'void pairImpl(')
+    s=change(s,'int main(',r"""
+void pairRun(int seed,string key,string aa,string bb,int d){
+    try{pairImpl(seed,key,aa,bb,d);}
+    catch(NonFinite&){
+        assert(audit.bad && d>0 && !breakEdge && aa=="AB");
+        cout<<"pair,"<<design<<','<<key<<','<<seed;
+        for(int j=0;j<16;j++)cout<<",0";  // fail every binary criterion
+        for(int j=0;j<14;j++)cout<<",-1"; // unavailable continuous and ancillary tests
+        cout<<','<<audit.peak<<','<<audit.worst<<",1\n";
+    }
+}
+int main(""")
     (b/'main.cpp').write_text(s)
     sp.run(['g++','-std=c++17','-O3','-DDIM=48','-Wall','-Wextra','-Wno-unused-parameter',
             '-I',b,'-I',here,b/'main.cpp','-o',b/'run'],check=True)

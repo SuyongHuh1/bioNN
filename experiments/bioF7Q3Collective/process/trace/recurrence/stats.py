@@ -29,7 +29,14 @@ if stage=='old':
         pd.testing.assert_frame_equal(canon(ref),canon(df),check_exact=True)
         print('Through exact',name,len(ref),len(ref.columns))
     sys.exit()
-assert p.bad.max()==t.bad.max()==0
+assert t.bad.max()==0
+invalid=p[p.bad==1]
+assert invalid.loc[:,'common':'hold'].eq(0).all().all()
+assert invalid.loc[:,'genF':'back'].eq(-1).all().all()
+assert invalid.arm.eq('H').all() and invalid['case'].isin(['d1','d2','d4','d7','d8','d9','d16','d32']).all()
+p.loc[p.bad==1,'dz':'errGain']=np.nan
+print('Nonfinite cases retained as failures, continuous diagnostics unavailable')
+for key,g in invalid.groupby(['arm','case']): print(*key,len(g))
 assert p.joint.eq(p.reading&p.writing).all()
 assert t.joint.eq(t.common&t.old&t.f&t.g).all()
 assert u.joint.eq(u.common&u.f&u.g).all()

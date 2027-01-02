@@ -1,3 +1,4 @@
+struct NonFinite{};
 // One state per existing component. A pair reads both OLD voltages.
 char design='L';
 bool breakEdge=false;
