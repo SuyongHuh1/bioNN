@@ -86,7 +86,7 @@ void score(Model&m,const Task&t,const Circuit&c,const View&v,Indices ids,int k,b
 int outcome(const Task&t,int bit){return t.out[bit?3:0];}
 struct Control{
     Values after{},afterNext{};
-    bool separate=false;
+    bool separate=false,stable=false;Values pulse{};
 };
 Control event(Model&m,const Task&t,const Past&past,bool self,const Stream&f,
            const Indices&ids,Cut cut,int h,Measurement&o){
@@ -109,7 +109,7 @@ Control event(Model&m,const Task&t,const Past&past,bool self,const Stream&f,
     o.eligible+=.5*eligible;
     o.changed+=.5*(!self&&mask(q,c[0].l)!=mask(q,c[1].l));
     Values M{},put{},shift{},link{},pulse{},weights{},following{};
-    int links=0,routeP=-1;
+    int links=0,routeP=-1;bool stable=true;
     for(int s=0;s<2;s++){
         const auto& prev=c[s];
         const auto u=mu(prev.h);
@@ -142,7 +142,9 @@ Control event(Model&m,const Task&t,const Past&past,bool self,const Stream&f,
                 links+=now.l.open(p,q);
             }
             if(s)score(m,t,now,f.end,ids,2*h+1-e,past.ok,o,end);
+            stable&=now.routeOf(f.visits[2],-1)==p;
             now.observe(m,g,f.visits[2],t.out[3],self);
+            stable&=now.routeOf(f.next[ids[2]],-1)==routeP;
             following[i]=inspect(m,t,now,f.next[ids[2]]).m;
         }
     }
@@ -159,7 +161,7 @@ Control event(Model&m,const Task&t,const Past&past,bool self,const Stream&f,
     }
     o.opp+=.5*(pulse[3]>0&&pulse[2]<0);
     o.next+=sgn*contrast(following);o.absnext+=.5*abs(contrast(following));
-    return {M,following,p!=q&&p!=routeP&&q!=routeP};
+    return {M,following,p!=q&&p!=routeP&&q!=routeP,stable,pulse};
 }
 // Independent new-minus-old terminal vector, from the same trained float
 // head. Uses double precision and follows the actual sequence of masks.
@@ -222,10 +224,31 @@ void series(Model&m,const Task&t,const Past&past,bool self,const Stream&f,
     }
 }
 struct Diag {
+    int flip[2][3]{},stable=0,different=0,over=0;
+    void detail(const Task&t,int a)const{
+        cerr<<t.seed<<','<<arms[a]<<','<<n<<','<<dist<<','<<stable<<','<<different<<','<<over;
+        for(auto &v:flip)for(int i:v)cerr<<','<<i;
+        cerr<<'\n';
+    }
     int n=0,dist=0,hit=0,delayed=0,distDelayed=0;
     void add(const Control&live,const Control&cut){
         assert(live.separate==cut.separate);
         if(live.separate)assert(live.after==cut.after);
+        assert(live.stable==cut.stable&&live.pulse==cut.pulse);
+        for(int e:{0,1}){
+            double a=live.pulse[e],b=live.pulse[e+2];
+            if(a*b<0){
+                flip[e][0]++;
+                flip[e][1]+=min(abs(a),abs(b))>=.0001;
+                flip[e][2]+=min(abs(a),abs(b))>=.001;
+            }
+        }
+        if(live.separate&&live.stable){
+            stable++;different+=live.afterNext!=cut.afterNext;
+            double peak=0;
+            for(int i=0;i<4;i++)peak=max(peak,abs(live.afterNext[i]-cut.afterNext[i]));
+            over+=peak>.0001;
+        }
         n++;dist+=live.separate;hit+=live.after!=cut.after;
         delayed+=live.afterNext!=cut.afterNext;
         distDelayed+=live.separate&&live.afterNext!=cut.afterNext;
@@ -306,6 +329,7 @@ void experiment(const Task&t,Mix mix,const Run&origin){
         }
     }
     for(int a=0;a<2;a++){
+        if(getenv("ORDER_DETAIL"))check[a].detail(t,a);
         if(getenv("ORDER_AUDIT")){
             auto x=check[a];assert(x.n==24);
             cerr<<t.seed<<','<<t.L<<','<<label[mix]<<','<<arms[a];
@@ -325,8 +349,9 @@ int main(int argc,char**argv){
     assert(argc==3);setup();arm='L';mixedLeak=true;
     cout<<setprecision(13);
     for(int s=atoi(argv[1]);s<atoi(argv[2]);s++)for(int d:{0,1}){
+        if(getenv("ORDER_DETAIL")&&d!=0)continue;
         Task t(s,d);auto init=t;init.out[1]=t.out[0];auto origin=initial(init);
         for(auto mix:{audit::noBB,audit::noAA,audit::noBA,audit::noAB})
-            orderlab::experiment(t,mix,origin);
+            if(!getenv("ORDER_DETAIL")||mix==audit::noBB)orderlab::experiment(t,mix,origin);
     }
 }

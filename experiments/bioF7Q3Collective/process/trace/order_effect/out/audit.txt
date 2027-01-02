@@ -1,0 +1,7 @@
+reference pre,sep0,graph: 64 paired development rows, no differences
+control series, high32, maxJ32, maxJ64, drift 1179648 193 0.0003509819507598 1.4210854715202e-12 0.0019478021358736
+seed-paired bit control, identical immediate write/shift and terminal pulse diagnostics
+381038c750a9d24a602469a7d8dd4dcab3ad1b84c48897a828d781562620c6b3 dev-audit.csv
+0833b1803762430f693e3e4859706e8f985a82708e7a2428db52a042c1eb5a5b test-audit.csv
+b5b1cbf849374474a359956821fe9d5f6b3321110fbde900dc06235c0dd462f2 ref.csv
+14143fba8ddccd9bb55608306043c0154aa4dcd359018175778bc09b96f7a2ab audit.csv

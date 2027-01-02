@@ -1,0 +1,6 @@
+66f580d6d188006deb4b6e171ee5c09f71f026841061cbed51dae30e59d68b5c peaks.csv
+seeds with any peak above 10 {'self': 10}
+4e78e68f034ef9f8b78638857b2cff51ed4ef25a7f57899dd6449fe102541edc signs.csv
+ba01e42d643d4f21b253ac945c73c16c2da128a5215cbf4ad769a689918c5f41 detail.csv
+5059b26fde09f39e427bf4badd7cec30edde4dc7e246e7fc70c9686cd77bced2 sensitivity.csv
+four-cycle self eigenvalue, mean error factor -49/16 2097/2048
