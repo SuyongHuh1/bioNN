@@ -12,4 +12,4 @@ mkdir -p "$b/ratebuild"
  sed '/^g++ /,$d' build.sh > "$o/setup.sh"
  sh "$o/setup.sh" "$b"
 )
-g++ -std=c++17 -O3 -DDIM=48 -Wall -Wextra -Wno-unused-parameter -I../formation -I../ensemble -I../cochange -I"$b/ratebuild" -I"$b/gated" -I"$b" "$2.cpp" -o "$b/$2"
+g++ -std=c++17 -O3 -DDIM=48 -Wall -Wextra -Wno-unused-parameter -I../formation -I../ensemble -I../cochange -I"$b/ratebuild" -I"$b/gated" -I"$b" "$2.cpp" -o "$b/q3$2"
