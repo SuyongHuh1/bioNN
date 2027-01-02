@@ -1,0 +1,22 @@
+identical physical streams verified 5120
+main AUROC lower > 0.5 True
+primary phase improves on tag 0
+absolute passes by model (different strata)
+charge 0 44
+off 0 16
+oracle 1 16
+phase 0 44
+tag 0 44
+third 0 16
+e603f928071284e20e3045e681682142269b79fba02235e4ac242551c9aa4c58  time-dev.csv
+7739c79c484ffe377bf76a47bf801a5174d27671109149fb731b277d7975c765  time-test.csv
+e0b97785ee33d5a7e7ddf3a2ceba11a6cf94993ddfdd7e4b544ed12b098c89da  dev.csv
+41af2830d0768d8ade8bb308eac98c0e6bf444d8c2ae4112b850fa2f2c4286cd  test.csv
+f7c0d5cb6d38041fe80311a2bd48d2174772c1f905ca6fbd1ec3c3961ad7491b  time.csv
+488842d7ae4310c86559cc13aaa9e5dd63f6848f5f5ecff86718d24054520763  bins.csv
+1a77b9957a560e3838627f30d4b9528d18633169f8237658a8c8c71f06a83e37  time-primary.csv
+7cc4082d0f5abfd9c662faf9cc53297ec10229eec5cb6b4dfe9e209448bd6d02  means.csv
+55a22e691d8d1daa8dd0842955d1969d08faa4cffa436ad8a053755149d3f87d  effects.csv
+82aef61260715054f763965eef9edbf7b2d887fa0f1e1af12477d318bb7ddaba  null.csv
+553b2309fb060b2b472640e8ff10151352a0ec51c933204c9a39853c78dc3cba  primary.csv
+b618a3cfaf1cfd7937640c1a1b986e474167a7f5ed66cfe2589bf7d624d4fd7e  carry.csv
