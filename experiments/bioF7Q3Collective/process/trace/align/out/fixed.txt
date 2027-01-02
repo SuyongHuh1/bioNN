@@ -1,0 +1,2 @@
+on experienced differences: distance of G from 0.4x ; part of G outside the six inputs ; antisymmetric share [0.    0.302 0.126]
+G(own) minus G(shuf, mess, twist), whole ; then only on experienced differences [0.065 0.085 1.332 0.    0.    0.944]

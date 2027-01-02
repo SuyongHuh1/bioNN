@@ -1,3 +1,7 @@
+> **2027-01-02 · Q3 · 경험에서 생긴 세포 사이의 선** · [결과](../experiments/bioF7Q3Collective/process/trace/align/README.md) · [계획](../experiments/bioF7Q3Collective/process/trace/align/plan.md)
+>
+> 정답과 맥락 번호 없이 생긴 선이 지난 사건을 겪지 않은 길이 너머로 나른다(84%, 흐름을 끄면 66%, 방향을 돌리면 63%, 새 시드 256). **그러나 평생의 순서를 섞어도 같은 선이 생겨 "과정의 순서에 정렬"은 버린다.** 똑같이 느린 세포(87.5%)도 넘지 못하고, 순서만 다른 세계는 51%다. 이유는 규칙이 겪은 방향에서 항상 0.4×항등으로 멈추기 때문이다. 다음 물음은 세포끼리의 경쟁으로 켜지는 집합이 이력마다 갈리면 순서가 선에 남는가다. 아래는 이전 기록이다.
+
 > **2027-01-02 · Q3 · 방향 점검과 맡은 질문** · [연구 기준](PROCESS-MEMORY.md) · [다음 시험](../experiments/bioF7Q3Collective/process/trace/align/)
 >
 > Q3-Final은 기준의 네 고리 가운데 자동정렬 일부와 다음 쓰기 일부만 다룬다. 안에서 생긴 맥락과 그것을 쓰는 연산은 Through·Recurrence가 가장 가깝다. 규칙 추가, AI 점수, 소자는 미룬다.
