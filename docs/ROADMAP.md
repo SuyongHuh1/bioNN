@@ -1,3 +1,9 @@
+> **2027-01-02 · Q3 논문 중간점검** · [원고 구성과 검증 순서](paper/Q3-CHECKPOINT.md) · [기존 자료 검산](paper/contact-audit.txt)
+>
+> Join의 AI 시험, Shock 실자료, Window의 8비트 보정과 Contact의 관계 학습은 서로 다른 증거다. Contact 16배에서 쓰기 위치 이동의 효과는 S3E6 −0.55%p, S3E24 +17.58%p, 혼합 24회 +93.03%p였다. 순서와 횟수를 따로 통제하기 전에는 일정에 따른 차이로 해석한다. 개발용 loc2·loc4의 이력 길이 불일치는 기술 점검에 기록했다. 본 판정 코드의 길이는 맞다.
+>
+> 제안 순서는 관계의 우연 일치 검증, 같은 상태에서 쓰기 위치만 바꾸는 대조, 동일 회로의 고정 AI 효용 및 자원 비교다. 새 실험 등록과 기본 회로 교체는 하지 않았다. 다른 갈래는 유지한다.
+
 > **2027-01-02 · Q3 · 두 전위 경계와 관계 학습** · [결과](../experiments/bioF7Q3Collective/process/trace/structure/window/README.md) · [생물학과 국소성](../experiments/bioF7Q3Collective/process/trace/structure/window/biology.md) · [계산](../experiments/bioF7Q3Collective/process/trace/structure/window/math.md) · [등록](../experiments/bioF7Q3Collective/process/trace/structure/window/plan.md) · [재현](../experiments/bioF7Q3Collective/process/trace/structure/window/REPRODUCE.md)
 >
 > c9001fd 등록, 27ca2f9 구현, 7feb7ce 사후 계측 계획, 608b06f 집계. G 보정 16개 × 8비트. 두 평균을 빠른 전위의 상·하한으로 바꿔 noBA와 noAB를 포함한 모든 시험에서 분리 100%다. 완만한 누설도 같은 판정이었다. 대표 불규칙 조건에서 구간 포함과 점수도 바꾼 q8은 네 상황 전체 3.94→33.14%, 12묶음 완주 0/256이다. 사슬을 둘 다 맞힌 경우는 8.46%다. 직접 이웃 밖으로 쓰지 않으면 전체 17.25%, 증분을 7/8로 줄이면 33.14%다.
