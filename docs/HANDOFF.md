@@ -1,3 +1,11 @@
+> **2027-01-02 · 첫 장치 변경 · 앞선 연결의 흔적과 뒤이은 국소 쓰기** · [결론과 그림](../experiments/bioF7Q3Collective/process/trace/coupled/README.md) · [증명](../experiments/bioF7Q3Collective/process/trace/coupled/math.md) · [관측 상한](../experiments/bioF7Q3Collective/process/trace/coupled/bayes.md) · [실행](../experiments/bioF7Q3Collective/process/trace/coupled/REPRODUCE.md)
+
+- e52f6bc에서 경로 구분·48 전하·G·L을 고정했다. 최초 등록 da70e09, 구현 cd51703, 방향 등록 5f7cdba, 최초 결과 b1d9d65, 방향 결과 및 시점 등록 73bf619, 독립 검산 4f30fd2, 시점 결과 d674582, 증명·재현 db1e42f다. 각 본 시험 256시드, 세 시험의 두 빌드에서 결과 15개 CSV 일치. 이전 ADAPT 192행 12지표 재검산 일치.
+- 대표 iid에서 평균 연산은 ADAPT 12.7%, 접점 표지와 후속 G 검출 pulse 56.8%, 검출 없는 tag 75.3%다. 전체 완주는 0, 1, 28/256이다. pulse는 간접 오염 63.1%, grid 완주 0/256이었다. 두 실패 조합은 모두 미해결이다. 검출이 무관한 쌍에도 양의 편향을 만들 수 있다. 방향을 고정하면 오염과 필요한 전파가 함께 줄었다.
+- 매 시점 전 경로를 보면서 시간만 반복·건너뛴 clock에서는 pulse 완주가 표본별 79, 78, 75/256이었다. 세 번째에서 가지와 현재 변화별 검출 수를 보존한 순열은 51/256이다. 방문 순서까지 섞인 both에서는 평균 연산상 실제 순서가 오히려 4.46%p 낮았다. 기록용 순열과 판별기는 학습기에 연결하지 않는다. 아래는 이전 기록이다.
+
+---
+
 > **2027-01-02 · 장치 변경 전 검증 · 불규칙한 경험과 구분 회복** · [결론과 그림](../experiments/bioF7Q3Collective/process/trace/irregular/README.md) · [수학](../experiments/bioF7Q3Collective/process/trace/irregular/math.md) · [생물학](../experiments/bioF7Q3Collective/process/trace/irregular/biology.md) · [재현](../experiments/bioF7Q3Collective/process/trace/irregular/REPRODUCE.md)
 
 - 38f6ff0 뒤 네 실험을 각각 사전등록했다. 입력에 따른 접근 4375c4d → 0f2bbe9 → a1dd124, 시간·경로 대조 df9ce3e → 4a540ba 및 3a33565 → 226c748 → 3411ca0, 문턱·전위 ec91122 → d76ceb6 → bcc77b0. 본 시험은 각 256시드, 두 빌드의 원시 및 요약 CSV 22개가 일치했다.

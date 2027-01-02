@@ -1,3 +1,11 @@
+> **2027-01-02 · 첫 장치 변경 · 앞선 연결의 흔적과 뒤이은 국소 쓰기** · [결론과 그림](../experiments/bioF7Q3Collective/process/trace/coupled/README.md) · [증명](../experiments/bioF7Q3Collective/process/trace/coupled/math.md) · [관측 상한](../experiments/bioF7Q3Collective/process/trace/coupled/bayes.md) · [실행](../experiments/bioF7Q3Collective/process/trace/coupled/REPRODUCE.md)
+
+1. **관계 형성의 시간 범위와 쓰기 크기를 분리했다.** 개별 전용 접점 표지와 후속 G 쓰기를 결합한 pulse는 56개 층에서 절대선 통과 0개다. 검출 시점의 조건부 기여가 있으나 모든 회로에 검출기를 추가할 근거는 부족하다. 기존 장치와 짧은 표지 대조 tag를 보존한다.
+2. 새 기능을 쌓기 전에 현재 전하와 방문만으로 두 변화가 같은 시간 구간을 공유하는지 가릴 수 있는지 판단한다. 검출 문턱 재탐색만으로 넘어가지 않는다. 관측량 부족, 경로 충돌, 관계 학습, 이미 정확한 관계 아래의 G 간섭을 별도로 본다. 독립 증분의 판별 상한을 원래 고정 횟수 이력에 확대하지 않는다.
+3. 기억·전달·보호·수용 역할의 자율적 분화는 별도의 장기 핵심 미해결이다. 과정이 이후 학습 범위를 바꾸는지, 생물학적 현상과 반례를 단순한 원리로 설명할 수 있는지 우선한다. 사건·관계·연산 압축, 소자 검증, 지속 학습을 계속 구분한다.
+
+---
+
 > **2027-01-02 · 장치 변경 전 검증 · 불규칙한 경험과 구분 회복** · [결론과 그림](../experiments/bioF7Q3Collective/process/trace/irregular/README.md) · [수학](../experiments/bioF7Q3Collective/process/trace/irregular/math.md) · [생물학](../experiments/bioF7Q3Collective/process/trace/irregular/biology.md) · [재현](../experiments/bioF7Q3Collective/process/trace/irregular/REPRODUCE.md)
 
 1. **기존 장치 변경 전 기준을 고정했다.** 초기 학습과 휴식의 국소 규칙, 전하 48개, 같은 F, 모든 역할·극성에서의 동시 판정을 다음 실험의 비교 대상으로 보존한다. 무입력·자연 재노출·실제 내부 재생을 분리하고, 불규칙 획득과 이미 학습한 관계의 유지·회복도 나눠 측정한다.
