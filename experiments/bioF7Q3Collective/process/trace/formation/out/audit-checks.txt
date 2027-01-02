@@ -1,0 +1,26 @@
+audit-dev.csv 453917c8328753569f2fbc538f3a87639bd19d0b22d66e97b6cd2307f6bcb7ce
+audit-test.csv 17e9cb1b25b1d33b4288fee6268106cd8aa90c8203bb317c9eebffcdfe40ddfb
+audit-dev max prediction error 6.0603271718e-07 stable 96 of 96
+audit-test max prediction error 9.4047893606e-07 stable 6144 of 6144
+0 iid N 256 prediction 256 pass 1
+0 noAA N 256 prediction 256 pass 1
+0 noAB N 0 prediction 256 pass 1
+0 noBA N 0 prediction 256 pass 1
+0 noBB N 256 prediction 256 pass 1
+all 36 {'collision': 256, 'k24': 0, 'reset': 256, 'balanced': 256, 'repeat': 0} pair prediction True
+restoration pass True
+swap {'stable': 3072, 'before': 2836, 'donor': 1902, 'perfect': 3072, 'fitted': 3072} maxerr 9.4047893606e-07 pass True
+1 iid N 256 prediction 256 pass 1
+1 noAA N 256 prediction 256 pass 1
+1 noAB N 0 prediction 256 pass 1
+1 noBA N 0 prediction 256 pass 1
+1 noBB N 256 prediction 256 pass 1
+all 36 {'collision': 256, 'k24': 0, 'reset': 256, 'balanced': 256, 'repeat': 0} pair prediction True
+restoration pass True
+swap {'stable': 3072, 'before': 2836, 'donor': 1902, 'perfect': 3072, 'fitted': 3072} maxerr 9.4047893606e-07 pass True
+453917c8328753569f2fbc538f3a87639bd19d0b22d66e97b6cd2307f6bcb7ce  audit-dev.csv
+17e9cb1b25b1d33b4288fee6268106cd8aa90c8203bb317c9eebffcdfe40ddfb  audit-test.csv
+ae76a263b63a5cd8439f0229cce7e3f2e4f722d0ea16cb09445ff32bfea3d056  audit-means.csv
+4b04b0024d2ed2c317b203f5dad0d55b7f847dc34008d99b31ea525f5aa4d770  audit-effects.csv
+70856d2d4ffb99cd9261f35b3ec23b445c0c8e481d63a75c6e20d46923dfe45f  audit-rescue.csv
+3406ae40ab20e56da0445ee60a9ba6eba1c8e21453da5fac6bdc5c29d59d6dd5  audit-paired.csv

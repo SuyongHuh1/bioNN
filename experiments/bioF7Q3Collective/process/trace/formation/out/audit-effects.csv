@@ -1,0 +1,9 @@
+d,x,y,diff,lo,hi
+0,reset,k24,1,1,1
+0,reset,repeat,1,1,1
+0,balanced,k24,1,1,1
+0,balanced,repeat,1,1,1
+1,reset,k24,1,1,1
+1,reset,repeat,1,1,1
+1,balanced,k24,1,1,1
+1,balanced,repeat,1,1,1
